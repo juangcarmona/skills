@@ -1,9 +1,6 @@
 # write-for-llms 0.1.1 review
 
-Inspected on 2026-12-02. Baseline: public `main`, commit
-`1a5696e710fbd85f4713b79c6d95687dc4817b15`, matching the clean local checkout and
-the `v0.1.0` release. The GitHub connector retrieved the current skill; direct Git
-inspection confirmed the remote commit. No retired toolkit content was consulted.
+Inspected on 2026-12-02. Baseline: public `main`, commit `1a5696e710fbd85f4713b79c6d95687dc4817b15`, matching the clean local checkout and the `v0.1.0` release. The GitHub connector retrieved the current skill; direct Git inspection confirmed the remote commit. No retired toolkit content was consulted.
 
 ## Findings verified before editing
 
@@ -19,34 +16,16 @@ inspection confirmed the remote commit. No retired toolkit content was consulted
 | WFL-008 | Draft/revise/review exist, and revision is implicitly faithful, but strict scope and candidate comparison are not explicit. | Four modes with strict revision as the default behavior, rather than a fifth mode. |
 | WFL-009 | All 18 corpus tasks/sources are English. One Unicode tool test contains Spanish words but does not evaluate Spanish rewriting. | Spanish revision and retention cases with canonical English terms; language-selected vocabulary cues. |
 
-The original official validator, packaging, licenses, and CI already work. They
-need no redesign. Historical 0.1.0 result files remain unchanged.
+The original official validator, packaging, licenses, and CI already work. They need no redesign. Historical 0.1.0 result files remain unchanged.
 
 ## Public Skills.sh inspection
 
-The web reader could not retrieve
-[the listing](https://skills.sh/juangcarmona/skills/write-for-llms). A direct HTTPS
-request succeeded with HTTP 200 and redirected to
-`https://www.skills.sh/juangcarmona/skills/write-for-llms`.
+The web reader could not retrieve [the listing](https://skills.sh/juangcarmona/skills/write-for-llms). A direct HTTPS request succeeded with HTTP 200 and redirected to `https://www.skills.sh/juangcarmona/skills/write-for-llms`.
 
-The retrieved HTML visibly renders the title, installation command, skill opening,
-and “Establish the task” section through the trust-boundary paragraph, followed by
-“Show more.” That visible content matches the corresponding v0.1.0 source. The
-page labels Gen Agent Trust Hub, Socket, and Snyk as Pass; this inspection did not
-retrieve their underlying audit evidence or bind it to a commit.
+The retrieved HTML visibly renders the title, installation command, skill opening, and “Establish the task” section through the trust-boundary paragraph, followed by “Show more.” That visible content matches the corresponding v0.1.0 source. The page labels Gen Agent Trust Hub, Socket, and Snyk as Pass; this inspection did not retrieve their underlying audit evidence or bind it to a commit.
 
-No discrepancy or staleness was observed in the visible preview. The full core
-instructions, frontmatter version, supporting references, and scripts were not
-available as complete rendered listing content in this retrieval, so full listing
-equivalence cannot be claimed. A prepared 0.1.1 branch is not expected to appear on
-the public default-branch listing before merge. Recheck that listing after any
-authorized publication rather than asserting it has refreshed.
+No discrepancy or staleness was observed in the visible preview. The full core instructions, frontmatter version, supporting references, and scripts were not available as complete rendered listing content in this retrieval, so full listing equivalence cannot be claimed. A prepared 0.1.1 branch is not expected to appear on the public default-branch listing before merge. Recheck that listing after any authorized publication rather than asserting it has refreshed.
 
 ## Scope and evidence
 
-The refinement keeps the skill name, layout, open format, MIT license, provider
-independence, and offline tools. It adds no runtime, mandatory dictionary, provider
-integration, or orchestration system. The four proposed examples were reviewed
-for changed qualification, quantity, responsibility, and evidence status before
-being refined. Examples demonstrate the method; fixture success is not a measured
-improvement in model behavior. See [the 0.1.1 results](../evals/results/v0.1.1.md).
+The refinement keeps the skill name, layout, open format, MIT license, provider independence, and offline tools. It adds no runtime, mandatory dictionary, provider integration, or orchestration system. The four proposed examples were reviewed for changed qualification, quantity, responsibility, and evidence status before being refined. Examples demonstrate the method; fixture success is not a measured improvement in model behavior. See [the 0.1.1 results](../evals/results/v0.1.1.md).
