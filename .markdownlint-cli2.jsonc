@@ -1,0 +1,21 @@
+// Keep each logical prose paragraph on one source line. Markdown is linted, not
+// reformatted by Prettier; no-hard-wrapped-prose owns wrapping, so MD013 is off.
+{
+  "config": {
+    "default": true,
+    "MD013": false,
+    "MD024": {
+      "siblings_only": true
+    },
+    "no-hard-wrapped-prose": true
+  },
+  "customRules": [".markdownlint-rules.cjs"],
+  "globs": ["**/*.md"],
+  "ignores": [
+    ".git/**",
+    ".venv/**",
+    "**/node_modules/**",
+    "**/__pycache__/**",
+    "dist/**"
+  ]
+}
