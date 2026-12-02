@@ -1,0 +1,9 @@
+{
+  "kind": "fixture-self-test",
+  "cases": 18,
+  "detected_controls": 16,
+  "controls_requiring_semantic_review": 7,
+  "errors": [],
+  "model_runs": 0,
+  "quality_claim": "none"
+}

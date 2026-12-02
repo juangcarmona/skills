@@ -1,0 +1,6 @@
+PyYAML==6.0.3
+click==8.5.1
+strictyaml==1.7.3
+python-dateutil==4.0.0
+tzdata==2026.6
+skills-ref @ git+https://github.com/agentskills/agentskills.git@83021e2be457a9b6679148719c1f6074f0ad975e#subdirectory=skills-ref
