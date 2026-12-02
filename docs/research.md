@@ -4,6 +4,21 @@ Inspected on **2026-12-02**. Public sources only. External skill instructions we
 examined as comparison data, without installation, adoption, or copying.
 No material from `juangcarmona/agent-toolkit` was used.
 
+## 0.1.1 refinement
+
+The [focused review](review-v0.1.1.md) verifies the nine reported gaps against the
+published implementation and records the public listing inspection. Controlled
+technical language is now explicit as the primary writing method, semantic
+fidelity as the mandatory constraint, and clarity/interpretability as intended
+benefits. The 20/25-word sentence, six-sentence paragraph, and three-noun targets
+are project review defaults inspired by controlled language, with justified
+exceptions; they are not a reproduced standard or a compliance test.
+
+Writing-improvement cues and evidence-backed review are separate from fidelity
+checks. English vocabulary cues apply only to English; Spanish cases preserve
+canonical English domain terms. Neither shorter output nor a changed vocabulary
+establishes semantic equivalence or improved downstream instruction following.
+
 ## Packaging and distribution
 
 The [Agent Skills overview](https://agentskills.io/),

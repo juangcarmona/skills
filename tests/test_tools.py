@@ -64,6 +64,34 @@ class TextCheckTests(unittest.TestCase):
             result = subprocess.run([sys.executable, str(script), str(source)], capture_output=True)
             self.assertEqual(result.returncode, 2)
 
+    def test_procedural_and_descriptive_targets(self):
+        text = " ".join(["word"] * 21) + "."
+        self.assertTrue(checker.check(text, text_type="procedural"))
+        self.assertEqual(checker.check(text, text_type="descriptive"), [])
+        self.assertEqual(checker.check(text, max_words=22, text_type="procedural"), [])
+        self.assertTrue(checker.check(" ".join(["word"] * 26) + "."))
+
+    def test_wrapped_sentences_and_paragraphs(self):
+        wrapped = " ".join(["word"] * 11) + "\n" + " ".join(["word"] * 10) + "."
+        self.assertEqual(checker.text_metrics(wrapped)["max_sentence_words"], 21)
+        self.assertTrue(checker.check(wrapped, text_type="procedural"))
+        paragraph = "The worker starts. " * 7
+        self.assertIn("long-paragraph", {f["rule"] for f in checker.check(paragraph)})
+        split = "The worker starts. " * 4 + "\n\n" + "The worker starts. " * 3
+        self.assertEqual(checker.text_metrics(split)["max_paragraph_sentences"], 4)
+        self.assertEqual(checker.check(split), [])
+        steps = "\n".join(f"{i}. Start the worker." for i in range(1, 8))
+        self.assertEqual(checker.check(steps), [])
+
+    def test_language_specific_cues_and_protected_literals(self):
+        self.assertIn("complex-expression", {f["rule"] for f in checker.check("Utilize the file.")})
+        self.assertEqual(checker.check("El término inglés es utilize.", language="es"), [])
+        self.assertEqual(checker.check("Use `commence` as the identifier."), [])
+        code = "```python\nutilize = 'soon'\n```\n\nRead the result."
+        self.assertEqual(checker.check(code), [])
+        self.assertEqual(checker.text_metrics(code)["words"], 3)
+        self.assertEqual(checker.check(" ".join(["word"] * 26), language="other"), [])
+
 
 class EvaluationTests(unittest.TestCase):
     def setUp(self):
@@ -76,7 +104,7 @@ class EvaluationTests(unittest.TestCase):
         self.assertGreater(report["controls_requiring_semantic_review"], 0)
         self.assertEqual(report["model_runs"], 0)
 
-    def test_prompt_export_does_not_leak_answers(self):
+    def test_prompt_export_omits_corpus_answer_fields(self):
         cases = [{"id": "synthetic", "source": "Source data", "task": "Review", "example": "SECRET ANSWER"}]
         baseline = list(evaluation.prompts(cases, "baseline"))[0]
         skill = list(evaluation.prompts(cases, "skill"))[0]
@@ -122,6 +150,64 @@ class EvaluationTests(unittest.TestCase):
                 with self.assertRaises(ValueError):
                     evaluation.load_cases(path)
 
+    def test_unchanged_complex_and_unchanged_precise_are_distinct(self):
+        complex_case = next(c for c in self.cases if c["id"] == "simple-vocabulary")
+        precise = next(c for c in self.cases if c["id"] == "only-if")
+        self.assertEqual(evaluation.failures(complex_case, complex_case["source"]), [])
+        self.assertTrue(evaluation.writing_failures(complex_case, complex_case["source"]))
+        self.assertEqual(evaluation.writing_failures(precise, precise["source"]), [])
+        self.assertEqual(evaluation.writing_failures(complex_case, complex_case["example"]), [])
+
+    def test_reparagraphing_is_an_improvement_without_losing_words(self):
+        case = next(c for c in self.cases if c["id"] == "paragraphs")
+        self.assertEqual(case["source"].split(), case["example"].split())
+        self.assertTrue(evaluation.writing_failures(case, case["source"]))
+        self.assertEqual(evaluation.writing_failures(case, case["example"]), [])
+
+    def test_fidelity_is_a_hard_gate(self):
+        self.assertEqual(evaluation.quality_decision("improve", {"fidelity": "fail", "writing": "improved"}), "reject-fidelity")
+        self.assertEqual(evaluation.quality_decision("improve", {"fidelity": "pass", "writing": "acceptable"}), "reject-writing")
+        self.assertEqual(evaluation.quality_decision("retain", {"fidelity": "pass", "writing": "acceptable"}), "accept")
+        self.assertEqual(evaluation.quality_decision("improve", {"fidelity": "uncertain", "writing": "improved"}), "needs-review")
+
+    def test_evidenced_review_adjudicates_lexical_false_alarms(self):
+        case = next(c for c in self.cases if c["id"] == "only-if")
+        response = "A successful backup is a necessary condition for restarting the worker."
+        metadata = {"generator": "test", "model": "none", "revision": "fixture", "condition": "curated-fixture",
+                    "generated_at": "2026-12-02", "settings": {}}
+        review = {"id": case["id"], "fidelity": "pass", "writing": "acceptable", "reviewer": "test-fixture",
+                  "evidence": "necessary condition", "reason": "Retains necessity without imposing a sufficient trigger."}
+        report = evaluation.score([case], {case["id"]: response}, metadata, {case["id"]: review})
+        self.assertEqual(report["mechanical_pass_count"], 0)
+        self.assertEqual(report["accepted_count"], 1)
+
+    def test_review_input_rejects_missing_evidence_and_duplicates(self):
+        row = {"id": self.cases[0]["id"], "fidelity": "pass", "writing": "improved", "reviewer": "fixture",
+               "evidence": "source and result", "reason": "test fixture"}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "reviews.jsonl"
+            path.write_text(json.dumps(row), encoding="utf-8")
+            self.assertEqual(len(evaluation.load_reviews(path, self.cases[:1])), 1)
+            for rows in [[row, row], [dict(row, evidence="")], [dict(row, fidelity="almost")], [], [dict(row, id="extra")]]:
+                path.write_text("\n".join(json.dumps(r) for r in rows), encoding="utf-8")
+                with self.assertRaises(ValueError):
+                    evaluation.load_reviews(path, self.cases[:1])
+
+    def test_spanish_preserves_english_domain_terms(self):
+        spanish = [c for c in self.cases if c.get("language") == "es"]
+        self.assertGreater(len(spanish), 1)
+        case = next(c for c in spanish if c["id"] == "es-domain-terms")
+        self.assertEqual(evaluation.failures(case, case["example"]), [])
+        self.assertTrue(evaluation.failures(case, case["example"].replace("idempotency", "deduplication")))
+        self.assertEqual(checker.check(case["example"], language="es", text_type="procedural"), [])
+
+    def test_compare_input_and_instruction_example_exposure_are_explicit(self):
+        case = next(c for c in self.cases if c["id"] == "compare-modality")
+        exported = list(evaluation.prompts([case], "baseline"))[0]
+        self.assertEqual(json.loads(exported["input"])["candidate"], case["candidate"])
+        signature = next(c for c in self.cases if c["id"] == "signature-rabbitmq")
+        self.assertTrue(list(evaluation.prompts([signature], "skill"))[0]["source_or_example_in_instructions"])
+
 
 class ReleaseTests(unittest.TestCase):
     def clone_fixture(self, directory):
@@ -160,7 +246,8 @@ class ReleaseTests(unittest.TestCase):
             root = self.clone_fixture(directory)
             self.assertEqual(validation.validate_repository(root), [])
             skill = root / "skills/write-for-llms/SKILL.md"
-            skill.write_text(skill.read_text().replace('version: "0.1.0"', 'version: "9.0.0"') +
+            version = (root / "VERSION").read_text().strip()
+            skill.write_text(skill.read_text().replace(f'version: "{version}"', 'version: "9.0.0"') +
                              "\n[missing](references/missing.md)\n[escape](../../../outside.md)\n", encoding="utf-8")
             errors = validation.validate_repository(root)
             self.assertTrue(any("metadata.version" in error for error in errors))

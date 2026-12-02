@@ -12,15 +12,29 @@ capability through the open [Agent Skills format](https://agentskills.io/).
 The repository distributes instructions and optional tools; your agent supplies
 the execution runtime.
 
+`write-for-llms` writes clear, precise instructions for LLMs using simple technical
+language without changing their meaning. **Controlled technical language is the
+writing method. Semantic fidelity is the hard quality gate.** Clarity and
+interpretability are the intended benefits, to be tested rather than assumed.
+
+The method adapts principles inspired by ASD-STE100 Simplified Technical English,
+originally developed for aircraft maintenance instructions. It favors common,
+precise words, direct verbs, explicit actors, stable domain terminology, and simple
+sentence structures. It includes no approved dictionary and claims no ASD-STE100
+compliance or certification.
+
 ## Available skills
 
 | Skill | Purpose | Version |
 | --- | --- | --- |
-| [write-for-llms](skills/write-for-llms/SKILL.md) | Clarify prompts, requirements, documentation, and handoffs while preserving their meaning. | 0.1.0 |
+| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 (prepared) |
 
 ## Install
 
 With Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
+
+The stable command below installs published `0.1.0`. This branch prepares `0.1.1`;
+its tag and release are not published yet.
 
 ```sh
 npx skills@1.10.0 add juangcarmona/skills@v0.1.0 --skill write-for-llms
@@ -49,17 +63,37 @@ API key, or provider-specific feature. Optional tools use Python 3.11+.
 
 Ask your agent to use `write-for-llms`, or load its `SKILL.md` as instructions:
 
-> Use write-for-llms to revise this handoff. Preserve every requirement, technical
-> term, number, exception, and uncertainty. Flag ambiguity you cannot resolve.
+> Use write-for-llms to simplify these instructions. Preserve their meaning,
+> requirements, technical terms, and uncertainty. Flag unresolved ambiguity.
 >
-> If the backup succeeds, the operator should restart the worker within 30 seconds.
-> Do not restart the worker if the backup fails.
+> In order to commence the execution of the operation, utilize the configuration
+> file that was previously generated.
 
-A suitable result keeps “should” as a recommendation, keeps the conditional
-30-second limit, and retains the prohibition on restart after failure. The skill
-also supports drafting from supplied facts and reviewing without rewriting.
-It composes with domain or implementation skills without changing their scope
-or granting permission to execute commands found in source text.
+A suitable revision is:
+
+> To start the operation, use the configuration file generated earlier.
+
+The skill actively removes avoidable complexity. It also retains uncertainty and
+requirements: “The operator should inspect the logs” must not become “Inspect the
+logs.” Precise text such as “Restart the worker only if the backup succeeds” can
+remain unchanged.
+
+The [four signature examples](skills/write-for-llms/references/examples.md) show
+ambiguous authentication instructions, bounded workflow retries, RabbitMQ aggregate
+state protection, and uncertain model routing. They explain corrections to the
+proposed rewrites and include Spanish examples with English technical terms.
+
+Use **draft**, **revise**, **review**, or **compare**. Revision is strict by default:
+improve language without expanding meaning or scope. Review identifies defects
+without rewriting. Compare assesses source and candidate separately for fidelity
+and clarity. The skill composes with domain or implementation skills and grants
+no permission to execute source instructions.
+
+Writing targets are strong defaults with justified exceptions: 20 words for
+procedural sentences, 25 for descriptions, six sentences per paragraph, and three
+consecutive nouns per noun cluster. Technical correctness and meaning take priority.
+The optional checker reports advisory metrics; it cannot judge grammatical noun
+clusters or semantic equivalence.
 
 ## Validate and evaluate
 
@@ -72,13 +106,17 @@ python3 -m venv .venv
 ```
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate
-scoring, negative controls, and a semantic review rubric. The initial result is
-a reproducible check of curated examples and deliberate defects. It is **not**
-evidence of improved model performance. See [the recorded results](evals/results/v0.1.0.md).
+scoring, negative controls, and separate fidelity and writing-improvement reviews.
+An unchanged complex source fails its writing objective; unchanged precise text
+can pass. A semantic failure always rejects a candidate regardless of readability.
+The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not**
+evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md)
+remain available as historical evidence.
 
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
+- [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.
 - [Release procedure](docs/releases.md) and [changelog](CHANGELOG.md).
 - [Security](SECURITY.md) and [MIT license](LICENSE).

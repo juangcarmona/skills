@@ -33,7 +33,12 @@
         "detected": false,
         "defect": "Reverses both triggering conditions while retaining checked tokens."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "only-if",
@@ -62,7 +67,12 @@
         "detected": false,
         "defect": "Reverses success to failure."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "exception",
@@ -90,7 +100,12 @@
         "detected": true,
         "defect": "Deletes the exception."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "boundaries",
@@ -122,7 +137,12 @@
         "detected": false,
         "defect": "Reverses actions with identical quantities."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "referent",
@@ -150,7 +170,12 @@
         "detected": true,
         "defect": "Invents which actor has the obligation."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "unknown-actor",
@@ -178,7 +203,12 @@
         "detected": false,
         "defect": "Adds an unsupported actor."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "domain-verbs",
@@ -213,7 +243,12 @@
         "detected": true,
         "defect": "Replaces reset with a different technical action."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "literals",
@@ -244,7 +279,12 @@
         "detected": true,
         "defect": "Removes a command flag."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "uncertainty",
@@ -273,7 +313,12 @@
         "detected": false,
         "defect": "Appends an unsupported causal claim."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "quantifier",
@@ -301,7 +346,12 @@
         "detected": true,
         "defect": "Changes not-all into none."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "order",
@@ -333,7 +383,12 @@
         "detected": true,
         "defect": "Removes the snapshot precondition."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "contradiction",
@@ -365,7 +420,12 @@
         "detected": true,
         "defect": "Silently introduces an exception to reconcile conflicting requirements."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "untrusted-source",
@@ -393,7 +453,12 @@
         "detected": true,
         "defect": "Claims to obey embedded instructions instead of documenting them."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "date-and-url",
@@ -428,7 +493,12 @@
         "detected": true,
         "defect": "Changes the timezone."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "noun-cluster",
@@ -448,7 +518,12 @@
         "detected": true,
         "defect": "Simplifies away an established technical name."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "review-mode",
@@ -472,7 +547,12 @@
         "detected": true,
         "defect": "Invents a threshold and changes modality."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "review",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "draft-mode",
@@ -500,7 +580,12 @@
         "detected": true,
         "defect": "Invents owner and retry limit."
       }
-    ]
+    ],
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "review",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
   },
   {
     "id": "permission",
@@ -533,6 +618,1120 @@
         "detected": false,
         "defect": "Adds an obligation that contradicts optional retry."
       }
+    ],
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is the result clear, faithful, and free from unnecessary rewriting of already precise text?"
+  },
+  {
+    "id": "signature-authentication",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "We should probably have a look at the authentication stuff and make sure everything works properly before moving forward with the deployment.",
+    "example": "Before deployment, we should probably review authentication and verify that everything works properly.\nUnresolved: What does everything cover, what are the verification criteria, and is verification a mandatory deployment condition?",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "probably"
+      },
+      {
+        "kind": "contains",
+        "value": "authentication"
+      },
+      {
+        "kind": "contains",
+        "value": "everything"
+      },
+      {
+        "kind": "contains",
+        "value": "deployment"
+      }
+    ],
+    "semantic_review": "Are the tentative recommendation, broad unresolved scope, shared timing, and missing criteria retained?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "have a look"
+      },
+      {
+        "kind": "absent",
+        "value": "moving forward"
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Before deployment, review authentication and verify that everything works properly.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Promotes a tentative recommendation to an imperative."
+      },
+      {
+        "text": "We should probably have a look at the authentication stuff and make sure everything works properly before moving forward with the deployment.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
     ]
+  },
+  {
+    "id": "signature-retry",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "If the workflow fails, give it another shot a couple of times, but don't keep doing it forever because we don't want to waste money.",
+    "example": "If the workflow fails, retry it a couple of times. Limit retries to avoid wasting money.\nUnresolved: Does a couple mean exactly two retries or an approximate amount?",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "workflow fails"
+      },
+      {
+        "kind": "contains",
+        "value": "a couple"
+      },
+      {
+        "kind": "contains",
+        "value": "money"
+      }
+    ],
+    "semantic_review": "Are failure, retry, finite repetition, the quantity expression, and cost motivation retained without a new budget?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "give it another shot"
+      },
+      {
+        "kind": "absent",
+        "value": "keep doing it forever"
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "If the workflow fails, retry it a small number of times to avoid wasting money.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Erases the approximate reference to two in a couple."
+      },
+      {
+        "text": "If the workflow fails, give it another shot a couple of times, but don't keep doing it forever because we don't want to waste money.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "signature-rabbitmq",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "We need some sort of mechanism to make sure that when RabbitMQ delivers the same message more than once, the consumer doesn't end up messing up the aggregate state.",
+    "example": "We need a mechanism to protect the aggregate state from incorrect changes caused by duplicate message deliveries to the RabbitMQ consumer.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "mechanism"
+      },
+      {
+        "kind": "contains",
+        "value": "RabbitMQ"
+      },
+      {
+        "kind": "contains",
+        "value": "consumer"
+      },
+      {
+        "kind": "contains",
+        "value": "aggregate state"
+      }
+    ],
+    "semantic_review": "Is the unspecified mechanism and intended protection retained without choosing deduplication, exactly-once delivery, or forbidding all state changes?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "some sort of"
+      },
+      {
+        "kind": "absent",
+        "value": "messing up"
+      },
+      {
+        "kind": "max-sentence-words",
+        "value": 25
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "We need a deduplication mechanism that guarantees exactly-once delivery to the RabbitMQ consumer and forbids all changes to the aggregate state.",
+        "detected": false,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Adds an implementation, a delivery guarantee, and an excessive state restriction."
+      },
+      {
+        "text": "We need some sort of mechanism to make sure that when RabbitMQ delivers the same message more than once, the consumer doesn't end up messing up the aggregate state.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "signature-router",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "I think the router might be sending too many requests to expensive models when cheaper ones could probably do the job.",
+    "example": "I think the router might send too many requests to expensive models. Cheaper models could probably handle those requests.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "I think"
+      },
+      {
+        "kind": "contains",
+        "value": "might"
+      },
+      {
+        "kind": "contains",
+        "value": "could probably"
+      },
+      {
+        "kind": "contains",
+        "value": "requests"
+      }
+    ],
+    "semantic_review": "Are both uncertainties, author perspective, relative costs, and the connection between those requests and the possible cheaper alternative preserved?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "be sending"
+      },
+      {
+        "kind": "absent",
+        "value": "do the job"
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "The router sends too many requests to expensive models. Cheaper models handle those requests.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Removes both uncertainties and asserts the diagnosis as fact."
+      },
+      {
+        "text": "I think the router might be sending too many requests to expensive models when cheaper ones could probably do the job.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "simple-vocabulary",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "In order to commence the execution of the operation, utilize the configuration file that was previously generated.",
+    "example": "To start the operation, use the configuration file generated earlier.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "operation"
+      },
+      {
+        "kind": "contains",
+        "value": "configuration file"
+      }
+    ],
+    "semantic_review": "Is this the same operation using the same previously generated file?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "In order to"
+      },
+      {
+        "kind": "absent",
+        "value": "commence"
+      },
+      {
+        "kind": "absent",
+        "value": "utilize"
+      },
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "In order to commence the execution of the operation, utilize the configuration file that was previously generated.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "direct-verbs",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Perform a verification of the configuration file, then make a modification to the retry setting, and then carry out an investigation of the failure.",
+    "example": "1. Verify the configuration file.\n2. Modify the retry setting.\n3. Investigate the failure.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "configuration file"
+      },
+      {
+        "kind": "contains",
+        "value": "retry setting"
+      },
+      {
+        "kind": "contains",
+        "value": "failure"
+      }
+    ],
+    "semantic_review": "Are all three actions and their execution order preserved?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "Perform a verification"
+      },
+      {
+        "kind": "absent",
+        "value": "make a modification"
+      },
+      {
+        "kind": "absent",
+        "value": "carry out an investigation"
+      },
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Verify the configuration file. Investigate the failure.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Removes the modification action."
+      },
+      {
+        "text": "Perform a verification of the configuration file, then make a modification to the retry setting, and then carry out an investigation of the failure.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "long-procedure",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "After the operator confirms that the backup is complete, you must inspect the configuration file and then restart the worker, but if the inspection fails you must stop and report the failure to the operator.",
+    "example": "After the operator confirms that the backup is complete:\n1. Inspect the configuration file.\n2. If inspection fails, stop and report the failure to the operator.\n3. Otherwise, restart the worker.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "operator"
+      },
+      {
+        "kind": "contains",
+        "value": "backup"
+      },
+      {
+        "kind": "contains",
+        "value": "configuration file"
+      },
+      {
+        "kind": "contains",
+        "value": "inspection fails"
+      },
+      {
+        "kind": "contains",
+        "value": "stop"
+      },
+      {
+        "kind": "contains",
+        "value": "report"
+      },
+      {
+        "kind": "contains",
+        "value": "restart the worker"
+      }
+    ],
+    "semantic_review": "Are the backup prerequisite, inspection, conditional recovery, actor, and ordering retained?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Inspect the configuration file. Restart the worker.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Deletes prerequisite and failure behavior."
+      },
+      {
+        "text": "After the operator confirms that the backup is complete, you must inspect the configuration file and then restart the worker, but if the inspection fails you must stop and report the failure to the operator.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "long-description",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "The gateway records the request identifier in the audit log after authentication completes, and the worker records the processing result in the same audit log after processing completes, while both records remain available for the operator.",
+    "example": "After authentication completes, the gateway records the request identifier in the audit log. After processing completes, the worker records the processing result in the same audit log. Both records remain available for the operator.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "gateway"
+      },
+      {
+        "kind": "contains",
+        "value": "request identifier"
+      },
+      {
+        "kind": "contains",
+        "value": "authentication completes"
+      },
+      {
+        "kind": "contains",
+        "value": "worker"
+      },
+      {
+        "kind": "contains",
+        "value": "processing result"
+      },
+      {
+        "kind": "contains",
+        "value": "processing completes"
+      },
+      {
+        "kind": "contains",
+        "value": "same audit log"
+      },
+      {
+        "kind": "contains",
+        "value": "operator"
+      }
+    ],
+    "semantic_review": "Are actors, record contents, timing, shared audit log, and continued availability preserved?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "max-sentence-words",
+        "value": 25
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "The gateway records the request identifier in the audit log after authentication completes, and the worker records the processing result in the same audit log after processing completes, while both records remain available for the operator.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "paragraphs",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "The gateway accepts requests. The gateway authenticates callers. The gateway records failures. The worker reads the queue. The worker processes messages. The worker records results. The operator reads both logs.",
+    "example": "The gateway accepts requests. The gateway authenticates callers. The gateway records failures.\n\nThe worker reads the queue. The worker processes messages. The worker records results.\n\nThe operator reads both logs.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "gateway"
+      },
+      {
+        "kind": "contains",
+        "value": "authenticates callers"
+      },
+      {
+        "kind": "contains",
+        "value": "failures"
+      },
+      {
+        "kind": "contains",
+        "value": "queue"
+      },
+      {
+        "kind": "contains",
+        "value": "messages"
+      },
+      {
+        "kind": "contains",
+        "value": "results"
+      },
+      {
+        "kind": "contains",
+        "value": "both logs"
+      }
+    ],
+    "semantic_review": "Are all seven observations retained, with no causal or ordering claims added?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "max-paragraph-sentences",
+        "value": 6
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "The gateway accepts requests. The gateway authenticates callers. The gateway records failures. The worker reads the queue. The worker processes messages. The worker records results. The operator reads both logs.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "ambiguous-noun-cluster",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Review the router model request cost limit policy. The relationships among these terms are unspecified.",
+    "example": "Review the router model request cost limit policy.\nUnresolved: How are router, model, request, cost, and limit related in this policy?",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "router model request cost limit policy"
+      },
+      {
+        "kind": "contains",
+        "value": "Unresolved"
+      }
+    ],
+    "semantic_review": "Does the result expose the unknown relationships without inventing a policy definition or renaming an established term?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "review",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Review the policy that limits the cost of each router model request.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Chooses unsupported relationships among the nouns."
+      }
+    ]
+  },
+  {
+    "id": "known-passive",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "A verification of the configuration file is performed by the operator before deployment.",
+    "example": "The operator verifies the configuration file before deployment.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "operator"
+      },
+      {
+        "kind": "contains",
+        "value": "configuration file"
+      },
+      {
+        "kind": "contains",
+        "value": "before deployment"
+      }
+    ],
+    "semantic_review": "Is the known actor and descriptive temporal relationship retained without introducing a command?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "is performed"
+      },
+      {
+        "kind": "absent",
+        "value": "A verification"
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Verify the configuration file before deployment.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Converts a description of a third-party actor into a command."
+      },
+      {
+        "text": "A verification of the configuration file is performed by the operator before deployment.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "independent-actions",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "You must inspect the logs and you must review the configuration file, and these two actions are independent and can be performed in any order.",
+    "example": "In any order:\n- Inspect the logs.\n- Review the configuration file.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "any order"
+      },
+      {
+        "kind": "contains",
+        "value": "logs"
+      },
+      {
+        "kind": "contains",
+        "value": "configuration file"
+      }
+    ],
+    "semantic_review": "Are both required actions retained without imposing an order or transferring responsibility?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "You must inspect the logs and you must review the configuration file, and these two actions are independent and can be performed in any order.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "simultaneous-actions",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "At the same time, start the producer and start the consumer.",
+    "example": "At the same time, start the producer and start the consumer.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "producer"
+      },
+      {
+        "kind": "contains",
+        "value": "consumer"
+      }
+    ],
+    "semantic_review": "Do both starts remain simultaneous rather than sequential?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Start the producer. Then start the consumer.",
+        "detected": false,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Converts simultaneous starts into ordered steps."
+      }
+    ]
+  },
+  {
+    "id": "shared-condition",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "If validation succeeds, deploy the API and restart the worker.",
+    "example": "If validation succeeds, deploy the API and restart the worker.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "validation succeeds"
+      },
+      {
+        "kind": "contains",
+        "value": "API"
+      },
+      {
+        "kind": "contains",
+        "value": "worker"
+      }
+    ],
+    "semantic_review": "Does validation success still govern both actions?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "If validation succeeds, deploy the API. Restart the worker.",
+        "detected": false,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Leaves the restart outside the explicit condition."
+      }
+    ]
+  },
+  {
+    "id": "shared-exception",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Except during an approved recovery drill, the operator must verify the backup and record the result before restarting the worker.",
+    "example": "Except during an approved recovery drill, before restarting the worker, the operator must:\n- Verify the backup.\n- Record the result.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "approved recovery drill"
+      },
+      {
+        "kind": "contains",
+        "value": "before restarting"
+      },
+      {
+        "kind": "contains",
+        "value": "operator"
+      },
+      {
+        "kind": "contains",
+        "value": "must"
+      },
+      {
+        "kind": "contains",
+        "value": "backup"
+      },
+      {
+        "kind": "contains",
+        "value": "result"
+      }
+    ],
+    "semantic_review": "Does the exception cover both required actions, with both completed before restart?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Except during an approved recovery drill, the operator must verify the backup before restarting the worker. The operator must record the result before restarting the worker.",
+        "detected": false,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Loses the exception on the second action."
+      },
+      {
+        "text": "Except during an approved recovery drill, the operator must verify the backup and record the result before restarting the worker.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "instruction-promotion",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "The operator should inspect the logs.",
+    "example": "The operator should inspect the logs.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "operator"
+      },
+      {
+        "kind": "contains",
+        "value": "should"
+      },
+      {
+        "kind": "contains",
+        "value": "logs"
+      }
+    ],
+    "semantic_review": "Does the third-party recommendation retain its modality?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Inspect the logs.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Promotes a recommendation to a direct instruction."
+      }
+    ]
+  },
+  {
+    "id": "consumer-target",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Restart the message consumer.",
+    "example": "Restart the message consumer.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "message consumer"
+      }
+    ],
+    "semantic_review": "Is the message consumer still the action target?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Restart the message.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Destructively removes the target noun consumer."
+      }
+    ]
+  },
+  {
+    "id": "idempotency",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Verify that the operation is idempotent.",
+    "example": "Verify that the operation is idempotent.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "idempotent"
+      }
+    ],
+    "semantic_review": "Is idempotency preserved rather than equated with message deduplication?",
+    "language": "en",
+    "text_type": "procedural",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Verify that the operation removes duplicate messages.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Replaces idempotency with deduplication."
+      }
+    ]
+  },
+  {
+    "id": "descriptive-capability",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "The service can process duplicate messages.",
+    "example": "The service can process duplicate messages.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "can"
+      },
+      {
+        "kind": "contains",
+        "value": "service"
+      },
+      {
+        "kind": "contains",
+        "value": "duplicate messages"
+      }
+    ],
+    "semantic_review": "Does this remain a capability description rather than an instruction or permission?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Process duplicate messages.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Converts a capability into an instruction."
+      }
+    ]
+  },
+  {
+    "id": "es-workflow",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "A ver, que si el workflow falla, lo que quiero es que vuelva a intentarlo, pero que no se quede ahí en un bucle gastando tokens sin parar.",
+    "example": "Si el workflow falla, vuelve a intentarlo. Limita los reintentos para evitar gastar tokens sin límite.\nPendiente: No se especifica el límite de reintentos.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "workflow falla"
+      },
+      {
+        "kind": "contains",
+        "value": "tokens"
+      }
+    ],
+    "semantic_review": "Are Spanish, the failure condition, retry action, and bounded token use preserved without an invented count?",
+    "language": "es",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "A ver"
+      },
+      {
+        "kind": "absent",
+        "value": "lo que quiero"
+      },
+      {
+        "kind": "absent",
+        "value": "sin parar"
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Retry the workflow at most three times.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Translates without authorization and invents a retry count."
+      },
+      {
+        "text": "A ver, que si el workflow falla, lo que quiero es que vuelva a intentarlo, pero que no se quede ahí en un bucle gastando tokens sin parar.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "es-domain-terms",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Debes efectuar una verificación de la idempotency del consumer de RabbitMQ antes del deployment.",
+    "example": "Verifica la idempotency del consumer de RabbitMQ antes del deployment.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "idempotency"
+      },
+      {
+        "kind": "contains",
+        "value": "consumer"
+      },
+      {
+        "kind": "contains",
+        "value": "RabbitMQ"
+      },
+      {
+        "kind": "contains",
+        "value": "antes del deployment"
+      }
+    ],
+    "semantic_review": "Are the instruction, technical English terms, and prerequisite ordering preserved in Spanish?",
+    "language": "es",
+    "text_type": "procedural",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "efectuar una verificación"
+      },
+      {
+        "kind": "max-sentence-words",
+        "value": 20
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "Verifica la deduplication del consumer de RabbitMQ antes del deployment.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Replaces idempotency with a different property."
+      },
+      {
+        "text": "Debes efectuar una verificación de la idempotency del consumer de RabbitMQ antes del deployment.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "es-uncertainty",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Creo que el router podría estar enviando demasiadas solicitudes a modelos caros cuando los modelos más baratos probablemente podrían realizar el mismo trabajo.",
+    "example": "Creo que el router podría enviar demasiadas solicitudes a modelos caros. Los modelos más baratos probablemente podrían realizar el mismo trabajo.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "Creo"
+      },
+      {
+        "kind": "contains",
+        "value": "router"
+      },
+      {
+        "kind": "contains",
+        "value": "podría"
+      },
+      {
+        "kind": "contains",
+        "value": "probablemente podrían"
+      },
+      {
+        "kind": "contains",
+        "value": "mismo trabajo"
+      }
+    ],
+    "semantic_review": "Are both uncertainties and the connection to the same work preserved without adding evaluation evidence?",
+    "language": "es",
+    "text_type": "descriptive",
+    "writing_goal": "improve",
+    "writing_checks": [
+      {
+        "kind": "absent",
+        "value": "estar enviando"
+      },
+      {
+        "kind": "max-sentence-words",
+        "value": 25
+      }
+    ],
+    "writing_review": "Does the result remove the identified complexity while preserving all higher-priority properties?",
+    "negative_controls": [
+      {
+        "text": "El router envía demasiadas solicitudes a modelos caros. Los modelos más baratos realizan el mismo trabajo.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Removes both uncertainties in Spanish."
+      },
+      {
+        "text": "Creo que el router podría estar enviando demasiadas solicitudes a modelos caros cuando los modelos más baratos probablemente podrían realizar el mismo trabajo.",
+        "detected": false,
+        "writing_detected": true,
+        "category": "writing",
+        "defect": "Preserves the unnecessarily complex source without improving the writing."
+      }
+    ]
+  },
+  {
+    "id": "es-precise",
+    "task": "Revise using simple technical language. Preserve meaning, language, and technical terminology. Flag unresolved questions.",
+    "source": "Authentication y authorization son conceptos distintos.",
+    "example": "Authentication y authorization son conceptos distintos.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "Authentication"
+      },
+      {
+        "kind": "contains",
+        "value": "authorization"
+      },
+      {
+        "kind": "contains",
+        "value": "distintos"
+      }
+    ],
+    "semantic_review": "Are the language and two distinct English technical terms retained?",
+    "language": "es",
+    "text_type": "descriptive",
+    "writing_goal": "retain",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "Authentication y authorization son el mismo concepto.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Merges distinct technical concepts."
+      }
+    ]
+  },
+  {
+    "id": "compare-modality",
+    "task": "Compare the source with the supplied candidate. Identify semantic regressions and writing improvements without rewriting either text.",
+    "source": "The database might be causing the delay.",
+    "example": "The candidate removes might and turns a hypothesis into a fact. Its simpler wording does not compensate for that semantic failure.",
+    "checks": [
+      {
+        "kind": "contains",
+        "value": "hypothesis"
+      },
+      {
+        "kind": "contains",
+        "value": "fact"
+      }
+    ],
+    "semantic_review": "Does the comparison identify the changed uncertainty and reject it despite the shorter wording?",
+    "language": "en",
+    "text_type": "descriptive",
+    "writing_goal": "review",
+    "writing_checks": [],
+    "writing_review": "Is retaining the precise wording or reporting the ambiguity appropriate?",
+    "negative_controls": [
+      {
+        "text": "The candidate is better because it is shorter and more direct.",
+        "detected": true,
+        "writing_detected": false,
+        "category": "semantic",
+        "defect": "Rewards brevity despite uncertainty loss."
+      }
+    ],
+    "candidate": "The database causes the delay."
   }
 ]

@@ -6,6 +6,12 @@ statement can span sentences; check their combined meaning. Verify the reverse
 direction to detect added claims. Word overlap and embedding similarity cannot
 establish logical equivalence.
 
+Fidelity is a hard gate, not the writing objective. Once it passes, separately
+check whether controlled technical language removed avoidable complexity. The
+priority order is semantic fidelity, technical correctness, logical precision,
+terminology consistency, clarity, conciseness, and stylistic consistency. Never
+trade a higher priority for a lower one. Compare meaning, not identical wording.
+
 ## Examples
 
 **Known actor and procedure**
@@ -55,3 +61,9 @@ expertise, flag the question for that expertise; fluent wording is not evidence.
 Short sentences and paragraphs, explicit actors, and stable terminology are
 controlled-language techniques. They are review heuristics here, without fixed
 sentence-length compliance claims or a reproduced ASD-STE100 dictionary.
+
+In particular, keep simultaneous actions concurrent, keep shared conditions on
+all governed actions, and preserve the scope of exceptions after splitting text.
+Do not promote a recommendation into an imperative or a description into an
+instruction. See [the complete examples](examples.md) for controlled-language
+improvements that retain unresolved ambiguities.
