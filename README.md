@@ -14,16 +14,42 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 | Skill | Purpose | Version |
 | --- | --- | --- |
-| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 (prepared) |
+| [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.0 |
+| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution. | 0.1.0 |
+| [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.0 |
+| [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.0 |
+| [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.0 |
+| [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.0 |
+| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 |
+
+The table describes the prepared `0.2.0` collection. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
+
+Examples:
+
+- “Use analyze-problem to challenge this proposal. Inspect available evidence before asking me to decide tradeoffs.”
+- “Use design-architecture to assess this integration, including runtime failures, deployment, and migration. Follow the existing architecture layout.”
+- “Use design-software to choose responsibility owners and contracts. Keep the solution concrete.”
+- “Use write-maintainable-code to implement this behavior and verify affected callers.”
+- “Use create-pr to prepare the title and description from this diff; do not publish.”
+- “Use review-pr to review this branch against main. Separate defects from suggestions and report verification limits.”
+
+Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All six new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
 
 ## Install
 
 With Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
 
-The stable command below installs published `0.1.0`. This branch prepares `0.1.1`; its tag and release are not published yet.
+The stable command below installs published `0.1.0`. This branch prepares collection `0.2.0`; its tag and release are not published yet.
 
 ```sh
 npx skills@1.10.0 add juangcarmona/skills@v0.1.0 --skill write-for-llms
+```
+
+To test this checkout's new collection before publication, substitute its absolute path for the repository source:
+
+```sh
+npx skills@1.10.0 add /absolute/path/to/skills --list
+npx skills@1.10.0 add /absolute/path/to/skills --skill analyze-problem --agent codex --copy
 ```
 
 The CLI asks which agents to target. To select one, append `--agent codex`, `--agent claude-code`, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Omit the release suffix to follow the default branch. Preview discovery with:
@@ -65,13 +91,17 @@ npx --yes markdownlint-cli2@0.24.2
 .venv/bin/python scripts/validate.py
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python evals/evaluate.py self-test
+.venv/bin/python evals/engineering.py self-test
 ```
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
+The [engineering evaluation guide](evals/engineering/README.md) provides 18 cases across the six new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
+
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
+- [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.
 - [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.
 - [Release procedure](docs/releases.md) and [changelog](CHANGELOG.md).

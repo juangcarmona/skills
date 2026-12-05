@@ -246,12 +246,26 @@ class ReleaseTests(unittest.TestCase):
             root = self.clone_fixture(directory)
             self.assertEqual(validation.validate_repository(root), [])
             skill = root / "skills/write-for-llms/SKILL.md"
-            version = (root / "VERSION").read_text().strip()
-            skill.write_text(skill.read_text().replace(f'version: "{version}"', 'version: "9.0.0"') +
+            version = validation.yaml.safe_load(skill.read_text().split("---", 2)[1])["metadata"]["version"]
+            skill.write_text(skill.read_text().replace(f'version: "{version}"', 'version: "invalid"') +
                              "\n[missing](references/missing.md)\n[escape](../../../outside.md)\n", encoding="utf-8")
             errors = validation.validate_repository(root)
             self.assertTrue(any("metadata.version" in error for error in errors))
             self.assertEqual(sum("missing or escaping" in error for error in errors), 2)
+
+    def test_collection_and_skill_versions_are_independent(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = self.clone_fixture(directory)
+            (root / "VERSION").write_text("5.0.0\n")
+            self.assertEqual(validation.validate_repository(root), [])
+
+    def test_links_cannot_depend_on_a_sibling_skill(self):
+        with tempfile.TemporaryDirectory() as directory:
+            root = self.clone_fixture(directory)
+            skill = root / "skills/write-for-llms/SKILL.md"
+            skill.write_text(skill.read_text() + "\n[dependency](../analyze-problem/SKILL.md)\n")
+            errors = validation.validate_repository(root)
+            self.assertTrue(any("independently installable" in error for error in errors))
 
     def test_official_validator_rejects_invalid_name(self):
         with tempfile.TemporaryDirectory() as directory:

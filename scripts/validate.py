@@ -26,8 +26,9 @@ def validate_repository(root):
         text = path.read_text(encoding="utf-8")
         try:
             data = yaml.safe_load(text.split("---", 2)[1])
-            if data.get("metadata", {}).get("version") != version:
-                errors.append(f"{path}: metadata.version differs from VERSION")
+            skill_version = data.get("metadata", {}).get("version")
+            if not isinstance(skill_version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", skill_version):
+                errors.append(f"{path}: metadata.version must be a semantic skill version")
             if data.get("license") != "MIT":
                 errors.append(f"{path}: expected MIT license")
         except (IndexError, AttributeError, yaml.YAMLError) as error:
@@ -47,6 +48,12 @@ def validate_repository(root):
             resolved = (path.parent / unquote(parts.path)).resolve()
             if not resolved.is_relative_to(root.resolve()) or not resolved.exists():
                 errors.append(f"{path.relative_to(root)}: missing or escaping local link: {target}")
+            # Installers can copy one skill folder without the rest of the repository.
+            relative = path.relative_to(root)
+            if relative.parts[0] == "skills" and len(relative.parts) > 2:
+                folder = (root / "skills" / relative.parts[1]).resolve()
+                if not resolved.is_relative_to(folder):
+                    errors.append(f"{relative}: link escapes independently installable skill: {target}")
     return errors
 
 

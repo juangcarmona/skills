@@ -1,6 +1,14 @@
 # Changelog
 
-## 0.1.1 — Unreleased
+## 0.2.0 — Unreleased
+
+- Add independently installable `analyze-problem`, `design-architecture`, `design-software`, `write-maintainable-code`, `create-pr`, and `review-pr` skills, with conditional worked examples.
+- Cover system structure, runtime, deployment, quality, and evolution in architecture; apply SOLID, GRASP, DRY, KISS (Keep It Super Simple), and YAGNI contextually in design and implementation.
+- Add 18 engineering evaluation tasks, labeled adversarial controls, paired prompt export, evidence-bound review scoring, and a four-test retry calibration fixture.
+- Allow independent skill versions, validate skill-local resource links, and check installation of the complete collection in CI.
+- Retain `write-for-llms` at skill version 0.1.1: its verb-first name already matches the collection convention and preserves existing installation paths.
+
+## 0.1.1 — Merged refinement, included in 0.2.0
 
 - Restore controlled technical language as the primary writing method, with explicit vocabulary guidance, rule precedence, and 20/25/6/3 writing targets.
 - Distinguish procedures from descriptions and clarify strict revision and source/candidate comparison without weakening semantic safeguards.
