@@ -4,6 +4,8 @@
 
 - Retain a second 48-attempt Luna/Terra series with three repetitions per condition, three blind Sol 6.1 reviews, calibrated scores, usage and explicit prompt-truncation/delivery limitations. Keep historical scores and unmeasured versions distinct.
 
+- Add independently installable `review-code-security` and `propose-code-security-guardrails` 0.1.0 with conditional .NET and JavaScript/TypeScript profiles, source-evidence guidance, and verifiable control contracts. Add 12 authored security tasks and a five-test invoice authorization fixture; export nested references and bind them to instruction hashes. No model-performance or installed-enforcement claim is made.
+
 - Add advisory installation scope, context, and agent-portability metadata to all ten skills, with an installation/compatibility guide and validation. Bump changed skill patches while preserving recipe bodies and historical experiment bundles.
 
 - Add a dated adversarial-review protocol, frozen skill inventory, experiment retention convention, and per-version evidence history outside installable skills. Retain the first 40-turn Luna/Terra response pilot, Sol 6.1 reviews, calibration, scores, usage, and failures with explicit exploratory limits.

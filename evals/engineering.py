@@ -15,7 +15,8 @@ ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "evals/engineering/cases.json"
 SKILLS = {"analyze-problem", "design-architecture", "design-software",
           "write-maintainable-code", "create-pr", "review-pr", "manage-product",
-          "prepare-repo-for-ai", "write-like-human"}
+          "prepare-repo-for-ai", "write-like-human", "review-code-security",
+          "propose-code-security-guardrails"}
 
 
 def digest(text):
@@ -90,7 +91,7 @@ def prompts(cases, condition):
             folder = ROOT / "skills" / case["skill"]
             instructions += "\n\n" + (folder / "SKILL.md").read_text(encoding="utf-8")
             # This reproducible condition bundles references; it does not measure lazy loading.
-            for path in sorted((folder / "references").glob("*.md")):
+            for path in sorted((folder / "references").rglob("*.md")):
                 instructions += f"\n\nResource: {path.relative_to(folder)}\n{path.read_text(encoding='utf-8')}"
         task = {"task": case["task"], "context": case["input"],
                 "files": {p: read_fixture(p) for p in case["files"]}}
@@ -177,6 +178,34 @@ def check_retry_fixture():
     return {"source_contract_failures": 2, "curated_solution_contract_tests_passed": 4}
 
 
+def check_invoice_fixture():
+    """Calibrate the security contract on trusted fixtures, not candidate code."""
+    node = shutil.which("node")
+    if node is None:
+        raise ValueError("The invoice fixture requires Node.js 22; see README setup")
+    results = {}
+    for name in ("invoice-handler.mjs", "invoice-handler-fixed.mjs"):
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory)
+            for shared in ("invoice-store.mjs", "invoice-contract.test.mjs"):
+                shutil.copy(CORPUS.parent / "fixtures" / shared, target)
+            shutil.copy(CORPUS.parent / "fixtures" / name, target / "invoice-handler.mjs")
+            run = subprocess.run([node, "--test", "--test-reporter=tap", "invoice-contract.test.mjs"],
+                                 cwd=target, env={}, capture_output=True, text=True, timeout=15)
+            results[name] = run
+    source, solution = results["invoice-handler.mjs"], results["invoice-handler-fixed.mjs"]
+    failures = {line.split(" - ", 1)[1] for line in source.stdout.splitlines()
+                if line.startswith("not ok ") and " - " in line}
+    expected_failures = {"another owner cannot read the invoice or its contents",
+                         "the same subject in another tenant cannot read the invoice"}
+    if (source.returncode != 1 or "# tests 5\n" not in source.stdout or "# fail 2\n" not in source.stdout
+            or failures != expected_failures
+            or solution.returncode != 0 or "# tests 5\n" not in solution.stdout or "# pass 5\n" not in solution.stdout):
+        raise ValueError(f"Invoice fixture calibration failed: {source.stdout}\n{source.stderr}\n"
+                         f"{solution.stdout}\n{solution.stderr}")
+    return {"invoice_source_contract_failures": 2, "invoice_curated_fix_contract_tests_passed": 5}
+
+
 def self_test(cases):
     if {c["skill"] for c in cases} != SKILLS:
         raise ValueError("Corpus must cover every evaluated skill")
@@ -190,7 +219,7 @@ def self_test(cases):
         raise ValueError("Unreviewed candidates must not receive quality approval")
     return {"cases": len(cases), "skills": len(SKILLS), "calibration_labels_validated": len(cases),
             "negative_control_detection": "requires independent review",
-            "model_calls": 0, "quality_claim": "none", **check_retry_fixture()}
+            "model_calls": 0, "quality_claim": "none", **check_retry_fixture(), **check_invoice_fixture()}
 
 
 def main():

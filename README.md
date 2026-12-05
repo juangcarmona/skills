@@ -22,6 +22,8 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 | [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.1 | User | Repository |
 | [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.1 | Project | Repository |
 | [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.1 | Project | Repository |
+| [review-code-security](skills/review-code-security/SKILL.md) | Perform a focused source security review with substantiated findings and explicit coverage limits. | 0.1.0 | Project | Repository |
+| [propose-code-security-guardrails](skills/propose-code-security-guardrails/SKILL.md) | Propose stack-appropriate checks, security tests, and delivery gates with verifiable failure behavior. | 0.1.0 | Project | Repository |
 | [write-like-human](skills/write-like-human/SKILL.md) | Draft and revise natural prose with the author's voice, coherent paragraphs, and preserved meaning. | 0.1.1 | User | Text |
 | [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.2 | User | Text |
 
@@ -40,12 +42,16 @@ Examples:
 - “Use write-maintainable-code to implement this behavior and verify affected callers.”
 - “Use create-pr to prepare the title and description from this diff; do not publish.”
 - “Use review-pr to review this branch against main. Separate defects from suggestions and report verification limits.”
+- “Use review-code-security to quickly review this invoice endpoint. Trace ownership and tenant isolation; report evidence and limits.”
+- “Use propose-code-security-guardrails to propose checks for this repository. Include failure behavior and validation; do not apply changes.”
 
-Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All nine new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
+Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. The engineering and security entrypoints stay focused; conditional references provide details and examples only when relevant.
 
 `manage-product` detects ProductShape and recommends project-local adoption when absent. It covers discovery, outcome-oriented priorities, canonical product artifacts, governed Product Changes, impact, and citations. `design-architecture` similarly detects ArcShape and recommends installation and use while respecting existing documents. Neither recommendation silently installs tooling or creates another source of truth.
 
 `prepare-repo-for-ai` audits existing guidance before changing it, keeps root instructions concise, and adds local scope only when needed. Its compatibility reference was checked on 2026-12-05 for Codex, Claude Code, and GitHub-hosted Copilot; the target's actual version and settings decide what loads. `write-like-human` improves voice, continuity, and rhythm while preserving claims and protected content. It complements `write-for-llms` without imposing procedural sentence targets on expressive prose. Neither skill requires another skill to be installed.
+
+`review-code-security` investigates source weaknesses within a declared scope. `propose-code-security-guardrails` independently turns risks and coverage gaps into concrete control proposals. Both load .NET or JavaScript/TypeScript profiles only when relevant; other stacks use the core method and authoritative documentation with explicit coverage limits. Proposals distinguish configured, executed, and enforced controls. These skills do not provide a scanner runtime, certify security, or activate services. See the [security research and design decisions](docs/code-security-research.md).
 
 ## Install
 
@@ -108,7 +114,7 @@ npx --yes markdownlint-cli2@0.24.2
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
-The [engineering evaluation guide](evals/engineering/README.md) provides 34 cases across the nine new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
+The [engineering evaluation guide](evals/engineering/README.md) provides 46 cases across eleven skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. Node.js 22 is required for the security fixture self-test. The retry fixture has four executable contract tests; the invoice fixture has five. These check the evaluation mechanism and curated fixes; they do not establish that a model follows the skills. See the [original 0.2.0 validation note](evals/results/v0.2.0.md) and [security addition checks](evals/results/code-security-v0.1.0.md) for their separate scopes.
 
 The [evaluation history](evals/history.md) tracks evidence by skill version. [Experiment records](evals/experiments/README.md) retain protocols, exact inputs and outputs, available traces, checks, reviews, and refinement links outside the installable skills. The [first Luna/Terra response pilot](evals/experiments/2026-12-05-luna-terra-pilot/report.md) records 40 executor turns, two Sol 6.1 blind reviewers, scores, failures, and explicit limits. The [second series](evals/experiments/2026-12-05-repeated-boundaries/report.md) retains 48 repeated attempts across four selected skills, three Sol 6.1 reviews, mixed scores and incomplete prompt-exposure incidents. Broader task coverage and native-runtime review remain planned. Comparisons keep model/runtime, dataset, rubric, and loading conditions explicit, with contract failures separate from quality and resource use.
 
@@ -117,6 +123,7 @@ The [evaluation history](evals/history.md) tracks evidence by skill version. [Ex
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
 - [Repository preparation and editorial research](docs/repo-and-writing-research.md): dated compatibility, public writing references, and evaluation scope.
 - [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.
+- [Code security research](docs/code-security-research.md): independent review and control-proposal skills, stack routing, and evidence limits.
 - [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.
 - [Release procedure](docs/releases.md) and [changelog](CHANGELOG.md).
