@@ -1,12 +1,12 @@
 # Collection task evaluations
 
-This suite covers nine skills for product management, engineering, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
+This suite covers eleven skills for product management, engineering, security, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
 
 Retain actual execution evidence under [experiment records](../experiments/README.md) and link reviewed scores from the [version history](../history.md). This guide remains the scoring contract; the experiment record adds provenance and longitudinal publication without changing the skill distribution.
 
 ## Corpus
 
-[cases.json](cases.json) contains 34 tasks covering every skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
+[cases.json](cases.json) contains 46 tasks covering every evaluated skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
 
 Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, evidence-based priorities, scoped instructions, version-aware agent adapters, setup trust boundaries, natural voice, uncertainty, protected literals, and already-precise prose.
 
@@ -21,7 +21,7 @@ python3 evals/engineering.py self-test
 python3 -m unittest discover -s tests -v
 ```
 
-The self-test checks coverage, paired export, calibration labels, and that unreviewed output stays unreviewed. It also executes four contract tests on trusted repository fixtures in temporary directories. The intentionally defective retry source fails two; the curated solution passes all four. That verifies a useful regression signal and a reference fix, not model-generated code.
+The self-test checks coverage, paired export, calibration labels, and that unreviewed output stays unreviewed. It also executes contract tests on trusted repository fixtures in temporary directories. The intentionally defective retry source fails two; the curated solution passes all four. The invoice fixture requires Node.js 22: its source fails cross-owner and cross-tenant access checks, and its curated fix passes all five tests. Those outcomes verify regression signals and reference fixes, not model-generated code.
 
 The scoring/export commands never execute candidate output or call a model. The fixture self-test executes only its repository-owned calibration files. Evaluate generated patches in an isolated environment appropriate to the code, without production services, credentials, or implicit permission to access external systems.
 
@@ -34,7 +34,7 @@ python3 evals/engineering.py export --condition skill > evals/runs/engineering-s
 python3 evals/engineering.py export --skill review-pr --condition skill > evals/runs/review-pr.jsonl
 ```
 
-Baseline and skill conditions have identical task inputs. The skill condition includes the complete SKILL.md and bundled Markdown references, explicitly labeled. It does not evaluate discovery or progressive loading. Keep these conditions distinct from native-runtime trials that load references on demand.
+Baseline and skill conditions have identical task inputs. The skill condition includes the complete SKILL.md and bundled Markdown references recursively, explicitly labeled, including nested stack and mechanism profiles. It does not evaluate discovery or progressive loading. Keep these conditions distinct from native-runtime trials that load references on demand. Older cases without nested resources retain their existing prompt construction; changed instruction bundles require new hashes.
 
 Each exported row includes task and instruction hashes. Preserve those fields in its response row, add `text` containing the actual response, and keep `id`. Record model/provider or local runtime, exact revision, timestamp, settings, tools, permitted side effects, and resource limits beside the responses. Freeze the repository commit for reproducibility. Use the same execution conditions and independent sessions for a comparison; obtaining approval for a paid run is separate from preparing this offline suite.
 
@@ -76,3 +76,11 @@ Report results separately by skill and criterion. Preserve contract failures ins
 The preparation cases assess scope, authority, truthful command/loading evidence, version compatibility, and preservation of managed files. They do not execute Codex, Claude Code, or Copilot; their self-test is not native compatibility qualification. Runtime trials should inspect the actual loaded files in the configured environment and record version and scope.
 
 The editorial cases separate fidelity gates from voice and flow judgments. An unchanged precise instruction may pass. Invented anecdotes, altered evidence status, lost disclosures, and changed code or quoted requirements fail their contract. Compare full passages against the supplied brief and samples; phrase counts and authorship-detector scores are not acceptance criteria. These are authored development cases, not independent evidence that a model writes more naturally.
+
+## Security cases and fixture
+
+Six review cases cover unauthorized invoice access, raw SQL construction, safe parameterized/escaped paths, incomplete scans, hostile source comments and credential-like literals, and cross-file shell command construction. Six guardrail cases cover invoice regression prevention, NuGet audit completeness, local-only tool selection, failed or skipped CI evidence, artifact binding, and proposal-only authorization. Every case has a labeled invalid response for reviewer calibration. The self-test validates label structure, not whether a model or reviewer recognizes the defects.
+
+The invoice handler uses synthetic records and injected identity. Five tests cover legitimate owner access, another owner, another tenant with the same subject, missing identity, and absent records. The vulnerable handler fails exactly the two unauthorized-access tests. The curated fix scopes lookup by identifier, tenant, and owner. Tests execute copied fixtures in temporary directories with an empty child environment, excluding inherited credentials and Node preload options. The fixture makes no network calls. This subprocess is not a filesystem or network sandbox. It does not verify HTTP routing, identity validation, a real database, a SAST engine, or remote CI enforcement.
+
+The review and guardrail invoice tasks receive the same vulnerable handler and store, without the curated fix or answer criteria. This is a shared development scenario, not an independent transfer benchmark. To evaluate the handoff, first obtain an actual review, then supply its retained report to a separate guardrail task and verify produced artifacts. No such model trial is claimed by this addition. See [the security validation note](../results/code-security-v0.1.0.md).
