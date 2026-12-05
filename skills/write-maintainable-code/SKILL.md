@@ -4,8 +4,12 @@ description: Implement features, fixes, and bounded refactorings with clear resp
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: software-engineering
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "repository"
+  agent-portability: agnostic
 ---
 
 # Write Maintainable Code

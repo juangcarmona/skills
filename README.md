@@ -12,18 +12,20 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 ## Available skills
 
-| Skill | Purpose | Version |
-| --- | --- | --- |
-| [prepare-repo-for-ai](skills/prepare-repo-for-ai/SKILL.md) | Organize scoped AGENTS.md guidance, references, agent adapters, and verified setup/check entrypoints. | 0.1.0 |
-| [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.0 |
-| [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.0 |
-| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.1 |
-| [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.0 |
-| [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.0 |
-| [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.0 |
-| [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.0 |
-| [write-like-human](skills/write-like-human/SKILL.md) | Draft and revise natural prose with the author's voice, coherent paragraphs, and preserved meaning. | 0.1.0 |
-| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 |
+| Skill | Purpose | Version | Recommended scope | Context |
+| --- | --- | --- | --- | --- |
+| [prepare-repo-for-ai](skills/prepare-repo-for-ai/SKILL.md) | Organize scoped AGENTS.md guidance, references, agent adapters, and verified setup/check entrypoints. | 0.1.1 | User | Repository |
+| [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.1 | Project | Repository |
+| [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.1 | User | Text / repository |
+| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.2 | Project | Repository |
+| [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.1 | User | Repository |
+| [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.1 | User | Repository |
+| [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.1 | Project | Repository |
+| [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.1 | Project | Repository |
+| [write-like-human](skills/write-like-human/SKILL.md) | Draft and revise natural prose with the author's voice, coherent paragraphs, and preserved meaning. | 0.1.1 | User | Text |
+| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.2 | User | Text |
+
+Recommended scope is advisory; every skill supports user and project installation. All recipes are agent-agnostic by design. Context describes typical inputs, not an installation restriction or proof of native compatibility. See the [installation and compatibility guide](docs/installation.md).
 
 The table describes the prepared `0.2.0` collection. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
 

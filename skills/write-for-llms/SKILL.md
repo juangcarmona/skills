@@ -4,8 +4,12 @@ description: Write clear, precise instructions for LLMs using controlled technic
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.1"
+  version: "0.1.2"
   category: communication
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "text"
+  agent-portability: agnostic
 ---
 
 # Write for LLMs

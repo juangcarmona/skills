@@ -4,8 +4,12 @@ description: Draft or revise prose with a natural voice, coherent paragraphs, an
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: communication
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "text"
+  agent-portability: agnostic
 ---
 
 # Write Like a Human

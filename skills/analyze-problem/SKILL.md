@@ -4,8 +4,12 @@ description: Clarify a problem or stress-test a proposed solution before committ
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: software-engineering
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "text, repository"
+  agent-portability: agnostic
 ---
 
 # Analyze Problem

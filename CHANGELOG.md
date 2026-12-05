@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Add advisory installation scope, context, and agent-portability metadata to all ten skills, with an installation/compatibility guide and validation. Bump changed skill patches while preserving recipe bodies and historical experiment bundles.
+
 - Add a dated adversarial-review protocol, frozen skill inventory, experiment retention convention, and per-version evidence history outside installable skills. Retain the first 40-turn Luna/Terra response pilot, Sol 6.1 reviews, calibration, scores, usage, and failures with explicit exploratory limits.
 
 - Add `prepare-repo-for-ai` for scoped AGENTS.md guidance, conditional references, and version-aware agent compatibility, checked on 2026-12-05.

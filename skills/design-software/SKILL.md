@@ -4,8 +4,12 @@ description: Design module, function, and object responsibilities and behavioral
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: software-engineering
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "repository"
+  agent-portability: agnostic
 ---
 
 # Design Software

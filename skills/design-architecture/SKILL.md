@@ -4,8 +4,12 @@ description: Design or assess system boundaries, interactions, deployment, and q
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.1"
+  version: "0.1.2"
   category: software-engineering
+  recommended-scope: project
+  supported-scopes: "user, project"
+  context: "repository"
+  agent-portability: agnostic
 ---
 
 # Design Architecture

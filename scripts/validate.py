@@ -13,6 +13,25 @@ from skills_ref import validate
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def installation_metadata_errors(metadata):
+    """Check this collection's advisory convention, not a universal skill schema."""
+    errors = []
+    lists = {}
+    for key, allowed in (("supported-scopes", {"user", "project"}),
+                         ("context", {"text", "repository"})):
+        value = metadata.get(key)
+        tokens = [token.strip() for token in value.split(",")] if isinstance(value, str) else []
+        if not tokens or any(token not in allowed for token in tokens) or len(tokens) != len(set(tokens)):
+            errors.append(f"metadata.{key} must list distinct supported values: {', '.join(sorted(allowed))}")
+        lists[key] = tokens
+    recommended = metadata.get("recommended-scope")
+    if not isinstance(recommended, str) or recommended not in {"user", "project"} or recommended not in lists["supported-scopes"]:
+        errors.append("metadata.recommended-scope must be user or project and included in supported-scopes")
+    if metadata.get("agent-portability") not in ("agnostic", "tool-specific"):
+        errors.append("metadata.agent-portability must be agnostic or tool-specific")
+    return errors
+
+
 def validate_repository(root):
     errors = []
     version = (root / "VERSION").read_text(encoding="utf-8").strip()
@@ -27,6 +46,7 @@ def validate_repository(root):
         try:
             data = yaml.safe_load(text.split("---", 2)[1])
             skill_version = data.get("metadata", {}).get("version")
+            errors.extend(f"{path}: {error}" for error in installation_metadata_errors(data.get("metadata", {})))
             if not isinstance(skill_version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", skill_version):
                 errors.append(f"{path}: metadata.version must be a semantic skill version")
             if data.get("license") != "MIT":

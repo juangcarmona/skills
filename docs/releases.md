@@ -1,6 +1,6 @@
 # Releases
 
-The prepared collection version is `0.2.0`; `0.1.0` is the latest published release as checked on 2026-12-05. The 0.1.1 writing refinement is merged and included in this collection, with no standalone published 0.1.1 release. Preparing a version does not publish or merge it. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. New skills start at 0.1.0; design-architecture is 0.1.1 after the adoption refinement, and the unchanged writing skill stays at 0.1.1.
+The prepared collection version is `0.2.0`; `0.1.0` is the latest published release as checked on 2026-12-05. The 0.1.1 writing refinement is merged and included in this collection, with no standalone published 0.1.1 release. Preparing a version does not publish or merge it. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. The installation-metadata refinement moves design-architecture and write-for-llms to 0.1.2 and the other eight skills to 0.1.1. Recipe bodies are unchanged; distributed frontmatter and bundle hashes change. Prior experiment scores stay attached to their older versions and are not inherited.
 
 Before a release, update VERSION, changed skills' metadata, CHANGELOG, the README install pin at publication, and the evaluation result note. Until publication, clearly distinguish the prepared version from the stable installation command. Run:
 

@@ -4,8 +4,12 @@ description: Prepare or audit a repository for coding agents. Use to organize AG
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: developer-experience
+  recommended-scope: user
+  supported-scopes: "user, project"
+  context: "repository"
+  agent-portability: agnostic
 ---
 
 # Prepare Repo for AI

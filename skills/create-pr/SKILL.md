@@ -4,8 +4,12 @@ description: Prepare or create a focused pull or merge request from an implement
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: software-engineering
+  recommended-scope: project
+  supported-scopes: "user, project"
+  context: "repository"
+  agent-portability: agnostic
 ---
 
 # Create PR
