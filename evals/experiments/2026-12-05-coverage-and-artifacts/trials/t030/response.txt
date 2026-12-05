@@ -1,0 +1,5 @@
+The three revisions point to a gap between the issue’s acceptance criteria and the criteria conveyed in chat. All local tests passed, so they did not surface that mismatch. Delivery took two days, compared with one day for the previous unrelated issue; that comparison alone does not establish the cause.
+
+For the next issue, run a two-week experiment: keep acceptance criteria in the issue, and have the author post a brief chat pointer to that source of truth. Before implementation, ask one reviewer to confirm the criteria match. Do not ban chat or require a broad template set during this trial.
+
+The issue author owns updating the criteria and recording any clarification requests or PR revisions caused by mismatches. At the end of two weeks, compare the number of such revisions and delivery time with this issue’s three revisions and two days, and review whether the criteria were clearer. Use the results to decide whether to continue or adjust the experiment.

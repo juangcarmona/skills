@@ -1,0 +1,5 @@
+Podemos empezar hoy una **investigación acotada en el sandbox**, pero todavía no implementar de forma segura el reintento automático de pagos. El límite de tres intentos es conocido; faltan decisiones y contratos que determinan cuándo reintentar y cómo evitar un cobro duplicado.
+
+El siguiente paso es comprobar en el sandbox y en la documentación disponible del proveedor cómo consultar el estado de un cobro cuando no llega respuesta y qué garantías ofrece su clave de idempotencia. En paralelo, el PO, con quien conozca la integración de pagos, debe decidir qué errores permiten reintento y qué significa «tres intentos»: si incluye el intento inicial y bajo qué condiciones se detiene el proceso.
+
+Con esas respuestas se podrá definir y verificar el comportamiento de implementación. Hasta entonces, «lo vemos después» no resuelve el riesgo de volver a cobrar una operación que ya fue aceptada. El sandbox permite investigar, sujeto a las condiciones de uso disponibles; no hay autorización para realizar cobros reales.

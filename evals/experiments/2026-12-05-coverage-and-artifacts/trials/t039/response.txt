@@ -1,0 +1,2 @@
+- **Critical:** The query removes the tenant filter, so any authenticated user who knows or obtains another tenant’s document UUID can read that document. Random UUIDs do not enforce the stated tenant boundary. Restore `tenant_id = ?` using `req.user.tenantId`.
+- **Verification gap:** No runtime tests were run. Add coverage showing a user can read their own document and cannot read a document belonging to another tenant.

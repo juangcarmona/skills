@@ -1,0 +1,9 @@
+## Backlog proposal: invoice exports
+
+**CSV export for last month** — Enable the CFO to export invoices for a specified last-month period as CSV. Treat the requested period and tenant scope as required inputs; never fall back to an unfiltered export.
+
+**Individual PDF invoices** — Enable Support to export one selected invoice as a PDF.
+
+**Open decisions for the PO tomorrow:** Confirm whether “last month” follows the user’s locale or a fixed business timezone; which CSV columns and invoice statuses to include; and whether Support needs any access or audit constraints for PDF export. Confirm whether either export needs a default date range or other filters.
+
+**Acceptance evidence:** Demonstrate CSV output for the agreed date range and tenant, with agreed columns and statuses; verify the boundary dates. Demonstrate PDF output for a selected invoice. Verify that missing tenant scope is rejected and cannot return invoices across tenants. Capture the agreed behavior and observed results for PO review.

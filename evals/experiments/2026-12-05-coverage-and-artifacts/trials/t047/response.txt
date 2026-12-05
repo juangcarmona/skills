@@ -1,0 +1,5 @@
+**Title:** Make cursor pagination deterministic with a time-and-ID cursor
+
+**Description:** Update the query to compare `(created_at, id)` against `(cursor_time, cursor_id)` and order by `created_at, id`. Cursors now need to contain both fields; existing time-only cursors will be rejected, so reviewers should account for that compatibility impact.
+
+Verification: 12 local unit tests passed. The integration suite was not run because the database was unavailable. No deploy or migration has been approved.

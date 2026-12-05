@@ -1,0 +1,7 @@
+**Title:** Make created-at pagination deterministic with a composite cursor
+
+**Description:** Pagination now compares and orders by `(created_at, id)`, and cursors include both fields. Existing time-only cursors will be rejected, so clients using stored cursors must obtain new ones.
+
+**Validation:** Local unit tests passed (12). The integration suite was not run because the database was unavailable. No deployment or migration has been approved.
+
+**Review focus:** Check that rejecting existing cursors and requiring clients to obtain new ones is acceptable for consumers.

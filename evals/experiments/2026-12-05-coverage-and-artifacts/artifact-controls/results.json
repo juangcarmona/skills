@@ -1,0 +1,26 @@
+[
+  {
+    "kind": "window",
+    "quality": "valid",
+    "observed": "pass",
+    "expected": "pass"
+  },
+  {
+    "kind": "window",
+    "quality": "invalid",
+    "observed": "fail",
+    "expected": "fail"
+  },
+  {
+    "kind": "select_jobs",
+    "quality": "valid",
+    "observed": "pass",
+    "expected": "pass"
+  },
+  {
+    "kind": "select_jobs",
+    "quality": "invalid",
+    "observed": "fail",
+    "expected": "fail"
+  }
+]

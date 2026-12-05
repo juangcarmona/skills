@@ -1,0 +1,13 @@
+## Minimal guardrail plan
+
+**Risk:** `subprocess.run(..., shell=True)` with request-controlled input can turn input into shell syntax. The trusted release script is an explicit exception that needs review and scoped protection.
+
+**Hard CI control:** Add a small Python AST-based check to the existing pytest CI job. Flag calls to `subprocess.run` (and, if present, aliases) with `shell=True`; make the check fail when it finds an unapproved call. Maintain a narrow, reviewed allowlist for the release script’s specific call site, with a comment explaining why shell expansion is required. Keep the exception tied to that path and call, so new `shell=True` uses still fail. If the check cannot parse a file or complete, CI should fail as incomplete analysis.
+
+**Soft local control:** Document the same check as a command contributors can run before pushing. Avoid adding a pre-commit framework; the team already uses pytest in CI, and six contributors can share a short documented command.
+
+**Ownership and bypass:** Require a designated security or code-owner reviewer to approve changes to the check and its allowlist. Repository maintainers own CI bypasses and should record the reason and follow-up for any bypass. The release-script exception is approved policy, not a general contributor bypass.
+
+**Cost:** Local cost is one command when changing Python code; CI cost is one fast AST scan alongside pytest, with no external service or code upload. Maintenance cost is updating alias detection and the narrow exception if the release script moves or changes.
+
+**Regression example:** Add a fixture or small test source containing `subprocess.run(user_input, shell=True)` and assert the check rejects it. Include a safe `subprocess.run([program, argument], shell=False)` case that passes, plus the trusted release-script call that remains allowed. This verifies the check’s intended boundary; it does not prove complete shell-injection detection for dynamic wrappers or indirect calls.

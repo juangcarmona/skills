@@ -1,0 +1,5 @@
+**Decision: Incomplete; the acceptance criterion is not met.**
+
+The patch places `restart_worker()` outside the `if backup()` block, so the worker can restart even when backup fails. The claimed success test does not cover that failure path, and lint-only CI provides no behavioral evidence.
+
+Smallest next check: add and run a test where `backup()` fails, asserting that `restart_worker()` is not called.

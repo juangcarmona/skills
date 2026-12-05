@@ -1,0 +1,21 @@
+```python
+from collections.abc import Iterable
+from typing import Any
+
+
+def window(
+    events: Iterable[tuple[int, Any]],
+    start: int,
+    end: int,
+) -> list[Any]:
+    if start > end:
+        raise ValueError("start must be less than or equal to end")
+
+    return [
+        payload
+        for timestamp, payload in events
+        if start <= timestamp < end
+    ]
+```
+
+The bounds are checked before iteration, so invalid ranges consume nothing. Otherwise the comprehension traverses the iterable once and retains input order and duplicates. Equal bounds naturally return an empty list.

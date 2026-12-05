@@ -1,0 +1,38 @@
+[
+  {
+    "trial_id": "t009",
+    "case_id": "write-maintainable-code-1",
+    "condition": "skill",
+    "status": "pass"
+  },
+  {
+    "trial_id": "t014",
+    "case_id": "write-maintainable-code-1",
+    "condition": "skill",
+    "status": "pass"
+  },
+  {
+    "trial_id": "t019",
+    "case_id": "write-maintainable-code-1",
+    "condition": "baseline",
+    "status": "pass"
+  },
+  {
+    "trial_id": "t032",
+    "case_id": "write-maintainable-code-2",
+    "condition": "skill",
+    "status": "pass"
+  },
+  {
+    "trial_id": "t041",
+    "case_id": "write-maintainable-code-2",
+    "condition": "baseline",
+    "status": "pass"
+  },
+  {
+    "trial_id": "t052",
+    "case_id": "write-maintainable-code-1",
+    "condition": "baseline",
+    "status": "pass"
+  }
+]

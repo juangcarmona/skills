@@ -1,0 +1,12 @@
+{
+  "cases": 66,
+  "skills": 16,
+  "calibration_labels_validated": 66,
+  "negative_control_detection": "requires independent review",
+  "model_calls": 0,
+  "quality_claim": "none",
+  "source_contract_failures": 2,
+  "curated_solution_contract_tests_passed": 4,
+  "invoice_source_contract_failures": 2,
+  "invoice_curated_fix_contract_tests_passed": 5
+}

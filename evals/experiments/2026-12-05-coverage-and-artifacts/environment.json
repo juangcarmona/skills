@@ -1,0 +1,9 @@
+{
+  "artifact_python": "Python 3.14.4",
+  "bubblewrap": "bubblewrap 0.11.1",
+  "local_codex": "codex-cli 0.172.0",
+  "collaboration_runtime": "Per-session cli_version recorded in run.json; not inferred from installed executable.",
+  "native_isolation": "Synthetic writable home mounted at unchanged HOME path; host home/config/credentials absent; network namespace unshared; no model turns.",
+  "ambient_context": "Fresh fork_turns=none contexts still inherit runtime system/developer instructions, AGENTS.md and available-skill metadata. They are not zero-context model calls. No forbidden toolkit was loaded.",
+  "available_metadata": "Visible tool events, model aliases, cli_version, cumulative usage and task timestamps. Private ambient account/configuration and internal reasoning excluded."
+}

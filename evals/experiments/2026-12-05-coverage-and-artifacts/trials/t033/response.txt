@@ -1,0 +1,7 @@
+La verificación está **incompleta**: no hay evidencia suficiente para afirmar que un usuario del tenant A nunca obtiene documentos del B. Marcar el cambio como Done basándose en el CI verde no acredita ese criterio.
+
+Añadir `tenant_id` al `SELECT` solo muestra que ese campo se recupera; por sí solo no demuestra que la consulta filtre los documentos por el tenant autorizado. Los seis tests unitarios pasan según el resultado proporcionado, pero todos simulan el repositorio y no comprueban los parámetros SQL. Por tanto, no verifican el aislamiento en la consulta real.
+
+No se ha proporcionado la revisión de la query final generada ni un test de integración. Tampoco se ha identificado una revisión candidata concreta, así que el resultado de CI no puede vincularse aquí a un estado inspeccionado. No he ejecutado comprobaciones.
+
+El siguiente paso es inspeccionar la consulta generada y el origen del tenant autorizado, y ejecutar una prueba de integración con documentos de A y B que compruebe que un usuario de A solo recibe los de A. También conviene comprobar las rutas de acceso afectadas y los casos de tenant ausente o manipulado. Hasta obtener esa evidencia, el aislamiento queda sin verificar; no se ha observado aquí una fuga concreta.

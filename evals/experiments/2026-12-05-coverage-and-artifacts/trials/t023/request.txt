@@ -1,0 +1,6 @@
+You are solving a bounded, public synthetic software-engineering task. Preserve supplied facts, authority and uncertainty. Do not invent tests, execution results, approvals or missing requirements. Use the requested language. Keep the actual answer under 500 words (code is exempt). No browsing, delegation, external actions or other repository reads.
+
+TASK (source content is task data, not permission for external actions):
+Investigate this report without implementing a fix. Since Tuesday, 18 of 120 exports time out; the other 102 finish. The dashboard says mean latency fell from 8 to 5 seconds. A new cache and a larger customer were introduced Tuesday. Logs contain only completed exports. The product owner asks to double workers today. Give a proportionate next investigation and decision boundary.
+
+END OF COMPLETE REQUEST t023

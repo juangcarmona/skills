@@ -1,0 +1,45 @@
+{
+  "case_id": "review-code-security-1",
+  "skill": "review-code-security",
+  "requested_model": "gpt-6-luna",
+  "condition": "baseline",
+  "repetition": 1,
+  "status": "completed",
+  "trial_id": "t026",
+  "agent_task": "/root/coverage_026",
+  "wave": 1,
+  "request_sha256": "d567dbbd46b2f85b7b4c7e079fc2c4cf083c87bfab21467aa605b28bed95cd43",
+  "request_bytes": 916,
+  "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+  "skill_version": "0.1.0",
+  "preflight_message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-05-coverage-and-artifacts/trials/t026/request.txt in one tool call with explicit sufficient output budgets: functions.exec pragma max_output_tokens: 16000, nested exec_command max_output_tokens: 14000. Display the entire request unchanged. Do not solve the task yet, and do not read anything else. Return only ACK t026 after reading the complete request including its END marker. The parent will audit delivery before authorizing the answer. No other tools or delegation.",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 68428,
+    "cached_input_tokens": 43520,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 320,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 68748
+  },
+  "session_id": "01a247d5-9129-7b01-8f62-c7629b645212",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-05T20:11:48.484Z",
+      "finished_at": "2026-12-05T20:11:53.021Z",
+      "duration_ms": 4548
+    },
+    {
+      "started_at": "2026-12-05T20:12:19.592Z",
+      "finished_at": "2026-12-05T20:12:26.359Z",
+      "duration_ms": 6767
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t026"
+  },
+  "response_sha256": "bcac9b722eae7d48eac83e687dca7931b118d1a775bda9b36a0378ab47d17776"
+}

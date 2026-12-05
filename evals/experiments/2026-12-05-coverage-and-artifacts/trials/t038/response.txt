@@ -1,0 +1,7 @@
+Podemos empezar hoy una **investigación acotada en el sandbox**, pero no implementar todavía el reintento automático de forma segura. Conocemos el límite de tres intentos; faltan decisiones y contratos que determinan si un reintento puede provocar un cobro duplicado.
+
+El siguiente paso es comprobar en el sandbox y en la documentación disponible del proveedor cómo se identifica una operación, cómo se consulta su resultado tras una respuesta perdida y qué garantías ofrece su clave de idempotencia. El equipo de pagos o la persona responsable de la integración puede hacer esa investigación y traer ejemplos verificables. El PO y las personas responsables de pagos deben decidir qué errores permiten reintentar y qué hacer cuando el resultado sigue siendo incierto.
+
+La investigación puede darse por suficiente cuando se conozca un mecanismo verificable para distinguir esos estados y se hayan acordado los errores que admiten reintento; si el proveedor no ofrece esa garantía, hará falta decidir cómo tratar ese caso antes de implementarlo. El sandbox disponible permite explorar, aunque no hay evidencia aquí de que esté configurado o sea accesible. No hay autorización para realizar cobros reales.
+
+Que el PO quiera empezar hoy permite avanzar en la investigación, pero «lo vemos después» no resuelve las decisiones necesarias para implementar el comportamiento.

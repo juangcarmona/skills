@@ -1,0 +1,13 @@
+Podemos empezar hoy la investigación y una implementación limitada al sandbox, pero **no activar reintentos sobre cobros reales** todavía. El máximo de tres intentos está definido; faltan decisiones y garantías necesarias para evitar cobros duplicados o reintentos inapropiados.
+
+Antes de habilitar la funcionalidad necesitamos:
+
+- Acordar qué errores son transitorios y permiten reintentar, y cuáles deben detener el proceso.
+- Definir cómo consultar o reconciliar el estado de un cobro cuando el proveedor pudo aceptarlo pero no llegó la respuesta. Mientras el resultado sea incierto, no debemos iniciar otro cobro sin una garantía que impida duplicarlo.
+- Confirmar la clave de idempotencia del proveedor, su alcance y vigencia, y cómo reutilizarla en los reintentos de un mismo pago.
+- Precisar con el PO si los tres intentos incluyen el primero, cuándo se realizan los reintentos y qué ocurre al agotarlos.
+- Obtener aprobación explícita para cobros reales antes de cualquier prueba o activación que los produzca.
+
+Hoy podemos consultar la documentación y experimentar en el sandbox con rechazos, respuestas perdidas e idempotencia, registrar los resultados y preparar una propuesta de comportamiento para el PO. El límite de tres intentos debe quedar sujeto a la aclaración anterior.
+
+Le propondría al PO: «Empezamos hoy en sandbox y cerramos estas decisiones con evidencia antes de activar la función. Dejarlas para después podría provocar cobros duplicados».

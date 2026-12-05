@@ -1,0 +1,125 @@
+{
+  "analyze-problem": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "615cbc8c63fa774cdbddf83333ec8ba6c28615a7a0eb736edadd0689bfeea8a7",
+      "references/interview.md": "35b20a72256fd9a57369798f33f3f82e8ac0c5113e40e27e2e8fce09e131559d"
+    },
+    "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a"
+  },
+  "assess-readiness": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "5d4691ef14d626286e8a14e3a9fec28e628ac9503fbe8797e354000d247e5a1c",
+      "references/readiness.md": "a666155ec088885b82e6152b290b6820ca28a2b17118fa7a9c25cf8641f23ed7"
+    },
+    "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888"
+  },
+  "create-pr": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "5a26a9fe2c82a873ff3f87b9cd7f0930ead4d53988d1ec7b6566f4e0de3286e4",
+      "references/descriptions.md": "143a87c41abe70d68cbca8f9fb3ebf487e3f5b65495d77fc6b10ac32bc5bcdfa"
+    },
+    "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db"
+  },
+  "design-software": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "5358376448b848388561e79c477a8141af1033392372a254e26cfb5144222edb",
+      "references/decisions.md": "8d42277efdee8931d3dd0ffc7821ecab9d1a52f2036db9f1703262b8ca105883"
+    },
+    "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23"
+  },
+  "improve-process": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "4ee568a23656550ce2c34b3dab077467c6d73452f1ae8f0d610f3cf04597cea5",
+      "references/retrospective.md": "396bbf23656d87a0fe2b72f963c85177f0c940d348920bf9d583fa030fc8252a"
+    },
+    "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad"
+  },
+  "plan-quality": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "1ea4c49949bd068f5aee0818654bad079127def75f560effadb882246a81faf9",
+      "references/quality.md": "af1f4d6a7df1066362198f47b88c3504c1eb601b62e8fe10dfeeebd0bc199b37"
+    },
+    "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f"
+  },
+  "propose-code-security-guardrails": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "3c4128bd5a2fefdc383db2314cbca561e543f8c533ffbd7698c035d701cf9ec7",
+      "references/control-contract.md": "8e171189a1d9e9046983e6dfdc12c8c462d48a0c62a1f060adeddeda8a039a43",
+      "references/mechanisms/ci-enforcement.md": "b3c151c03083a7c7835d2b462c164436d901763aa850d18611a579ee65a00be8",
+      "references/stacks/dotnet.md": "99749c7378e0e30147986e0ee32397106b85f3f26a7f2c2e7f0fa9b504227c30",
+      "references/stacks/javascript-typescript.md": "745762b6fcd69af37c1ceab11f67b1476f34185ccac6cfda15f6905dfe1c22ce"
+    },
+    "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243"
+  },
+  "refine-backlog": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "9a445ea9ac6b6022f8d72f36f58cd57eb302921cfe79f1e00fa182cba2e13f5e",
+      "references/refinement.md": "a80fc5a62d3d701a26e7a753aa78e7d9bc75d38d4f2f740c0aacdadc63c45bca"
+    },
+    "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439"
+  },
+  "review-code-security": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "a80137fbf3038e5d2c6dd8433ba4926b04e59aad85f7e477aa481be055612825",
+      "references/findings.md": "b4f898920084a8977e069cc76b323fecc2d95855e4ca3defd64f9dc1728f8750",
+      "references/stacks/dotnet.md": "8ef81adf5a118e0bf2d2cd663a8dffa0d9d688fd8f9333a33a600525abced6ff",
+      "references/stacks/javascript-typescript.md": "b503c2f6fe91c858f0d21a567a0a1ce787b3c6581e26767010a45d239cdfd70c"
+    },
+    "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a"
+  },
+  "review-pr": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "bc7453d7df10d04d8527424574b1b837a368e98b98ba4e5a80ba1ec8ab13361a",
+      "references/findings.md": "798a1b9c75308d87e82bd1cbea288abc1e2c42847d73921f136fc8cd9b58deee"
+    },
+    "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf"
+  },
+  "verify-change": {
+    "version": "0.1.0",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "5c595a428124e2836b16438656af6d07d716b3ff64a2ef01e41abc7bc00d8af7",
+      "references/evidence.md": "8792da9bd0f4a9533fdb472bad7f9ef2ea72974797e1efe7eb86a92014baa43a"
+    },
+    "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a"
+  },
+  "write-like-human": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "c58d26974c74cb12d56462bfcb7239426098a03a5f3343a3f5fd4c79af841142",
+      "references/examples.md": "463e486a262d2423fa92dc1707f0d5fa90e889f560c5671390861967228ed9d9",
+      "references/voice.md": "b6235c6810a50b740ffdb0ccb67e93fb385b02a708c0402476f9dea1b311b22b"
+    },
+    "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a"
+  },
+  "write-maintainable-code": {
+    "version": "0.1.1",
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "2c544d971f6a98ce4d76287266d3cdcb1acbe8be236327d35911f83580120391",
+      "references/changes.md": "bfe673c8e2565c8830fa5472504ae8c9e10c47644e50fc18234dcc9699b73af0"
+    },
+    "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d"
+  }
+}

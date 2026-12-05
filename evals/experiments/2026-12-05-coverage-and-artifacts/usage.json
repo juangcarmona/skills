@@ -1,0 +1,40 @@
+[
+  {
+    "role": "generator",
+    "sessions": 60,
+    "sessions_with_usage": 60,
+    "tokens": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 4054528,
+      "input_tokens": 4347229,
+      "output_tokens": 17783,
+      "reasoning_output_tokens": 285,
+      "total_tokens": 4365012
+    },
+    "cumulative_duration_ms": 653667,
+    "runtime_versions": [
+      "0.163.0"
+    ],
+    "exact_revision": null,
+    "monetary_cost": null
+  },
+  {
+    "role": "reviewer",
+    "sessions": 6,
+    "sessions_with_usage": 6,
+    "tokens": {
+      "cache_write_input_tokens": 0,
+      "cached_input_tokens": 347904,
+      "input_tokens": 407676,
+      "output_tokens": 37104,
+      "reasoning_output_tokens": 581,
+      "total_tokens": 444780
+    },
+    "cumulative_duration_ms": 795095,
+    "runtime_versions": [
+      "0.163.0"
+    ],
+    "exact_revision": null,
+    "monetary_cost": null
+  }
+]

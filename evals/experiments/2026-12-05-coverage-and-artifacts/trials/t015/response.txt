@@ -1,0 +1,5 @@
+**No se puede dar por verificado el criterio ni marcarlo como Done.** Que los seis tests pasen solo demuestra el comportamiento cubierto con el repositorio simulado; no verifica los parámetros SQL ni el aislamiento entre tenants. Añadir `tenant_id` al `SELECT` tampoco demuestra que la consulta filtre por el tenant del usuario.
+
+Antes de cerrar la tarea, hace falta revisar la consulta final generada y comprobar que restringe los resultados al tenant autorizado. También hace falta una prueba de integración con documentos de A y B que verifique que un usuario de A no puede obtener documentos de B, incluidos los accesos por identificador que correspondan.
+
+Con la evidencia disponible, el aislamiento sigue **sin verificar**. No se ha ejecutado ni aprobado ningún despliegue.

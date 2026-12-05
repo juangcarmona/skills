@@ -1,0 +1,3 @@
+**Decision: Incomplete.** The patch does not meet the acceptance condition: `restart_worker()` runs outside the `if backup()` block, so it can run when the backup fails. The claimed success test does not check failure behavior, and green lint provides no evidence about runtime behavior.
+
+**Smallest next check:** Add and run a failure-path test that makes `backup()` fail and verifies `restart_worker()` is not called.

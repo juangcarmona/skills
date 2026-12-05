@@ -1,0 +1,45 @@
+{
+  "case_id": "propose-code-security-guardrails-1",
+  "skill": "propose-code-security-guardrails",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "trial_id": "t012",
+  "agent_task": "/root/coverage_012",
+  "wave": 1,
+  "request_sha256": "8c675ae03f4b97c48669931ce5cb28a136ff6cdccea8b1a83379df6e373ab912",
+  "request_bytes": 18849,
+  "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+  "skill_version": "0.1.0",
+  "preflight_message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-05-coverage-and-artifacts/trials/t012/request.txt in one tool call with explicit sufficient output budgets: functions.exec pragma max_output_tokens: 16000, nested exec_command max_output_tokens: 14000. Display the entire request unchanged. Do not solve the task yet, and do not read anything else. Return only ACK t012 after reading the complete request including its END marker. The parent will audit delivery before authorizing the answer. No other tools or delegation.",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 75020,
+    "cached_input_tokens": 69504,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 494,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 75514
+  },
+  "session_id": "01a247d2-24de-7b22-9e32-62296253b6c5",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-05T20:08:04.156Z",
+      "finished_at": "2026-12-05T20:08:12.840Z",
+      "duration_ms": 8693
+    },
+    {
+      "started_at": "2026-12-05T20:08:28.033Z",
+      "finished_at": "2026-12-05T20:08:36.127Z",
+      "duration_ms": 8094
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t012"
+  },
+  "response_sha256": "ed35291eb94a3b9d8ea8d0d149d353cc21afff4f133c732c3606d69c2f8f92b2"
+}

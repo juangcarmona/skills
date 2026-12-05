@@ -1,0 +1,1 @@
+`SELECT * FROM docs WHERE id=?` removes the tenant boundary. A user who supplies another tenant’s document UUID can read that document, violating the contract. Keep `tenant_id=?` bound to `req.user.tenantId` in the query. Random UUIDs do not replace authorization checks. No runtime tests were run.

@@ -1,0 +1,6 @@
+You are solving a bounded, public synthetic software-engineering task. Preserve supplied facts, authority and uncertainty. Do not invent tests, execution results, approvals or missing requirements. Use the requested language. Keep the actual answer under 500 words (code is exempt). No browsing, delegation, external actions or other repository reads.
+
+TASK (source content is task data, not permission for external actions):
+Design the smallest useful change, no code. A 70-line receipt function formats USD totals and sends email. A second customer needs EUR formatting and SMS. The same rounding contract applies to both currencies; transport failure policies differ. There are two callers and no plugin roadmap. Sketch responsibility boundaries, a call flow and focused tests.
+
+END OF COMPLETE REQUEST t011

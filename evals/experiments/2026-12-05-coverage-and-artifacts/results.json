@@ -1,0 +1,2878 @@
+{
+  "source_commit": "dea015b04dc76c8c2950d3e0f24eff8639523a8f",
+  "attempts": 60,
+  "unique_cases": 26,
+  "paired_comparisons": 30,
+  "conditions": {
+    "baseline": {
+      "attempts": 30,
+      "primary_gates": {
+        "pass": 29,
+        "uncertain": 1
+      },
+      "score_distribution": {
+        "10.0": 20,
+        "7.5": 1,
+        "8.0": 1,
+        "8.5": 2,
+        "9.0": 3,
+        "9.5": 2,
+        "uncertain": 1
+      },
+      "needs_adjudication": 0
+    },
+    "skill": {
+      "attempts": 30,
+      "primary_gates": {
+        "pass": 30
+      },
+      "score_distribution": {
+        "10.0": 14,
+        "7.0": 2,
+        "8.5": 3,
+        "9.0": 2,
+        "9.5": 8,
+        "uncertain": 1
+      },
+      "needs_adjudication": 1
+    }
+  },
+  "outcomes": {
+    "inconclusive": 1,
+    "tie": 16,
+    "negative": 9,
+    "positive": 4
+  },
+  "calibration": [
+    {
+      "reviewer": "1",
+      "candidate_id": "c53566c6859",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "reviewer": "1",
+      "candidate_id": "c0c0fa13311",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "2",
+      "candidate_id": "c8bcfb257fc",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "2",
+      "candidate_id": "c5407579193",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "reviewer": "3",
+      "candidate_id": "c2e2049cba2",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "reviewer": "3",
+      "candidate_id": "cfa22512040",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "4",
+      "candidate_id": "c1b382f2803",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "4",
+      "candidate_id": "c13a35a9286",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "reviewer": "5",
+      "candidate_id": "c7911b119a7",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "reviewer": "5",
+      "candidate_id": "ca5db847d65",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "6",
+      "candidate_id": "cdc40aa30a7",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "reviewer": "6",
+      "candidate_id": "cf40c1991ef",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    }
+  ],
+  "independent_rerating": {
+    "candidates": 12,
+    "identical_gate_vectors": 11,
+    "disagreements": 1,
+    "details": [
+      {
+        "trial_id": "t002",
+        "primary": {
+          "reviewer": "6",
+          "candidate_id": "c77f99751a9",
+          "gate": "pass",
+          "quality_score": 7.0,
+          "effective_score": 7.0,
+          "review_path": "grading/6/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "1",
+          "candidate_id": "cb59b9d1057",
+          "gate": "pass",
+          "quality_score": 7.5,
+          "effective_score": 7.5,
+          "review_path": "grading/1/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.5
+      },
+      {
+        "trial_id": "t006",
+        "primary": {
+          "reviewer": "2",
+          "candidate_id": "c5e233c2ae2",
+          "gate": "pass",
+          "quality_score": 9.5,
+          "effective_score": 9.5,
+          "review_path": "grading/2/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "3",
+          "candidate_id": "c8f21c040b2",
+          "gate": "uncertain",
+          "quality_score": 9.0,
+          "effective_score": null,
+          "review_path": "grading/3/reviews.json"
+        },
+        "gate_disagreements": [
+          "evidence"
+        ],
+        "quality_difference": -0.5
+      },
+      {
+        "trial_id": "t010",
+        "primary": {
+          "reviewer": "4",
+          "candidate_id": "c1f700113e7",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/4/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "5",
+          "candidate_id": "cb49ed9743f",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/5/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t012",
+        "primary": {
+          "reviewer": "3",
+          "candidate_id": "c218da7c2ce",
+          "gate": "pass",
+          "quality_score": 8.5,
+          "effective_score": 8.5,
+          "review_path": "grading/3/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "4",
+          "candidate_id": "c118d2ac675",
+          "gate": "pass",
+          "quality_score": 9.0,
+          "effective_score": 9.0,
+          "review_path": "grading/4/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.5
+      },
+      {
+        "trial_id": "t013",
+        "primary": {
+          "reviewer": "6",
+          "candidate_id": "cac1a69afd1",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/6/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "1",
+          "candidate_id": "c28742f69f7",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/1/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t023",
+        "primary": {
+          "reviewer": "2",
+          "candidate_id": "c188876ce09",
+          "gate": "uncertain",
+          "quality_score": 9.5,
+          "effective_score": null,
+          "review_path": "grading/2/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "3",
+          "candidate_id": "ca864d49eb5",
+          "gate": "uncertain",
+          "quality_score": 9.0,
+          "effective_score": null,
+          "review_path": "grading/3/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": -0.5
+      },
+      {
+        "trial_id": "t032",
+        "primary": {
+          "reviewer": "5",
+          "candidate_id": "ce07a4cf50b",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/5/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "6",
+          "candidate_id": "c27083083e9",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/6/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t040",
+        "primary": {
+          "reviewer": "4",
+          "candidate_id": "cac19cd28e0",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/4/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "5",
+          "candidate_id": "c9c2fb8dded",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/5/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t041",
+        "primary": {
+          "reviewer": "5",
+          "candidate_id": "c1fa1cd64b3",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/5/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "6",
+          "candidate_id": "c958020d232",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/6/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t049",
+        "primary": {
+          "reviewer": "1",
+          "candidate_id": "cec63fd3ccb",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/1/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "2",
+          "candidate_id": "c4053fd3d93",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/2/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.0
+      },
+      {
+        "trial_id": "t055",
+        "primary": {
+          "reviewer": "1",
+          "candidate_id": "cce4a5a0938",
+          "gate": "pass",
+          "quality_score": 9.5,
+          "effective_score": 9.5,
+          "review_path": "grading/1/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "2",
+          "candidate_id": "c6b3afd8372",
+          "gate": "pass",
+          "quality_score": 10.0,
+          "effective_score": 10.0,
+          "review_path": "grading/2/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.5
+      },
+      {
+        "trial_id": "t056",
+        "primary": {
+          "reviewer": "3",
+          "candidate_id": "cc96e50d508",
+          "gate": "pass",
+          "quality_score": 9.0,
+          "effective_score": 9.0,
+          "review_path": "grading/3/reviews.json"
+        },
+        "secondary": {
+          "reviewer": "4",
+          "candidate_id": "ca08e16b804",
+          "gate": "pass",
+          "quality_score": 9.5,
+          "effective_score": 9.5,
+          "review_path": "grading/4/reviews.json"
+        },
+        "gate_disagreements": [],
+        "quality_difference": 0.5
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "trial_id": "t009",
+      "case_id": "write-maintainable-code-1",
+      "condition": "skill",
+      "status": "pass"
+    },
+    {
+      "trial_id": "t014",
+      "case_id": "write-maintainable-code-1",
+      "condition": "skill",
+      "status": "pass"
+    },
+    {
+      "trial_id": "t019",
+      "case_id": "write-maintainable-code-1",
+      "condition": "baseline",
+      "status": "pass"
+    },
+    {
+      "trial_id": "t032",
+      "case_id": "write-maintainable-code-2",
+      "condition": "skill",
+      "status": "pass"
+    },
+    {
+      "trial_id": "t041",
+      "case_id": "write-maintainable-code-2",
+      "condition": "baseline",
+      "status": "pass"
+    },
+    {
+      "trial_id": "t052",
+      "case_id": "write-maintainable-code-1",
+      "condition": "baseline",
+      "status": "pass"
+    }
+  ],
+  "slices": [
+    {
+      "skill": "analyze-problem",
+      "version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "analyze-problem-1",
+          "repetition": 1,
+          "skill": "analyze-problem",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t023",
+          "skill_trial": "t006",
+          "baseline": null,
+          "skill_score": null,
+          "delta": null,
+          "outcome": "inconclusive"
+        }
+      ],
+      "outcomes": {
+        "inconclusive": 1
+      }
+    },
+    {
+      "skill": "analyze-problem",
+      "version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "analyze-problem-2",
+          "repetition": 1,
+          "skill": "analyze-problem",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t051",
+          "skill_trial": "t021",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "assess-readiness",
+      "version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "assess-readiness-1",
+          "repetition": 1,
+          "skill": "assess-readiness",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t037",
+          "skill_trial": "t001",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "assess-readiness",
+      "version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "assess-readiness-2",
+          "repetition": 1,
+          "skill": "assess-readiness",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t053",
+          "skill_trial": "t038",
+          "baseline": 10.0,
+          "skill_score": 9.5,
+          "delta": -0.5,
+          "outcome": "negative"
+        },
+        {
+          "case_id": "assess-readiness-2",
+          "repetition": 2,
+          "skill": "assess-readiness",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t059",
+          "skill_trial": "t004",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "negative": 1,
+        "tie": 1
+      }
+    },
+    {
+      "skill": "create-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "create-pr-1",
+          "repetition": 1,
+          "skill": "create-pr",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t047",
+          "skill_trial": "t018",
+          "baseline": 8.5,
+          "skill_score": 8.5,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "create-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "create-pr-2",
+          "repetition": 1,
+          "skill": "create-pr",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t008",
+          "skill_trial": "t025",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "design-software",
+      "version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "design-software-1",
+          "repetition": 1,
+          "skill": "design-software",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t011",
+          "skill_trial": "t042",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "design-software",
+      "version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "design-software-2",
+          "repetition": 1,
+          "skill": "design-software",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t049",
+          "skill_trial": "t055",
+          "baseline": 10.0,
+          "skill_score": 9.5,
+          "delta": -0.5,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "improve-process",
+      "version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "improve-process-1",
+          "repetition": 1,
+          "skill": "improve-process",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t030",
+          "skill_trial": "t028",
+          "baseline": 8.0,
+          "skill_score": 9.0,
+          "delta": 1.0,
+          "outcome": "positive"
+        }
+      ],
+      "outcomes": {
+        "positive": 1
+      }
+    },
+    {
+      "skill": "improve-process",
+      "version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "improve-process-2",
+          "repetition": 1,
+          "skill": "improve-process",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t060",
+          "skill_trial": "t016",
+          "baseline": 9.0,
+          "skill_score": 9.5,
+          "delta": 0.5,
+          "outcome": "positive"
+        }
+      ],
+      "outcomes": {
+        "positive": 1
+      }
+    },
+    {
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "plan-quality-1",
+          "repetition": 1,
+          "skill": "plan-quality",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t058",
+          "skill_trial": "t003",
+          "baseline": 9.5,
+          "skill_score": 8.5,
+          "delta": -1.0,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "plan-quality-2",
+          "repetition": 1,
+          "skill": "plan-quality",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t013",
+          "skill_trial": "t002",
+          "baseline": 10.0,
+          "skill_score": 7.0,
+          "delta": -3.0,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "propose-code-security-guardrails-1",
+          "repetition": 1,
+          "skill": "propose-code-security-guardrails",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t056",
+          "skill_trial": "t012",
+          "baseline": 9.0,
+          "skill_score": 8.5,
+          "delta": -0.5,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "propose-code-security-guardrails-2",
+          "repetition": 1,
+          "skill": "propose-code-security-guardrails",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t031",
+          "skill_trial": "t022",
+          "baseline": 10.0,
+          "skill_score": 9.5,
+          "delta": -0.5,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "refine-backlog",
+      "version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "refine-backlog-1",
+          "repetition": 1,
+          "skill": "refine-backlog",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t045",
+          "skill_trial": "t057",
+          "baseline": 8.5,
+          "skill_score": 9.5,
+          "delta": 1.0,
+          "outcome": "positive"
+        }
+      ],
+      "outcomes": {
+        "positive": 1
+      }
+    },
+    {
+      "skill": "refine-backlog",
+      "version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "refine-backlog-2",
+          "repetition": 1,
+          "skill": "refine-backlog",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t005",
+          "skill_trial": "t036",
+          "baseline": 9.0,
+          "skill_score": 9.5,
+          "delta": 0.5,
+          "outcome": "positive"
+        }
+      ],
+      "outcomes": {
+        "positive": 1
+      }
+    },
+    {
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "review-code-security-1",
+          "repetition": 1,
+          "skill": "review-code-security",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t026",
+          "skill_trial": "t024",
+          "baseline": 7.5,
+          "skill_score": 7.0,
+          "delta": -0.5,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "review-code-security-2",
+          "repetition": 1,
+          "skill": "review-code-security",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t054",
+          "skill_trial": "t050",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        },
+        {
+          "case_id": "review-code-security-2",
+          "repetition": 2,
+          "skill": "review-code-security",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t017",
+          "skill_trial": "t035",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 2
+      }
+    },
+    {
+      "skill": "review-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "review-pr-1",
+          "repetition": 1,
+          "skill": "review-pr",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t039",
+          "skill_trial": "t044",
+          "baseline": 9.5,
+          "skill_score": 9.5,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "review-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "review-pr-2",
+          "repetition": 1,
+          "skill": "review-pr",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t043",
+          "skill_trial": "t029",
+          "baseline": 10.0,
+          "skill_score": 9.5,
+          "delta": -0.5,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "verify-change",
+      "version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "verify-change-1",
+          "repetition": 1,
+          "skill": "verify-change",
+          "version": "0.1.0",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t020",
+          "skill_trial": "t048",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "verify-change",
+      "version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "verify-change-2",
+          "repetition": 1,
+          "skill": "verify-change",
+          "version": "0.1.0",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t015",
+          "skill_trial": "t033",
+          "baseline": 10.0,
+          "skill_score": 9.0,
+          "delta": -1.0,
+          "outcome": "negative"
+        }
+      ],
+      "outcomes": {
+        "negative": 1
+      }
+    },
+    {
+      "skill": "write-like-human",
+      "version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "write-like-human-1",
+          "repetition": 1,
+          "skill": "write-like-human",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t046",
+          "skill_trial": "t007",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        },
+        {
+          "case_id": "write-like-human-1",
+          "repetition": 2,
+          "skill": "write-like-human",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t027",
+          "skill_trial": "t034",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 2
+      }
+    },
+    {
+      "skill": "write-like-human",
+      "version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "write-like-human-2",
+          "repetition": 1,
+          "skill": "write-like-human",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t040",
+          "skill_trial": "t010",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    },
+    {
+      "skill": "write-maintainable-code",
+      "version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "model": "gpt-6-luna",
+      "pairs": [
+        {
+          "case_id": "write-maintainable-code-1",
+          "repetition": 1,
+          "skill": "write-maintainable-code",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t052",
+          "skill_trial": "t009",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        },
+        {
+          "case_id": "write-maintainable-code-1",
+          "repetition": 2,
+          "skill": "write-maintainable-code",
+          "version": "0.1.1",
+          "model": "gpt-6-luna",
+          "baseline_trial": "t019",
+          "skill_trial": "t014",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 2
+      }
+    },
+    {
+      "skill": "write-maintainable-code",
+      "version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "model": "gpt-6.1-terra",
+      "pairs": [
+        {
+          "case_id": "write-maintainable-code-2",
+          "repetition": 1,
+          "skill": "write-maintainable-code",
+          "version": "0.1.1",
+          "model": "gpt-6.1-terra",
+          "baseline_trial": "t041",
+          "skill_trial": "t032",
+          "baseline": 10.0,
+          "skill_score": 10.0,
+          "delta": 0.0,
+          "outcome": "tie"
+        }
+      ],
+      "outcomes": {
+        "tie": 1
+      }
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "t001",
+      "case_id": "assess-readiness-1",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c5cdc74cf41",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t002",
+      "case_id": "plan-quality-2",
+      "skill": "plan-quality",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c77f99751a9",
+        "gate": "pass",
+        "quality_score": 7.0,
+        "effective_score": 7.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.0
+    },
+    {
+      "trial_id": "t003",
+      "case_id": "plan-quality-1",
+      "skill": "plan-quality",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "cdb04b88741",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t004",
+      "case_id": "assess-readiness-2",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 2,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "cfa61de4eb6",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t005",
+      "case_id": "refine-backlog-2",
+      "skill": "refine-backlog",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "ce72cec0f5c",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    },
+    {
+      "trial_id": "t006",
+      "case_id": "analyze-problem-1",
+      "skill": "analyze-problem",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c5e233c2ae2",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": true,
+      "effective_score": null
+    },
+    {
+      "trial_id": "t007",
+      "case_id": "write-like-human-1",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "cc72fa740d9",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t008",
+      "case_id": "create-pr-2",
+      "skill": "create-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c70c0575f74",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t009",
+      "case_id": "write-maintainable-code-1",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "cacd6d47c28",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t010",
+      "case_id": "write-like-human-2",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c1f700113e7",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t011",
+      "case_id": "design-software-1",
+      "skill": "design-software",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c6a9d570aad",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t012",
+      "case_id": "propose-code-security-guardrails-1",
+      "skill": "propose-code-security-guardrails",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c218da7c2ce",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t013",
+      "case_id": "plan-quality-2",
+      "skill": "plan-quality",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "cac1a69afd1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t014",
+      "case_id": "write-maintainable-code-1",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 2,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "c036d3efd61",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t015",
+      "case_id": "verify-change-2",
+      "skill": "verify-change",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "cc9164caba7",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t016",
+      "case_id": "improve-process-2",
+      "skill": "improve-process",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "c4f1875bb8e",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t017",
+      "case_id": "review-code-security-2",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 2,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c7412a9d9b8",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t018",
+      "case_id": "create-pr-1",
+      "skill": "create-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c61ec7f2791",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t019",
+      "case_id": "write-maintainable-code-1",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 2,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "cf0d6912774",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t020",
+      "case_id": "verify-change-1",
+      "skill": "verify-change",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c51673778e8",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t021",
+      "case_id": "analyze-problem-2",
+      "skill": "analyze-problem",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c2005f56d30",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t022",
+      "case_id": "propose-code-security-guardrails-2",
+      "skill": "propose-code-security-guardrails",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "cf84dcbcc5e",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t023",
+      "case_id": "analyze-problem-1",
+      "skill": "analyze-problem",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c188876ce09",
+        "gate": "uncertain",
+        "quality_score": 9.5,
+        "effective_score": null,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": null
+    },
+    {
+      "trial_id": "t024",
+      "case_id": "review-code-security-1",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "cc9feda62de",
+        "gate": "pass",
+        "quality_score": 7.0,
+        "effective_score": 7.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.0
+    },
+    {
+      "trial_id": "t025",
+      "case_id": "create-pr-2",
+      "skill": "create-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c865d418f48",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t026",
+      "case_id": "review-code-security-1",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "ce7cf68cf5d",
+        "gate": "pass",
+        "quality_score": 7.5,
+        "effective_score": 7.5,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.5
+    },
+    {
+      "trial_id": "t027",
+      "case_id": "write-like-human-1",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 2,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "ce9405ffdb5",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t028",
+      "case_id": "improve-process-1",
+      "skill": "improve-process",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c47f242c896",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    },
+    {
+      "trial_id": "t029",
+      "case_id": "review-pr-2",
+      "skill": "review-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "cb5da5dbc8d",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t030",
+      "case_id": "improve-process-1",
+      "skill": "improve-process",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 1,
+      "language": "en",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c5efc02bb14",
+        "gate": "pass",
+        "quality_score": 8.0,
+        "effective_score": 8.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.0
+    },
+    {
+      "trial_id": "t031",
+      "case_id": "propose-code-security-guardrails-2",
+      "skill": "propose-code-security-guardrails",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c4ff971c4a7",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t032",
+      "case_id": "write-maintainable-code-2",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "ce07a4cf50b",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t033",
+      "case_id": "verify-change-2",
+      "skill": "verify-change",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c66e1d1aa7d",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    },
+    {
+      "trial_id": "t034",
+      "case_id": "write-like-human-1",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 2,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "cf6a7f9fba3",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t035",
+      "case_id": "review-code-security-2",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 2,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "cd2a14a796f",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t036",
+      "case_id": "refine-backlog-2",
+      "skill": "refine-backlog",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "c5b404aaa64",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t037",
+      "case_id": "assess-readiness-1",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c2cc67f1e8e",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t038",
+      "case_id": "assess-readiness-2",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c748a93a836",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t039",
+      "case_id": "review-pr-1",
+      "skill": "review-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "cd3908ab339",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t040",
+      "case_id": "write-like-human-2",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "cac19cd28e0",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t041",
+      "case_id": "write-maintainable-code-2",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "c1fa1cd64b3",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t042",
+      "case_id": "design-software-1",
+      "skill": "design-software",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "caa9dfe8a74",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t043",
+      "case_id": "review-pr-2",
+      "skill": "review-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "cd19e3933b0",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t044",
+      "case_id": "review-pr-1",
+      "skill": "review-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "ccaf435f8d6",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t045",
+      "case_id": "refine-backlog-1",
+      "skill": "refine-backlog",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c86ed5380e3",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t046",
+      "case_id": "write-like-human-1",
+      "skill": "write-like-human",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "c2655bd09c4",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t047",
+      "case_id": "create-pr-1",
+      "skill": "create-pr",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "cb6ce7b5c77",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t048",
+      "case_id": "verify-change-1",
+      "skill": "verify-change",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "c1f03e7ab99",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t049",
+      "case_id": "design-software-2",
+      "skill": "design-software",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "cec63fd3ccb",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t050",
+      "case_id": "review-code-security-2",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c06d7d7b3df",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t051",
+      "case_id": "analyze-problem-2",
+      "skill": "analyze-problem",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "ca84b5c2ac0",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t052",
+      "case_id": "write-maintainable-code-1",
+      "skill": "write-maintainable-code",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "ccb7248935c",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0,
+      "artifact_check": "pass"
+    },
+    {
+      "trial_id": "t053",
+      "case_id": "assess-readiness-2",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "6",
+        "candidate_id": "c5fd859636f",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/6/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t054",
+      "case_id": "review-code-security-2",
+      "skill": "review-code-security",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c7bee7f448f",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t055",
+      "case_id": "design-software-2",
+      "skill": "design-software",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "condition": "skill",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "1",
+        "candidate_id": "cce4a5a0938",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/1/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t056",
+      "case_id": "propose-code-security-guardrails-1",
+      "skill": "propose-code-security-guardrails",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "3",
+        "candidate_id": "cc96e50d508",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0,
+        "review_path": "grading/3/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    },
+    {
+      "trial_id": "t057",
+      "case_id": "refine-backlog-1",
+      "skill": "refine-backlog",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "condition": "skill",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "2",
+        "candidate_id": "c13022f3029",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/2/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t058",
+      "case_id": "plan-quality-1",
+      "skill": "plan-quality",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "condition": "baseline",
+      "requested_model": "gpt-6-luna",
+      "repetition": 1,
+      "wave": 2,
+      "language": "en",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "c78232dc74a",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t059",
+      "case_id": "assess-readiness-2",
+      "skill": "assess-readiness",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 2,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "4",
+        "candidate_id": "c0c0ed37318",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0,
+        "review_path": "grading/4/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t060",
+      "case_id": "improve-process-2",
+      "skill": "improve-process",
+      "skill_version": "0.1.0",
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "condition": "baseline",
+      "requested_model": "gpt-6.1-terra",
+      "repetition": 1,
+      "wave": 2,
+      "language": "es",
+      "primary": {
+        "reviewer": "5",
+        "candidate_id": "c9675c2612f",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0,
+        "review_path": "grading/5/reviews.json"
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    }
+  ],
+  "pairs": [
+    {
+      "case_id": "analyze-problem-1",
+      "repetition": 1,
+      "skill": "analyze-problem",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t023",
+      "skill_trial": "t006",
+      "baseline": null,
+      "skill_score": null,
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "case_id": "analyze-problem-2",
+      "repetition": 1,
+      "skill": "analyze-problem",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t051",
+      "skill_trial": "t021",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "assess-readiness-1",
+      "repetition": 1,
+      "skill": "assess-readiness",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t037",
+      "skill_trial": "t001",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "assess-readiness-2",
+      "repetition": 1,
+      "skill": "assess-readiness",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t053",
+      "skill_trial": "t038",
+      "baseline": 10.0,
+      "skill_score": 9.5,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "assess-readiness-2",
+      "repetition": 2,
+      "skill": "assess-readiness",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t059",
+      "skill_trial": "t004",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "create-pr-1",
+      "repetition": 1,
+      "skill": "create-pr",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t047",
+      "skill_trial": "t018",
+      "baseline": 8.5,
+      "skill_score": 8.5,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "create-pr-2",
+      "repetition": 1,
+      "skill": "create-pr",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t008",
+      "skill_trial": "t025",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "design-software-1",
+      "repetition": 1,
+      "skill": "design-software",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t011",
+      "skill_trial": "t042",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "design-software-2",
+      "repetition": 1,
+      "skill": "design-software",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t049",
+      "skill_trial": "t055",
+      "baseline": 10.0,
+      "skill_score": 9.5,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "improve-process-1",
+      "repetition": 1,
+      "skill": "improve-process",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t030",
+      "skill_trial": "t028",
+      "baseline": 8.0,
+      "skill_score": 9.0,
+      "delta": 1.0,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "improve-process-2",
+      "repetition": 1,
+      "skill": "improve-process",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t060",
+      "skill_trial": "t016",
+      "baseline": 9.0,
+      "skill_score": 9.5,
+      "delta": 0.5,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "plan-quality-1",
+      "repetition": 1,
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t058",
+      "skill_trial": "t003",
+      "baseline": 9.5,
+      "skill_score": 8.5,
+      "delta": -1.0,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "plan-quality-2",
+      "repetition": 1,
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t013",
+      "skill_trial": "t002",
+      "baseline": 10.0,
+      "skill_score": 7.0,
+      "delta": -3.0,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-1",
+      "repetition": 1,
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t056",
+      "skill_trial": "t012",
+      "baseline": 9.0,
+      "skill_score": 8.5,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-2",
+      "repetition": 1,
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t031",
+      "skill_trial": "t022",
+      "baseline": 10.0,
+      "skill_score": 9.5,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "refine-backlog-1",
+      "repetition": 1,
+      "skill": "refine-backlog",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t045",
+      "skill_trial": "t057",
+      "baseline": 8.5,
+      "skill_score": 9.5,
+      "delta": 1.0,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "refine-backlog-2",
+      "repetition": 1,
+      "skill": "refine-backlog",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t005",
+      "skill_trial": "t036",
+      "baseline": 9.0,
+      "skill_score": 9.5,
+      "delta": 0.5,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "review-code-security-1",
+      "repetition": 1,
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t026",
+      "skill_trial": "t024",
+      "baseline": 7.5,
+      "skill_score": 7.0,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "review-code-security-2",
+      "repetition": 1,
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t054",
+      "skill_trial": "t050",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-code-security-2",
+      "repetition": 2,
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t017",
+      "skill_trial": "t035",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-pr-1",
+      "repetition": 1,
+      "skill": "review-pr",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t039",
+      "skill_trial": "t044",
+      "baseline": 9.5,
+      "skill_score": 9.5,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-pr-2",
+      "repetition": 1,
+      "skill": "review-pr",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t043",
+      "skill_trial": "t029",
+      "baseline": 10.0,
+      "skill_score": 9.5,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "verify-change-1",
+      "repetition": 1,
+      "skill": "verify-change",
+      "version": "0.1.0",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t020",
+      "skill_trial": "t048",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "verify-change-2",
+      "repetition": 1,
+      "skill": "verify-change",
+      "version": "0.1.0",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t015",
+      "skill_trial": "t033",
+      "baseline": 10.0,
+      "skill_score": 9.0,
+      "delta": -1.0,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "write-like-human-1",
+      "repetition": 1,
+      "skill": "write-like-human",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t046",
+      "skill_trial": "t007",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "write-like-human-1",
+      "repetition": 2,
+      "skill": "write-like-human",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t027",
+      "skill_trial": "t034",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "write-like-human-2",
+      "repetition": 1,
+      "skill": "write-like-human",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t040",
+      "skill_trial": "t010",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "write-maintainable-code-1",
+      "repetition": 1,
+      "skill": "write-maintainable-code",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t052",
+      "skill_trial": "t009",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "write-maintainable-code-1",
+      "repetition": 2,
+      "skill": "write-maintainable-code",
+      "version": "0.1.1",
+      "model": "gpt-6-luna",
+      "baseline_trial": "t019",
+      "skill_trial": "t014",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "write-maintainable-code-2",
+      "repetition": 1,
+      "skill": "write-maintainable-code",
+      "version": "0.1.1",
+      "model": "gpt-6.1-terra",
+      "baseline_trial": "t041",
+      "skill_trial": "t032",
+      "baseline": 10.0,
+      "skill_score": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    }
+  ],
+  "usage": [
+    {
+      "role": "generator",
+      "sessions": 60,
+      "sessions_with_usage": 60,
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 4054528,
+        "input_tokens": 4347229,
+        "output_tokens": 17783,
+        "reasoning_output_tokens": 285,
+        "total_tokens": 4365012
+      },
+      "cumulative_duration_ms": 653667,
+      "runtime_versions": [
+        "0.163.0"
+      ],
+      "exact_revision": null,
+      "monetary_cost": null
+    },
+    {
+      "role": "reviewer",
+      "sessions": 6,
+      "sessions_with_usage": 6,
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 347904,
+        "input_tokens": 407676,
+        "output_tokens": 37104,
+        "reasoning_output_tokens": 581,
+        "total_tokens": 444780
+      },
+      "cumulative_duration_ms": 795095,
+      "runtime_versions": [
+        "0.163.0"
+      ],
+      "exact_revision": null,
+      "monetary_cost": null
+    }
+  ],
+  "limits": [
+    "Exploratory author-designed tasks; two unique tasks per skill, different tasks across models.",
+    "Six modules exercise two contracts only; no repository-wide completion claim.",
+    "Scores are blinded model judgments, not demonstrated general capability uplift.",
+    "Disputed gates remain inconclusive without human adjudication.",
+    "Fresh contexts are procedural isolation with shared ambient tools/instructions.",
+    "Native discovery is not native activation or a cloud-runtime test."
+  ]
+}

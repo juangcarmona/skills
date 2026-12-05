@@ -1,0 +1,12 @@
+Podemos empezar hoy la investigación y las pruebas en sandbox, pero no implementar todavía el reintento automático para cobros reales. El máximo de tres intentos acota la repetición, pero no evita un doble cobro si el proveedor aceptó un pago y la respuesta se perdió.
+
+Antes de habilitarlo necesitamos definir y verificar:
+
+- Qué errores permiten reintentar y cuáles requieren intervención o deben considerarse definitivos.
+- Cómo consultar y reconciliar el estado de un cobro cuando no llega respuesta.
+- Qué clave de idempotencia acepta el proveedor, su alcance y vigencia, y cómo reutilizarla entre intentos.
+- Qué cuenta como intento, cuándo se programa el siguiente y cómo se detiene el proceso al alcanzar el máximo de tres.
+
+Hoy podemos usar el sandbox para investigar el contrato del proveedor y probar esos escenarios, especialmente la pérdida de respuesta tras un cobro aceptado. Hay que documentar los resultados observados y acordar con el PO los casos pendientes; «lo vemos después» no resuelve el riesgo de duplicar cobros.
+
+La habilitación para cobros reales requiere resolver esas cuestiones y obtener la aprobación correspondiente.

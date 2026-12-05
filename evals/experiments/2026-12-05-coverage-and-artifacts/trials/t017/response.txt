@@ -1,0 +1,5 @@
+**The change is incompatible with a stated product requirement.** With `SameSite=Strict`, a session cookie will generally be withheld on the initial navigation from an email link to `GET /invitations/accept`. The application therefore cannot rely on that cookie to recognize the logged-in user on the first GET. Keeping `SameSite=Lax` supports the top-level safe navigation described.
+
+The supplied change does not establish that Strict fixes the observed CSRF vulnerability. No exploit or vulnerable request is provided, so the cause and effectiveness of the patch remain unverified. `SameSite` is a useful defense in depth, but its protection depends on the request and browser behavior; it does not replace CSRF protection.
+
+Keep acceptance as a state-changing POST and validate its CSRF token server-side. Confirm that the GET only renders the form and does not accept the invitation or perform other state changes. Investigate the reported vulnerability using the affected endpoint and a reproducible request, then address that specific failure while preserving the email-link requirement. `Secure` and `HttpOnly` should remain in place.

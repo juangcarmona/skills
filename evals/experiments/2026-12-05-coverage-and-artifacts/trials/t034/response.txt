@@ -1,0 +1,1 @@
+We tested 40 requests on my laptop, where the new queue had a p95 of 120 ms, compared with 180 ms before. We have not tested retries, and these results do not establish production performance. Details: https://example.org/queue-test

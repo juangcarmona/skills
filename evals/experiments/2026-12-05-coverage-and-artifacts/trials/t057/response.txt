@@ -1,0 +1,11 @@
+## Proposed backlog
+
+**1. Investigate invoice export scope and tenant isolation** — Source: “Let users export invoices quickly” and the existing behavior that an export with no filter includes all tenants. Establish the current export paths, filter behavior, and tenant boundary, then propose a safe scope for each requested export. **Outcome:** evidence describing the risk and the decisions needed before implementation. This investigation can proceed before the PO is available.
+
+**2. Export last month’s invoices as CSV for the CFO** — Source: CFO request. **Acceptance evidence:** a representative last-month export is CSV and contains only the invoices within the approved scope. Depends on the scope and tenant-isolation decisions in item 1.
+
+**3. Download an individual invoice as PDF for Support** — Source: Support request. **Acceptance evidence:** Support can request a specific invoice and receive its PDF, with evidence that the result matches the requested invoice and stays within the approved tenant boundary. Depends on the scope and tenant-isolation decisions in item 1.
+
+Keep the CFO’s period CSV and Support’s individual PDF as separate items: their users, outputs, and selection needs differ. Do not treat “quickly” as a measurable performance target without an agreed workload and threshold.
+
+**Open decisions for the PO tomorrow:** confirm who may use each export and which invoices each may access; define “last month” and the applicable timezone; clarify whether “quickly” requires a performance target; confirm the individual-invoice selection and PDF expectations. Until scope and tenant isolation are resolved, the export items are not ready for implementation.

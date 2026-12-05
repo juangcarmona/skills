@@ -1,0 +1,3 @@
+Coding can start. The endpoint’s core behavior is specified: authenticate the user, restrict access to orders in the same tenant, return 404 for absent or foreign orders, and use the existing Order DTO. Unit and integration test frameworks are available for verification.
+
+The helper name is an ordinary implementation choice and does not block work. The lead can choose one during implementation or review. This assessment covers readiness to implement only; it does not authorize or establish readiness for release.
