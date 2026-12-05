@@ -2,11 +2,14 @@
 
 ## 0.2.0 — Unreleased
 
+- Add `prepare-repo-for-ai` for scoped AGENTS.md guidance, conditional references, and version-aware agent compatibility, checked on 2026-12-05.
+- Add `write-like-human` for voice, paragraph continuity, and editorial revision with a hard meaning-preservation constraint and original English/Spanish examples.
+
 - Add independently installable `manage-product`, `analyze-problem`, `design-architecture`, `design-software`, `write-maintainable-code`, `create-pr`, and `review-pr` skills, with conditional worked examples.
 - Add ProductShape discovery/adoption and outcome-oriented product management, including canonical artifacts, change governance, impact, and citations.
 - Update design-architecture to 0.1.1 with explicit ArcShape detection and project-local adoption guidance.
 - Cover system structure, runtime, deployment, quality, and evolution in architecture; apply SOLID, GRASP, DRY, KISS (Keep It Super Simple), and YAGNI contextually in design and implementation.
-- Add 24 engineering and product evaluation tasks, labeled adversarial controls, paired prompt export, evidence-bound review scoring, and a four-test retry calibration fixture.
+- Add 34 collection evaluation tasks, labeled adversarial controls, paired prompt export, evidence-bound review scoring, and a four-test retry calibration fixture.
 - Allow independent skill versions, validate skill-local resource links, and check installation of the complete collection in CI.
 - Retain `write-for-llms` at skill version 0.1.1: its verb-first name already matches the collection convention and preserves existing installation paths.
 

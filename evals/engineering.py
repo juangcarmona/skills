@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export product and engineering tasks and audit evidence-backed reviews; never call a model."""
+"""Export collection tasks and audit evidence-backed reviews; never call a model."""
 
 import argparse
 import hashlib
@@ -14,7 +14,8 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "evals/engineering/cases.json"
 SKILLS = {"analyze-problem", "design-architecture", "design-software",
-          "write-maintainable-code", "create-pr", "review-pr", "manage-product"}
+          "write-maintainable-code", "create-pr", "review-pr", "manage-product",
+          "prepare-repo-for-ai", "write-like-human"}
 
 
 def digest(text):

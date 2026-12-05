@@ -1,14 +1,14 @@
-# Engineering skill evaluations
+# Collection task evaluations
 
-This suite covers the seven product and engineering skills. It measures observable task outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
+This suite covers nine skills for product management, engineering, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
 
 ## Corpus
 
-[cases.json](cases.json) contains 24 tasks covering every skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
+[cases.json](cases.json) contains 34 tasks covering every skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
 
-Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, and evidence-based priorities.
+Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, evidence-based priorities, scoped instructions, version-aware agent adapters, setup trust boundaries, natural voice, uncertainty, protected literals, and already-precise prose.
 
-The corpus and skill examples were authored together. It is a public development set, not a held-out benchmark. Negative-control labels are author judgments. The self-test validates their structure; it does not claim to detect their semantic defects automatically. The response and criteria fields are omitted from task export. Similar scenarios appear in the instructions, so exported cases are not evidence of unseen generalization.
+The corpus and skill examples were authored together. It is a public development set, not a held-out benchmark. Negative-control labels are author judgments. The self-test validates their structure; it does not claim to detect their semantic defects automatically. Calibration answers and review criteria are omitted from task export. Similar scenarios appear in the instructions, so exported cases are not evidence of unseen generalization.
 
 ## Deterministic checks
 
@@ -68,3 +68,9 @@ python3 evals/engineering.py score --condition skill \
 Use the same `--skill` selection as export when scoring a subset. Without reviews, every candidate stays `unreviewed`. A failed hard gate yields `reject-contract`; otherwise uncertainty yields `needs-review`, quality failure yields `revise-quality`, and all supplied passes yield `accepted-by-review`. The last is a supplied-review judgment, not automated proof. Exit 0 means the input was processed; it can contain rejected candidates. Exit 2 means invalid input. No score makes an automatic model-quality claim.
 
 Report results separately by skill and criterion. Preserve contract failures instead of averaging them into a readability or brevity score. State sample size, model/runtime settings, execution limits, review method, and inconclusive cases before making comparative claims. See the [validation note](../results/v0.2.0.md) for what has actually been run.
+
+## Repository preparation and editorial cases
+
+The preparation cases assess scope, authority, truthful command/loading evidence, version compatibility, and preservation of managed files. They do not execute Codex, Claude Code, or Copilot; their self-test is not native compatibility qualification. Runtime trials should inspect the actual loaded files in the configured environment and record version and scope.
+
+The editorial cases separate fidelity gates from voice and flow judgments. An unchanged precise instruction may pass. Invented anecdotes, altered evidence status, lost disclosures, and changed code or quoted requirements fail their contract. Compare full passages against the supplied brief and samples; phrase counts and authorship-detector scores are not acceptance criteria. These are authored development cases, not independent evidence that a model writes more naturally.

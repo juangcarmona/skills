@@ -1,6 +1,6 @@
 # Engineering skills: sources and decisions
 
-Inspected on 2026-12-05. External skill instructions were read as source material, not executed or installed. The seven recipes and worked examples are original project text. Private corporate repositories and material from `juangcarmona/agent-toolkit`, including copies, were excluded from implementation sources.
+Inspected on 2026-12-05. External skill instructions were read as source material, not executed or installed. The nine recipes and worked examples are original project text. Private corporate repositories and material from `juangcarmona/agent-toolkit`, including copies, were excluded from implementation sources.
 
 ## Interview and authoring references
 
@@ -31,7 +31,7 @@ Architecture is broader than ADRs. It includes relevant system context, responsi
 
 Keep `write-for-llms`. It already uses a base verb plus object, describes its audience accurately, and has established installation paths and evaluation history. `writing-for-llms` would change the naming style without adding a capability. No alias skill or duplicate installation is needed. A future scope change can justify an explicit migration.
 
-Collection version 0.2.0 identifies the eight-skill snapshot. The new product and engineering skills start at 0.1.0, with design-architecture refined to 0.1.1; the writing skill remains at 0.1.1. The validator checks independent semantic version strings and that local skill links remain inside their distributable folders.
+Collection version 0.2.0 identifies the ten-skill snapshot. The new product and engineering skills start at 0.1.0, with design-architecture refined to 0.1.1; write-for-llms remains at 0.1.1. The validator checks independent semantic version strings and that local skill links remain inside their distributable folders.
 
 ## ProductShape and ArcShape adoption refinement
 
@@ -42,6 +42,10 @@ The npm registry reports `@prodshape/cli@0.26.1` and `@arcshape/cli@0.4.0`, both
 Architecture now distinguishes package declarations, local execution, capability metadata, and existing documents. When ArcShape is absent, it recommends local installation and use while preserving existing architecture and authorization boundaries. It does not infer a healthy installation from a folder or a global binary.
 
 `manage-product` adds outcome framing, discovery, prioritization, roadmap/backlog decisions, and the learning loop. Its ProductShape reference covers configuration-driven roots, schemas/templates, structural graph impact, complete future-state artifacts, overlay validation, human approval, explicit apply, human merge acceptance, and downstream citations. These are original workflow instructions referencing public Apache-2.0 documentation, not copied package assets. ProductShape's deterministic checks do not establish product truth or delivered value.
+
+## Repository and writing additions
+
+The [repository preparation and editorial research](repo-and-writing-research.md) records current agent compatibility and public editorial references for prepare-repo-for-ai and write-like-human. These independently installable skills do not change the execution runtime, require one another, or introduce a new product or architecture authority.
 
 ## Evidence limits
 

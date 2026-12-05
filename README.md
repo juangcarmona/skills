@@ -14,6 +14,7 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 | Skill | Purpose | Version |
 | --- | --- | --- |
+| [prepare-repo-for-ai](skills/prepare-repo-for-ai/SKILL.md) | Organize scoped AGENTS.md guidance, references, agent adapters, and verified setup/check entrypoints. | 0.1.0 |
 | [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.0 |
 | [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.0 |
 | [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.1 |
@@ -21,12 +22,15 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 | [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.0 |
 | [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.0 |
 | [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.0 |
+| [write-like-human](skills/write-like-human/SKILL.md) | Draft and revise natural prose with the author's voice, coherent paragraphs, and preserved meaning. | 0.1.0 |
 | [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 |
 
 The table describes the prepared `0.2.0` collection. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
 
 Examples:
 
+- “Use prepare-repo-for-ai to audit instruction scope and setup commands. Check support for the agents we actually use.”
+- “Use write-like-human to revise this explanation in my voice. Preserve the facts, uncertainty, citations, and code.”
 - “Use manage-product to assess these requests, prioritize by evidence, and propose the corresponding ProductShape changes.”
 - “Use analyze-problem to challenge this proposal. Inspect available evidence before asking me to decide tradeoffs.”
 - “Use design-architecture to assess this integration, including runtime failures, deployment, and migration. Follow the existing architecture layout.”
@@ -35,9 +39,11 @@ Examples:
 - “Use create-pr to prepare the title and description from this diff; do not publish.”
 - “Use review-pr to review this branch against main. Separate defects from suggestions and report verification limits.”
 
-Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All seven new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
+Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All nine new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
 
 `manage-product` detects ProductShape and recommends project-local adoption when absent. It covers discovery, outcome-oriented priorities, canonical product artifacts, governed Product Changes, impact, and citations. `design-architecture` similarly detects ArcShape and recommends installation and use while respecting existing documents. Neither recommendation silently installs tooling or creates another source of truth.
+
+`prepare-repo-for-ai` audits existing guidance before changing it, keeps root instructions concise, and adds local scope only when needed. Its compatibility reference was checked on 2026-12-05 for Codex, Claude Code, and GitHub-hosted Copilot; the target's actual version and settings decide what loads. `write-like-human` improves voice, continuity, and rhythm while preserving claims and protected content. It complements `write-for-llms` without imposing procedural sentence targets on expressive prose. Neither skill requires another skill to be installed.
 
 ## Install
 
@@ -100,11 +106,12 @@ npx --yes markdownlint-cli2@0.24.2
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
-The [engineering evaluation guide](evals/engineering/README.md) provides 24 cases across the seven new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
+The [engineering evaluation guide](evals/engineering/README.md) provides 34 cases across the nine new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
 
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
+- [Repository preparation and editorial research](docs/repo-and-writing-research.md): dated compatibility, public writing references, and evaluation scope.
 - [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.
 - [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.
