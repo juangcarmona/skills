@@ -1,12 +1,12 @@
 # Engineering skill evaluations
 
-This suite covers the six engineering skills. It measures observable task outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
+This suite covers the seven product and engineering skills. It measures observable task outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
 
 ## Corpus
 
-[cases.json](cases.json) contains 18 tasks, three per skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
+[cases.json](cases.json) contains 24 tasks covering every skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
 
-Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, and prompt injection.
+Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, and evidence-based priorities.
 
 The corpus and skill examples were authored together. It is a public development set, not a held-out benchmark. Negative-control labels are author judgments. The self-test validates their structure; it does not claim to detect their semantic defects automatically. The response and criteria fields are omitted from task export. Similar scenarios appear in the instructions, so exported cases are not evidence of unseen generalization.
 

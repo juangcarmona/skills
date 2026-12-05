@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Export engineering tasks and audit evidence-backed reviews; never call a model."""
+"""Export product and engineering tasks and audit evidence-backed reviews; never call a model."""
 
 import argparse
 import hashlib
@@ -14,7 +14,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 CORPUS = ROOT / "evals/engineering/cases.json"
 SKILLS = {"analyze-problem", "design-architecture", "design-software",
-          "write-maintainable-code", "create-pr", "review-pr"}
+          "write-maintainable-code", "create-pr", "review-pr", "manage-product"}
 
 
 def digest(text):
@@ -178,7 +178,7 @@ def check_retry_fixture():
 
 def self_test(cases):
     if {c["skill"] for c in cases} != SKILLS:
-        raise ValueError("Corpus must cover all six skills")
+        raise ValueError("Corpus must cover every evaluated skill")
     baseline, skill = list(prompts(cases, "baseline")), list(prompts(cases, "skill"))
     for base, loaded in zip(baseline, skill):
         if base["input"] != loaded["input"] or base["instructions_sha256"] == loaded["instructions_sha256"]:

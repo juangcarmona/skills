@@ -14,8 +14,9 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 | Skill | Purpose | Version |
 | --- | --- | --- |
+| [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.0 |
 | [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.0 |
-| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution. | 0.1.0 |
+| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.1 |
 | [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.0 |
 | [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.0 |
 | [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.0 |
@@ -26,6 +27,7 @@ The table describes the prepared `0.2.0` collection. Each skill has its own vers
 
 Examples:
 
+- “Use manage-product to assess these requests, prioritize by evidence, and propose the corresponding ProductShape changes.”
 - “Use analyze-problem to challenge this proposal. Inspect available evidence before asking me to decide tradeoffs.”
 - “Use design-architecture to assess this integration, including runtime failures, deployment, and migration. Follow the existing architecture layout.”
 - “Use design-software to choose responsibility owners and contracts. Keep the solution concrete.”
@@ -33,7 +35,9 @@ Examples:
 - “Use create-pr to prepare the title and description from this diff; do not publish.”
 - “Use review-pr to review this branch against main. Separate defects from suggestions and report verification limits.”
 
-Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All six new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
+Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All seven new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
+
+`manage-product` detects ProductShape and recommends project-local adoption when absent. It covers discovery, outcome-oriented priorities, canonical product artifacts, governed Product Changes, impact, and citations. `design-architecture` similarly detects ArcShape and recommends installation and use while respecting existing documents. Neither recommendation silently installs tooling or creates another source of truth.
 
 ## Install
 
@@ -96,7 +100,7 @@ npx --yes markdownlint-cli2@0.24.2
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
-The [engineering evaluation guide](evals/engineering/README.md) provides 18 cases across the six new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
+The [engineering evaluation guide](evals/engineering/README.md) provides 24 cases across the seven new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
 
 ## Project documentation
 

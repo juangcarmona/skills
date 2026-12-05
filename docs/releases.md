@@ -1,6 +1,6 @@
 # Releases
 
-The prepared collection version is `0.2.0`; `0.1.0` is the latest published release as checked on 2026-12-05. The 0.1.1 writing refinement is merged and included in this collection, with no standalone published 0.1.1 release. Preparing a version does not publish or merge it. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. New engineering skills start at 0.1.0; the unchanged writing skill stays at 0.1.1.
+The prepared collection version is `0.2.0`; `0.1.0` is the latest published release as checked on 2026-12-05. The 0.1.1 writing refinement is merged and included in this collection, with no standalone published 0.1.1 release. Preparing a version does not publish or merge it. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. The new product and engineering skills start at 0.1.0; design-architecture is 0.1.1 after the adoption refinement, and the unchanged writing skill stays at 0.1.1.
 
 Before a release, update VERSION, changed skills' metadata, CHANGELOG, the README install pin at publication, and the evaluation result note. Until publication, clearly distinguish the prepared version from the stable installation command. Run:
 
@@ -14,7 +14,7 @@ Before a release, update VERSION, changed skills' metadata, CHANGELOG, the READM
 
 The packager writes `dist/skills-v0.2.0.tar.gz` and `dist/SHA256SUMS`. The archive contains `skills/<name>/` with LICENSE and all skill resources, excludes Python bytecode, rejects symlinks, and fixes archive timestamps and permissions. The same inputs produce the same archive with the same Python/zlib implementation. GitHub also supplies source archives containing research, tests, and evaluations.
 
-Check discovery and installation in a temporary project using the pinned Skills CLI. Install all seven skills with `--skill '*' --agent codex --copy --yes` and compare every installed folder with the source, including license and references. Also check that an individual skill installs with its own complete resources. Telemetry-disabled tests do not establish marketplace indexing or audit status.
+Check discovery and installation in a temporary project using the pinned Skills CLI. Install all eight skills with `--skill '*' --agent codex --copy --yes` and compare every installed folder with the source, including license and references. Also check that an individual skill installs with its own complete resources. Telemetry-disabled tests do not establish marketplace indexing or audit status.
 
 Merge the checked commit through the repository's controls. Verify the GitHub full name `juangcarmona/skills`, numeric repository ID `1480468681`, remote URL, and release target immediately before remote writes. Create immutable tag `v0.2.0` on the verified commit, then publish a GitHub Release with the changelog and the two generated assets. Do not silently move a published tag.
 

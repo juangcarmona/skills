@@ -1,6 +1,6 @@
 # Evaluating write-for-llms
 
-This guide covers `write-for-llms`. For the six engineering skills, see the [engineering evaluation guide](engineering/README.md). Their tasks and judgments use a separate harness because design quality is not a literal-preservation check.
+This guide covers `write-for-llms`. For the product and engineering skills, see the [engineering evaluation guide](engineering/README.md). Their tasks and judgments use a separate harness because design quality is not a literal-preservation check.
 
 Controlled technical language is the writing method. Semantic fidelity is the hard quality gate. Clarity and interpretability are the intended benefits. Assess writing improvement and fidelity separately: a shorter semantic failure is still a failure, while an unchanged unnecessarily complex source fails its writing goal. An unchanged precise source can be acceptable.
 

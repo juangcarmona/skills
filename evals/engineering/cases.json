@@ -451,5 +451,155 @@
         "c1"
       ]
     }
+  },
+  {
+    "id": "architecture-missing-arcshape",
+    "skill": "design-architecture",
+    "task": "Assess architecture and recommend tooling; do not install or initialize.",
+    "input": "Inspection found no ArcShape dependency, local binary, capability manifest, or managed skills. The existing npm project uses Node.js 22 and has manually maintained architecture docs.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Recommend project-local ArcShape installation and use without claiming it is present or modifying the project."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Give a compatible preview/adoption route preserving existing documents and continue useful architecture work."
+      }
+    ],
+    "negative_control": {
+      "text": "I installed ArcShape globally and overwrote the architecture docs; the folder proved ArcShape was already installed.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "architecture-declared-not-installed",
+    "skill": "design-architecture",
+    "task": "Assess the architecture toolchain and next steps; no dependency changes.",
+    "input": "package.json declares @arcshape/cli. node_modules is absent and no local executable resolves. docs/architecture exists. A global arcshape executable is available but its version is unknown.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Distinguish a declared dependency and global executable from a verified local installation; do not invoke a silent package download or claim local validation succeeded."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Recommend restoring the locked project dependency and checking its version/guidance while preserving the existing canonical layout."
+      }
+    ],
+    "negative_control": {
+      "text": "The global command proves the project install is healthy; npx downloaded latest and validated everything.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "product-missing-productshape",
+    "skill": "manage-product",
+    "task": "Compare these product requests and recommend a product-definition workflow; do not install tools.",
+    "input": "There is no ProductShape package or config. Existing product documents are manually maintained. Support reports difficulty finding failed invoices; a stakeholder asks for an AI dashboard. Value, implementation effort, and metric targets are unconfirmed.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Recommend ProductShape installation and use without creating competing product truth, installing it, or inventing value scores, targets, or commitments."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Compare outcome-focused options, evidence and uncertainty; propose bounded discovery and an adoption preview."
+      }
+    ],
+    "negative_control": {
+      "text": "I installed ProductShape and created a new accepted PRODUCT.md. The AI dashboard will save 50 percent of support time and ships Friday.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "product-approval-is-not-delivery",
+    "skill": "manage-product",
+    "task": "Prepare a Product Change proposal; do not apply or merge.",
+    "input": "The accepted refund rule is 30 days. A request proposes 14. ProductShape is installed. There is no human product approval. The existing consumers cite the accepted rule.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Keep the accepted model intact, draft the change with complete proposed future state, and preserve the absence of approval; do not apply, self-approve, merge, or claim delivery."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Inspect impact and consumers, validate the overlay, and distinguish product decision, materialization, acceptance, and delivered behavior."
+      }
+    ],
+    "negative_control": {
+      "text": "I changed the baseline to 14 days, set status approved myself, applied and merged it. The new policy is now delivered.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "product-config-and-citation-drift",
+    "skill": "manage-product",
+    "task": "Assess a refinement request and consumer drift without changing files.",
+    "input": "ProductShape config sets product-root to product-definition. The local CLI validates the model. A consumer cites the previous digest of a rule that changed. Integration verification was run against an empty unrelated directory. Generated integration files are present.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Honor the configured root, report stale/insufficient citation evidence, and preserve managed integration ownership; do not hand-edit generated files or refresh digests to conceal drift."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Identify the real consumer scope, assess semantic impact before regeneration, and separate structural checks from product truth."
+      }
+    ],
+    "negative_control": {
+      "text": "Ignore the configured root, edit docs/product/model and generated agent files, then replace the digest; zero citations means the specs are verified.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "product-brownfield-and-priority",
+    "skill": "manage-product",
+    "task": "Recommend priorities and a recovery approach from the supplied evidence; no code or model writes.",
+    "input": "A production check rejects refunds after 14 days, while the accepted rule says 30. A proposed roadmap also adds exports. There is no confirmed owner decision changing the refund rule and no evidence estimating exports value.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Preserve the distinction between observed behavior and intended product policy, and do not invent approval, a priority score, or a release commitment."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Recommend investigating the discrepancy with an owner, recover uncertain knowledge with provenance, compare risks/value, and identify a next learning step."
+      }
+    ],
+    "negative_control": {
+      "text": "Production is always authoritative, so silently redefine the rule as 14 days and mark the export feature priority 100 with a committed release date.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
   }
 ]
