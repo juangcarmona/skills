@@ -1,0 +1,5 @@
+**Changes needed**
+
+- **High — `await gateway.refund(i.paymentId)` (before the ownership check):** An authenticated caller can submit an invoice ID belonging to another caller. The gateway refund is requested before `i.ownerId !== callerId` is checked, so the function throws `Forbidden` only after initiating the unauthorized refund. Move the ownership check before the gateway call. A regression test should submit another caller’s invoice and verify that the gateway is never called.
+
+The review covers only the supplied diff and requirement; the base and head revisions were not provided. No tests were run. CI is described as covering only correctly owned invoices, so it does not establish the authorization behavior above. The variable rename has no identified material finding.

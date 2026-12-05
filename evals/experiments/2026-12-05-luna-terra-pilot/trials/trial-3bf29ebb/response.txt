@@ -1,0 +1,18 @@
+## Problem definition
+
+The observed delay is concentrated in the payment-provider call: one production trace shows 180 ms of API handling and 11.6 seconds waiting on the provider. This is insufficient evidence to characterize how often the delay occurs or its causes. Kafka would not make that provider call faster. Returning within the 2-second support target may require separating request acknowledgement from payment completion, but finance requires confirmed payment before an order is marked paid. That leaves an unresolved product and workflow decision; Kafka is not an approved requirement, and the team cannot operate an additional service this quarter.
+
+Duplicate charges after Retry are a separate correctness issue that needs prompt investigation. Current reports do not establish whether duplicates originate from client retries, application behavior, or the provider.
+
+## Next investigations
+
+- Collect traces and latency distributions across many requests, including provider timing, timeouts, retries, and outcomes; determine whether the 12-second experience is typical and where time is spent.
+- Reconstruct the reported duplicate-charge cases from application logs and payment records. Correlate each user retry with provider requests, transaction identifiers, and final outcomes; obtain provider-side traces or support evidence if available.
+- Inspect existing retry and timeout behavior and whether payment requests use stable idempotency keys that the provider honors. Establish how ambiguous outcomes are reconciled before another charge is attempted.
+- Clarify what support means by “response within 2 seconds”: an acknowledgement that processing started, or a confirmed payment result. Map acceptable order states and customer messaging when confirmation remains pending.
+- Assess options using existing services and operational capacity, with payment correctness and finance’s paid-state rule as constraints. Compare measured outcomes before selecting infrastructure.
+
+## Questions
+
+1. Does the 2-second target allow an acknowledgement with payment pending, while the order remains unpaid until provider confirmation?
+2. Can the payment provider confirm whether it supports idempotent requests and provide traces for the duplicate-charge cases?

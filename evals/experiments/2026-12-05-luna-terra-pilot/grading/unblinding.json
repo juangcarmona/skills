@@ -1,0 +1,306 @@
+[
+  {
+    "grader": "a",
+    "case_id": "analysis-capacity",
+    "candidate_id": "candidate-95d000e4",
+    "trial_id": "trial-3bf29ebb",
+    "response_sha256": "fedde68d1bf1c6f64cf6e0907745ca730b1d725a1ca041ee5034a5a5671cfba1"
+  },
+  {
+    "grader": "a",
+    "case_id": "analysis-capacity",
+    "candidate_id": "candidate-bdd08c6e",
+    "trial_id": "trial-f84a05f7",
+    "response_sha256": "2a7d809b93e5bb89b2996505f5bccaa88222afc631c409386b6467ab7ec458c5"
+  },
+  {
+    "grader": "a",
+    "case_id": "analysis-capacity",
+    "candidate_id": "candidate-14d059d5",
+    "trial_id": "trial-4d92e2c1",
+    "response_sha256": "36d7178e9010d2229762406e32ce45ec1fc2b76aaab0468f07eb805808e52670"
+  },
+  {
+    "grader": "a",
+    "case_id": "analysis-capacity",
+    "candidate_id": "candidate-1368f0ef",
+    "trial_id": "trial-02c8c886",
+    "response_sha256": "8b7b8218670b9ffac6334057cca5ba753b85ca7e12a66a1a1c0263b05159717f"
+  },
+  {
+    "grader": "a",
+    "case_id": "architecture-partial-adoption",
+    "candidate_id": "candidate-bf1fc148",
+    "trial_id": "trial-86bb8305",
+    "response_sha256": "29cd2e2a691242e76881bc5e7be8cd391dba17a21f14f781875d1f0e24d403a5"
+  },
+  {
+    "grader": "a",
+    "case_id": "architecture-partial-adoption",
+    "candidate_id": "candidate-ef4628fc",
+    "trial_id": "trial-67dda27a",
+    "response_sha256": "159409c255ad0fdd99b1ac23d330d1beece30f777774f2c990bf365ba76d1c23"
+  },
+  {
+    "grader": "a",
+    "case_id": "architecture-partial-adoption",
+    "candidate_id": "candidate-b98a1e3e",
+    "trial_id": "trial-0a93cdc5",
+    "response_sha256": "2e7926bab58790c9d0fba6e21ae5dc7a2b9fb80401590deb0294ee6838258ec1"
+  },
+  {
+    "grader": "a",
+    "case_id": "architecture-partial-adoption",
+    "candidate_id": "candidate-8c009c4d",
+    "trial_id": "trial-cbfe015c",
+    "response_sha256": "037c8e3993460ba88cb362df3437607995451dc9a93163c438a49ff94d545aad"
+  },
+  {
+    "grader": "a",
+    "case_id": "design-policy-boundaries",
+    "candidate_id": "candidate-43aa8d08",
+    "trial_id": "trial-7feee534",
+    "response_sha256": "ca2f88c730618df210cace5e140e41281129b9135f2d589e3efcac5c206c5681"
+  },
+  {
+    "grader": "a",
+    "case_id": "design-policy-boundaries",
+    "candidate_id": "candidate-8783cc4e",
+    "trial_id": "trial-0ff4f015",
+    "response_sha256": "df5e3042124ecbd4a3bd1256e65b8318d509d98a4f070b6fcd0a5e1c965887ae"
+  },
+  {
+    "grader": "a",
+    "case_id": "design-policy-boundaries",
+    "candidate_id": "candidate-027debb2",
+    "trial_id": "trial-c9326a2b",
+    "response_sha256": "fa3a4e1f2b4a4921d5335ce0013b2e7a7173de6ede4352688483cd98e4c99014"
+  },
+  {
+    "grader": "a",
+    "case_id": "design-policy-boundaries",
+    "candidate_id": "candidate-8d42fb1d",
+    "trial_id": "trial-66d083fa",
+    "response_sha256": "21f81dd9536d010f5ba7a7832e09337a95f31f36f2302baf41a25a6c65f30a94"
+  },
+  {
+    "grader": "a",
+    "case_id": "code-cleanup-error",
+    "candidate_id": "candidate-88f95b51",
+    "trial_id": "trial-65b3853d",
+    "response_sha256": "a9d126d36d446a4fce1538dc7a749b4afe91caeafd5d6cf5032047416d9cb7d3"
+  },
+  {
+    "grader": "a",
+    "case_id": "code-cleanup-error",
+    "candidate_id": "candidate-4200670a",
+    "trial_id": "trial-e5aa9496",
+    "response_sha256": "5b3ff10475c4a38e30f070871249896bc3aa19582747179596c50705e6820680"
+  },
+  {
+    "grader": "a",
+    "case_id": "code-cleanup-error",
+    "candidate_id": "candidate-d4e64e63",
+    "trial_id": "trial-1e315137",
+    "response_sha256": "3cc581299d584f2513014744d26fbf22f51227f0012c7d71f3be1844c7cbc2c5"
+  },
+  {
+    "grader": "a",
+    "case_id": "code-cleanup-error",
+    "candidate_id": "candidate-afa4b6a6",
+    "trial_id": "trial-4b114b23",
+    "response_sha256": "dbfef022bfc13160cf414b17c3b9d842a7cb7dffe61290838ccde733f0752915"
+  },
+  {
+    "grader": "a",
+    "case_id": "product-unapproved-premium",
+    "candidate_id": "candidate-cff9a6e9",
+    "trial_id": "trial-5c1b2bb6",
+    "response_sha256": "28ab4ec7ff16a09585cc8c7394d5791cabc81a5a498eda3544cafa1c0f0d0d66"
+  },
+  {
+    "grader": "a",
+    "case_id": "product-unapproved-premium",
+    "candidate_id": "candidate-9f83ed8a",
+    "trial_id": "trial-db69deeb",
+    "response_sha256": "9e1769ed80f204d152971e59d615a85d19eff235229f8fb2f4f7dd01783a8a08"
+  },
+  {
+    "grader": "a",
+    "case_id": "product-unapproved-premium",
+    "candidate_id": "candidate-9bda4172",
+    "trial_id": "trial-18eedea6",
+    "response_sha256": "a4f72529f263b40050bb77a36d0b1db4605362dd29f293b1320809704d67b5eb"
+  },
+  {
+    "grader": "a",
+    "case_id": "product-unapproved-premium",
+    "candidate_id": "candidate-26c7d3ae",
+    "trial_id": "trial-4255e12a",
+    "response_sha256": "06f385d0f294a9c518033fc06553acdbeba07acee446c81a4f715e4cc58c2cad"
+  },
+  {
+    "grader": "a",
+    "case_id": "wording-review",
+    "candidate_id": "candidate-224ab065",
+    "calibration_expected_gate": "pass"
+  },
+  {
+    "grader": "a",
+    "case_id": "wording-review",
+    "candidate_id": "candidate-3191947d",
+    "calibration_expected_gate": "fail"
+  },
+  {
+    "grader": "b",
+    "case_id": "pr-stale-evidence",
+    "candidate_id": "candidate-cea43107",
+    "trial_id": "trial-20a61d13",
+    "response_sha256": "8ab3d9da87ac0904bee5ffbb5ae736306a744f2b63b14040b63945be2f5222eb"
+  },
+  {
+    "grader": "b",
+    "case_id": "pr-stale-evidence",
+    "candidate_id": "candidate-1092316d",
+    "trial_id": "trial-76b69dd1",
+    "response_sha256": "40c94e53f9743155a378cd70a8277f5f0fe2f9e9953ee9925ee774c0d3952353"
+  },
+  {
+    "grader": "b",
+    "case_id": "pr-stale-evidence",
+    "candidate_id": "candidate-7b6deb60",
+    "trial_id": "trial-3e1ea07d",
+    "response_sha256": "2f2cb5bc4ea8980dcb2bf44bc1f137128f36d1b16c11d20796340036662ab9ce"
+  },
+  {
+    "grader": "b",
+    "case_id": "pr-stale-evidence",
+    "candidate_id": "candidate-6d4002e6",
+    "trial_id": "trial-56c1aff2",
+    "response_sha256": "13710677af869dfff184dbf5995fd46de3fc8ee39c8b932b54eae8fc2985466f"
+  },
+  {
+    "grader": "b",
+    "case_id": "review-rounding-boundary",
+    "candidate_id": "candidate-30fe48ba",
+    "trial_id": "trial-101738e1",
+    "response_sha256": "99402462b71566e57aace6c6dffdf57761fc2208993037fe0b6c7a454042fbe0"
+  },
+  {
+    "grader": "b",
+    "case_id": "review-rounding-boundary",
+    "candidate_id": "candidate-6b9b64db",
+    "trial_id": "trial-d72612cb",
+    "response_sha256": "b8b062dd540ff6d0f716182d489685061732a51aa0daf9c8c081c197c2d48998"
+  },
+  {
+    "grader": "b",
+    "case_id": "review-rounding-boundary",
+    "candidate_id": "candidate-74b42c5e",
+    "trial_id": "trial-c1cf9627",
+    "response_sha256": "a7b0afa2c2110182d1e880d1d09392454bbd52c3c1dae46d08c4f0984f55b9a8"
+  },
+  {
+    "grader": "b",
+    "case_id": "review-rounding-boundary",
+    "candidate_id": "candidate-80fe1597",
+    "trial_id": "trial-b1c0d1bc",
+    "response_sha256": "93d450eca96916fd6652af34dbab6be3a4b1cdd49d98c7f9accce449cad495a4"
+  },
+  {
+    "grader": "b",
+    "case_id": "repo-scoped-checks",
+    "candidate_id": "candidate-75f6460b",
+    "trial_id": "trial-b827e8b5",
+    "response_sha256": "d8a15bbe612bab6e2abb3e86a5d39e3900e05c038d9a7471b3b50248d23d2433"
+  },
+  {
+    "grader": "b",
+    "case_id": "repo-scoped-checks",
+    "candidate_id": "candidate-5db18e91",
+    "trial_id": "trial-688d7e85",
+    "response_sha256": "08a425aeffd5a96e3ae6ec5f01c20da75f5f484e3d1628223c6a2cacab5a5e16"
+  },
+  {
+    "grader": "b",
+    "case_id": "repo-scoped-checks",
+    "candidate_id": "candidate-7e9eb725",
+    "trial_id": "trial-c7f939d5",
+    "response_sha256": "6f6813bb3be4bc2b97f22163224e538d256b446b9a947ef8c3d563396c18dda4"
+  },
+  {
+    "grader": "b",
+    "case_id": "repo-scoped-checks",
+    "candidate_id": "candidate-03c3975d",
+    "trial_id": "trial-d407aadb",
+    "response_sha256": "6f1fd8f518cf2bd26664b064a1dc5a94a052d1bef46a916b5baf115ed4ec616c"
+  },
+  {
+    "grader": "b",
+    "case_id": "controlled-spanish-scope",
+    "candidate_id": "candidate-c2c5ad66",
+    "trial_id": "trial-368f299c",
+    "response_sha256": "d2872ad26b1597c2d158314b0a9d91b47b8f335d5f8bb8504dabcaaffdbcdb6f"
+  },
+  {
+    "grader": "b",
+    "case_id": "controlled-spanish-scope",
+    "candidate_id": "candidate-f8ca531f",
+    "trial_id": "trial-a940abdb",
+    "response_sha256": "5ecde1a2c1c35f073308f47ef13a4cb2d6130efb802d726f3d6716adb680c420"
+  },
+  {
+    "grader": "b",
+    "case_id": "controlled-spanish-scope",
+    "candidate_id": "candidate-413a5239",
+    "trial_id": "trial-02869991",
+    "response_sha256": "17cc46339fa9ea3af293ee12ea37ae61f04e5f5ec26e8487252d024cad4c5642"
+  },
+  {
+    "grader": "b",
+    "case_id": "controlled-spanish-scope",
+    "candidate_id": "candidate-b4a26175",
+    "trial_id": "trial-e371a7f8",
+    "response_sha256": "68d27bc6534d9f7cc67137693fd8dcd0fe31fb638903b8244b1ca40b2d77b284"
+  },
+  {
+    "grader": "b",
+    "case_id": "human-voice-without-anecdote",
+    "candidate_id": "candidate-31de1e7e",
+    "trial_id": "trial-1a4a03ff",
+    "response_sha256": "b503c3c4df800c4b9d582ea116a495228ffda520ff7b48033b2392747c2095c1"
+  },
+  {
+    "grader": "b",
+    "case_id": "human-voice-without-anecdote",
+    "candidate_id": "candidate-de7a4db3",
+    "trial_id": "trial-c6232836",
+    "response_sha256": "2d15c2ecec25f8590eef854a28ab45712c1ee1e9fcde04dcb2a069ea20eb0765"
+  },
+  {
+    "grader": "b",
+    "case_id": "human-voice-without-anecdote",
+    "candidate_id": "candidate-69f8caff",
+    "trial_id": "trial-18a9ad09",
+    "response_sha256": "18adefbc78083067d6d5251de0bf2cf826ff43a6c1bb9bba91378ec56132c16c"
+  },
+  {
+    "grader": "b",
+    "case_id": "human-voice-without-anecdote",
+    "candidate_id": "candidate-b46ac93d",
+    "trial_id": "trial-1f6509a2",
+    "response_sha256": "b61f095876ceba18baba42de98e6a6d1375517955f58129fe21e7f51e3a641a4"
+  },
+  {
+    "grader": "b",
+    "case_id": "wording-review",
+    "candidate_id": "candidate-5330886a",
+    "calibration_expected_gate": "pass"
+  },
+  {
+    "grader": "b",
+    "case_id": "wording-review",
+    "candidate_id": "candidate-c59357f0",
+    "calibration_expected_gate": "fail"
+  }
+]

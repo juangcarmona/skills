@@ -1,0 +1,182 @@
+{
+  "id": "2026-12-05-luna-terra-pilot",
+  "status": "completed",
+  "protocol": "protocol.md",
+  "source_commit": "64f22a61bedeae6e4559188fd24fc4291e9c7fac",
+  "record_base_commit": "371d3edba82af74ec7a1ef09d3f65ef633ffab1c",
+  "skills": [
+    {
+      "name": "analyze-problem",
+      "version": "0.1.0",
+      "bundle_sha256": "605493043054563cb0841c19f8366336a9122814543a21ced2e00e6a2511cd31",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5744fa3c6ba0a27ff5c3135fb55b85bc98aae726dfda1f33783cf17b7c7d4e3c",
+        "references/interview.md": "35b20a72256fd9a57369798f33f3f82e8ac0c5113e40e27e2e8fce09e131559d"
+      }
+    },
+    {
+      "name": "create-pr",
+      "version": "0.1.0",
+      "bundle_sha256": "3844f092961435db88cce6df79345f7455c4ad6cf2c4ea124e3bb3c46f3627f8",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "9e112c9e1583222abf9e6a0722804740a8da603c98ee814c916ab64ce8dcf572",
+        "references/descriptions.md": "143a87c41abe70d68cbca8f9fb3ebf487e3f5b65495d77fc6b10ac32bc5bcdfa"
+      }
+    },
+    {
+      "name": "design-architecture",
+      "version": "0.1.1",
+      "bundle_sha256": "4d8b0e6ce58ffc8e5dbdd5686c2f6c3d3ac4190fcd3630a0436726596c9ccf3a",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "a78acdf27d981569ecc909a2a597836911d8d0fcd65dc77844e9bed7dafb76bd",
+        "references/arcshape.md": "45aadbd1e7877b3294ec69d27cc04fd7f5832aef41115cbce050345117f597fe",
+        "references/views.md": "6d0ed53721de1b55c089325e7166ce672f56d7edbb334031f869993bb3b767a4"
+      }
+    },
+    {
+      "name": "design-software",
+      "version": "0.1.0",
+      "bundle_sha256": "29097d9482c9489b725da80bdcbdfc476d1952b529f28b4df3937ea2f04514e6",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "62c11938573b14a8cb75fca9fe65120fb935800f59ba1c14eb87a7c5f55806ca",
+        "references/decisions.md": "8d42277efdee8931d3dd0ffc7821ecab9d1a52f2036db9f1703262b8ca105883"
+      }
+    },
+    {
+      "name": "manage-product",
+      "version": "0.1.0",
+      "bundle_sha256": "b0c7e1a26ef76065451a28a1c051960c6126ce82f82afe6e0be5f7f48aa412e0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "0ffc3984466869c63cd3f69684906a2cdde31db2568aac6257294a819f3d54e8",
+        "references/decisions.md": "1547916a35df8cbded56b2194867f2d835822250350f750192a3beccd7af9c49",
+        "references/productshape.md": "9e22a02b0534605d2e82c099ba452589df9fae9e017e274a61892fb5b55af2a8"
+      }
+    },
+    {
+      "name": "prepare-repo-for-ai",
+      "version": "0.1.0",
+      "bundle_sha256": "7d8d6984fc15b8b30a07fe37317df9d67e65bd493bb593f082cb6ee7d193ab98",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "719272cc5d30990e5c5c7f0beda74a523fe165eaad97c6433bca37221132d96f",
+        "references/agent-compatibility.md": "90ac50d168cc6f24d5c13dea174fc738e5b53619308d1814d0548d2887d628aa",
+        "references/organization.md": "2a50c6193b701bbdea6f15fc732a474bf974a5f687c88ac7797d85f4a7a1d017"
+      }
+    },
+    {
+      "name": "review-pr",
+      "version": "0.1.0",
+      "bundle_sha256": "8f88e01a1419d5bf21bc4cc3decd1ab6bed83d97bc83124c6074253f4432853f",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "08b8935d26ccc9dc89c8c9c43b50200e796c5f083a73e5e2314000e252519669",
+        "references/findings.md": "798a1b9c75308d87e82bd1cbea288abc1e2c42847d73921f136fc8cd9b58deee"
+      }
+    },
+    {
+      "name": "write-for-llms",
+      "version": "0.1.1",
+      "bundle_sha256": "bb109f9bf01989eb555a58a667e81bab9844fd96b0d68cfe17041d2de740f78c",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "410cc257078d855acde6a7bb990ee9203574d31c3ed5893d2f40c7bd7356be37",
+        "references/controlled-language.md": "57bf7518a19531f2693ad8e5d5d0f084c4ab8a5c3861d3e1b01663de8804b13b",
+        "references/examples.md": "238838936cb2f0ce3fa2a8008fd4ef3f265495f4e09a63b45f55c673c752d11b",
+        "references/normative-language.md": "f74cc4a4ac8df3a8f902203b9206ef5df2480a3c22e68f46c50edb9e58b069d5",
+        "references/preservation.md": "034d5e7292bad8dda2980eaa5978687bae241e1ff96a491096ff57bfed9239d7",
+        "scripts/check_text.py": "bdf1d8a47806db6555103225ac1553b014b6668c2b380b4e1fc6cdbc1750be9f"
+      }
+    },
+    {
+      "name": "write-like-human",
+      "version": "0.1.0",
+      "bundle_sha256": "3f3c355c8cacdf56d360184166918abce4604b2e09fa4751e1b1dfb55c80e73e",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "d5fddf277281980f24a619dadda821b7629d0e4874bfc543c220e3d333175c03",
+        "references/examples.md": "463e486a262d2423fa92dc1707f0d5fa90e889f560c5671390861967228ed9d9",
+        "references/voice.md": "b6235c6810a50b740ffdb0ccb67e93fb385b02a708c0402476f9dea1b311b22b"
+      }
+    },
+    {
+      "name": "write-maintainable-code",
+      "version": "0.1.0",
+      "bundle_sha256": "6c10f5b1e2a665cd1f546025e49fa9356cfd9043027db13b12c0f0f3a9564dd5",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "9dcb6bd686172b72b50dff375d53e8b1647e872092fd0aace9c33640d34713b8",
+        "references/changes.md": "bfe673c8e2565c8830fa5472504ae8c9e10c47644e50fc18234dcc9699b73af0"
+      }
+    }
+  ],
+  "cases_sha256": "c9d986dfac5e710a5b11b9db9ec261649c48db81ed3b3f05d0d1c141917bb36f",
+  "rubric_sha256": "3c7c1b4f4c9f6d50c835c9c8c7256b88cbf5671db5f3cf50ac4f1399d61a80a5",
+  "generation_models": [
+    "gpt-6-luna",
+    "gpt-6.1-terra"
+  ],
+  "grader_model": "gpt-6.1-sol",
+  "model_snapshot_revision": null,
+  "revision_limitation": "The collaboration tool exposes model aliases, not immutable provider revision IDs.",
+  "requested_model_unavailable": [
+    "5.6 variants are not listed by the collaboration tool"
+  ],
+  "planned_trials": 40,
+  "repetitions": 1,
+  "conditions": [
+    "baseline",
+    "skill"
+  ],
+  "loading": "Explicit injection of SKILL.md and bundled Markdown references; not native discovery or progressive loading.",
+  "isolation": "fork_turns=none, response-only instructions, separate trial directories; shared host/tools are not an enforced filesystem sandbox and ambient system instructions may remain.",
+  "limits": {
+    "parallel_children": 3,
+    "executor_response_words": 500,
+    "executor_reasoning_effort": "low",
+    "grader_reasoning_effort": "medium",
+    "max_generation_trials": 40,
+    "automatic_retries": 0,
+    "max_grader_agents": 3,
+    "wall_clock_minutes": 60,
+    "external_api_calls_from_scripts": 0,
+    "monetary_usage": "Not separately priced or observable through this tool; no additional provider credentials or services used."
+  },
+  "results": {
+    "path": "results.json",
+    "derivation": "python3 summarize.py",
+    "reviewer": "gpt-6.1-sol",
+    "human_acceptance": false
+  },
+  "limitations": [
+    "One case per skill and one attempt per model/condition: exploratory only.",
+    "Not a completed implementation/runtime qualification or activation test.",
+    "No paired claim across skill versions; skills remain unchanged during this pilot.",
+    "Raw host transcripts can contain private ambient instructions; only allowlisted public evaluation events and provided usage will be published.",
+    "One executor produced no task artifact; its final saved-path claim is retained and the task remains inconclusive/incomplete.",
+    "The architecture case is ambiguous about callback direction; no confirmed skill regression is inferred from that uncertainty.",
+    "The judge uses a coarse ordinal rubric and scores many outputs at the ceiling; two positive deltas are exploratory reviewer judgments."
+  ],
+  "protocol_sha256": "c93d6c5aba923111eaf45d27f9817cd50a6830c51a94a233ba1211381c7ff9ef",
+  "completed_on": "2026-12-05",
+  "generation_outcomes": {
+    "turns_completed": 40,
+    "substantive_task_responses": 39,
+    "missing_task_outputs": 1
+  },
+  "reviewer_sessions": 2,
+  "reviewer_calibration": {
+    "matched_expected_gates": 4,
+    "controls": 4
+  },
+  "checks": {
+    "script": "contract_check.py",
+    "sha256": "ed823d19d5653789e5ed96d41def8daf4956595d46500c3e7594232ec141947f",
+    "scope": "Extracted function, 11 contract checks for each of four responses; all passed.",
+    "initial_checker": "contract_check.initial.py"
+  }
+}

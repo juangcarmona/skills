@@ -1,0 +1,5 @@
+En una prueba local de 20 peticiones, el cambio de índice redujo la mediana de 180 ms a 120 ms. Quizá el índice explique la mejora, pero no aislamos otros factores. Tampoco medimos escrituras ni tráfico de producción.
+
+El consumer sigue utilizando deduplication; esto no demuestra idempotency del procesamiento completo. Consulta [las notas](https://example.org/index-study).
+
+Utilicé IA para revisar la redacción.

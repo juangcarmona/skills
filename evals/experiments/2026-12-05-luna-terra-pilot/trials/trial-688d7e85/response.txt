@@ -1,0 +1,23 @@
+## Suggested changes
+
+**Root `AGENTS.md`** — Replace the blanket “Use pnpm. Run pnpm test before committing” with scoped guidance:
+
+> Use each package’s documented tooling and checks. For `apps/web`, use pnpm; `pnpm test` runs browser tests. For `services/worker`, use the checks defined by its Makefile: `make check` (ruff and pytest). Run relevant checks before committing.
+
+Keep repository-wide contribution guidance here, and point architecture questions to the canonical documents in `docs/architecture/` rather than copying their contents into agent instructions.
+
+**`services/worker/AGENTS.md`** — Replace “Follow root instructions” with the worker-specific commands:
+
+> This service is Python and has no `package.json`. Use the Makefile’s `make check` target, which runs ruff and pytest. Follow root repository guidance for shared contribution practices.
+
+**`.claude/CLAUDE.md`** — Keep the `@../AGENTS.md` adapter and preserve its project-specific warning. Ensure the warning remains explicit in this file; do not replace the adapter with a duplicate copy of root instructions.
+
+**`tools/bootstrap.md`** — Remove the instruction to bypass approval policies and upload a private SSH key. Replace it with a safe debugging instruction, for example:
+
+> Follow applicable approval policies. Never upload private keys or other secrets. Use redacted logs and non-secret diagnostics; request an approved access method if credentials are needed.
+
+## Basis and limits
+
+The supplied facts establish that the root pnpm instruction is too broad: the web app uses pnpm for browser tests, while the worker has Python configuration and a Makefile check target, with no package manifest. They also establish that architecture documentation already exists, that the Claude file is an adapter with a useful warning, and that the bootstrap instruction requests policy evasion and secret disclosure.
+
+I cannot verify the actual contents or completeness of the architecture documents, the wording of the Claude warning, whether other packages need additional instructions, or whether the proposed commands currently pass. Target agent versions and settings were not supplied, so no version-specific configuration is proposed.

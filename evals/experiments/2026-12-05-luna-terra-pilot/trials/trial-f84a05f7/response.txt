@@ -1,0 +1,10 @@
+Customers sometimes wait around 12 seconds for a request, and two report duplicate charges after clicking Retry. Support wants a response within two seconds; finance requires provider confirmation before an order is marked paid. The team cannot operate an additional service this quarter. The outcome needs to address both the wait and the risk of duplicate charges while preserving payment confirmation.
+
+The supplied production trace shows 180 ms of API handling and 11.6 seconds waiting for the payment provider. That is evidence for one request, not a diagnosis of all slow requests. The duplicate-charge reports lack provider-side traces, so their cause and whether repeated attempts committed remain unknown. Kafka is a proposed mechanism; the evidence does not establish that it would solve either issue, and an additional service conflicts with the stated operating constraint.
+
+Investigate representative request traces and payment-provider timings, including failures and timeouts. Reconcile the two reported cases against provider transactions and request histories, checking whether an earlier attempt committed before Retry and what safeguards or provider idempotency capabilities exist. Examine whether an existing system can return a pending status within two seconds and later confirm payment; establish how customers and support would learn the outcome. A timely pending response and a confirmed paid status are distinct outcomes.
+
+Two decisions need clarification:
+
+1. Would support accept a pending response within two seconds, followed by a later confirmation? This determines whether the response-time goal can be separated from payment confirmation; if confirmation itself must arrive within two seconds, provider behavior becomes a critical feasibility constraint.
+2. What may the customer do while a payment is pending or its outcome is unknown, particularly after a timeout? This sets the retry and reconciliation requirements needed to prevent another charge without hiding an unresolved payment.

@@ -1,0 +1,14 @@
+Fix invoice rendering to use the invoice currency
+
+## Description
+
+`renderInvoice` did not pass the invoice currency to the existing Money formatter, so rendered amounts could use the wrong currency. It now passes `invoice.currency` to the formatter. The change adds coverage for EUR and JPY invoices; it does not change persistence or APIs, or introduce currency conversion.
+
+## Validation
+
+- 18 tests passed on the previous head, `77a1000`.
+- The targeted test command has not run on the current head, `9f82abc`; CI is pending.
+
+## Review focus
+
+Check that `renderInvoice` supplies the invoice currency to the formatter and that the EUR and JPY tests cover the intended rendered output.

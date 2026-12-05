@@ -1,0 +1,25 @@
+{
+  "executors": {
+    "sessions": 40,
+    "input_tokens_including_cache": 2746262,
+    "cached_input_tokens": 2482048,
+    "output_tokens": 20538,
+    "summed_duration_ms": 583973,
+    "median_session_duration_ms": 14655.0
+  },
+  "reviewers": {
+    "sessions": 2,
+    "input_tokens_including_cache": 330272,
+    "cached_input_tokens": 285056,
+    "output_tokens": 13434,
+    "summed_duration_ms": 297469,
+    "median_session_duration_ms": 148734.5
+  },
+  "limitations": [
+    "Runtime-reported cumulative session usage includes inherited system/tool context and tool turns; it is not skill-text token cost.",
+    "Cached input is included in input totals; do not add it again.",
+    "Durations include executor file I/O and runtime overhead; wall times and provider inference times differ.",
+    "No separately priced monetary total or immutable model snapshot is available.",
+    "Coordinator/authoring/post-processing tokens are not included."
+  ]
+}

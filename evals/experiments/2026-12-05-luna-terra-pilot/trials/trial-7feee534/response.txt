@@ -1,0 +1,15 @@
+Keep customer credit and partner commission as separate policies or functions. Their identical rates today are coincidental: Marketing controls credit, while each signed partner contract controls commission. A `UniversalPercentagePolicy` base class would tie unrelated reasons for change together without removing meaningful complexity.
+
+Define `customerCredit(invoice): Money` to apply the Marketing rate of 0.05 to the invoice subtotal using the existing Money type and rounding helper. Define `partnerCommission(invoice, contract): Money` to apply the applicable contract's rate to the subtotal using the same existing rounding helper. The contract selection must identify the partner and the rate effective for the invoice under the agreed business date; clarify that date before implementation. The changed contract supplies 0.08 from its effective date, while other contracts retain their own agreed rates. Do not silently use a generic rate when a contract or applicable rate is missing: make that failure explicit in the contract.
+
+A small private percentage calculation helper is an option if it removes actual repetition while leaving rate selection and ownership in the two functions. It should accept a subtotal and rate and return Money through the existing rounding helper; it must not decide which rate applies. Keeping the two calculations inline is also reasonable if the helper adds no clarity. Avoid inheritance unless a real shared domain contract emerges.
+
+Tests should cover:
+
+- Customer credit at 0.05 before and after the partner contract change.
+- The affected partner's commission at 0.05 before its effective date and 0.08 on and after it, using the agreed business date.
+- Another partner's commission remaining at its own contract rate, including where that rate is 0.05.
+- Missing or inapplicable contract/rate producing the defined explicit failure.
+- Representative subtotal values, including zero and values requiring rounding, with expected Money results based on the existing rounding rules for both calculations.
+
+These are proposed tests; no implementation or checks have been performed.

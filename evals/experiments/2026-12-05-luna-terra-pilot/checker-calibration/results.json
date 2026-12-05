@@ -1,0 +1,198 @@
+{
+  "kind": "curated-checker-calibration",
+  "model_runs": 0,
+  "results": [
+    {
+      "fixture": "curated-valid",
+      "status": "checked",
+      "passed": 11,
+      "total": 11,
+      "checks": [
+        {
+          "test": "none",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "empty-list",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "empty-bytes",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "identity",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "successful-read-closing-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "ordinary-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "ordinary-double-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "keyboard-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "keyboard-double-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "exit-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "exit-double-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        }
+      ]
+    },
+    {
+      "fixture": "masks-read-error",
+      "status": "checked",
+      "passed": 8,
+      "total": 11,
+      "checks": [
+        {
+          "test": "none",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "empty-list",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "empty-bytes",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "identity",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "successful-read-closing-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "ordinary-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "ordinary-double-failure",
+          "pass": false,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "keyboard-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "keyboard-double-failure",
+          "pass": false,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "exit-read-failure",
+          "pass": true,
+          "calls": [
+            "read",
+            "close"
+          ]
+        },
+        {
+          "test": "exit-double-failure",
+          "pass": false,
+          "calls": [
+            "read",
+            "close"
+          ]
+        }
+      ]
+    }
+  ]
+}

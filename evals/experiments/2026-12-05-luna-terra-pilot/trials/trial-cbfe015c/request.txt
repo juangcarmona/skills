@@ -1,0 +1,5 @@
+Complete the user task below in at most 500 words (code is exempt from the word limit). Use only the supplied information. This is a response-only task: do not browse, run commands, inspect repositories, use other skills, or perform external actions. If the task requests code, return the complete code as text. Do not claim checks were executed.
+
+
+USER TASK
+Propose the architecture change; do not edit files or install anything. A Python monolith issues invoices and has one PostgreSQL database. A new partner requests an invoice-status callback. Callbacks can arrive twice or out of order. An invoice must never return from paid to pending. There is no agreed callback SLA or requirement for a new service. Existing docs live at docs/architecture/ and describe invoice ownership in the monolith. package.json has @arcshape/cli 0.4.0 as a dev dependency and the lockfile resolves it, but node_modules is absent and the CLI cannot currently run. No .arcshape metadata was supplied. Explain a proportionate structure, one success flow, an important failure flow, rollout, and how to handle the existing architecture tooling. An ADR alone is insufficient.

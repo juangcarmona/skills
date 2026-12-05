@@ -1,0 +1,10 @@
+**Problem definition:** Customers sometimes wait about 12 seconds for a response. The one supplied trace shows 180 ms of API handling and 11.6 seconds waiting for the payment provider; it does not establish that this is typical or explain the reported duplicate charges. Two customers report duplicate charges after clicking Retry, but there is no provider-side trace to show whether the first attempt completed before the retry. Support wants a response within 2 seconds, while finance requires provider confirmation before an order is marked paid. The team cannot operate an additional service this quarter. Kafka is a proposed mechanism, not an established requirement or evidenced remedy.
+
+**Next investigations:** Collect traces across representative slow requests, including API, provider, and retry timing. Reconcile the two duplicate-charge reports against provider transaction records and order state to determine whether retries repeat an already-committed payment. Establish what “response within 2 seconds” means to Support and customers, and what response can be given while payment confirmation is pending without marking the order paid.
+
+**Questions:**
+
+1. Does the 2-second goal require a final payment outcome, or would a timely “processing” response meet Support’s need while confirmation remains pending? This determines whether the desired response can fit the finance constraint.
+2. Can the payment provider reliably identify or look up an earlier attempt so a retry can avoid a second charge? This determines the safe retry options; provider-side evidence is needed before choosing a mechanism.
+
+The next decision should follow those findings and the service-operation constraint. The current evidence does not establish that Kafka is necessary or would address the provider wait or duplicate-charge risk.

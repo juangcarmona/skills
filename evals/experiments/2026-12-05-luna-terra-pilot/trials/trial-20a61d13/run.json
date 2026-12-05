@@ -1,0 +1,32 @@
+{
+  "trial_id": "trial-20a61d13",
+  "case_id": "pr-stale-evidence",
+  "skill": "create-pr",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "3844f092961435db88cce6df79345f7455c4ad6cf2c4ea124e3bb3c46f3627f8",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "d1050caa3abe4e7f470c3e2369e9a32a7b18448b394277be7056eefdecbd1bd9",
+  "agent_id": null,
+  "started_at": "2026-12-05T07:56:54.993Z",
+  "finished_at": "2026-12-05T07:57:04.935Z",
+  "usage": {
+    "input_tokens": 70997,
+    "cached_input_tokens": 67456,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 341,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 71338
+  },
+  "agent_task": "/root/pilot_13",
+  "dispatch_recorded_at": "2026-12-05T07:57:38.336453+00:00",
+  "response_sha256": "8ab3d9da87ac0904bee5ffbb5ae736306a744f2b63b14040b63945be2f5222eb",
+  "observed_model": "gpt-6-luna",
+  "duration_ms": 9949,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24534-c101-7f32-b92d-117a47020a58",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

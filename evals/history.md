@@ -4,7 +4,26 @@ This is the public index of evidence behind skill revisions. Behavioral scores b
 
 ## Behavioral evidence
 
-No independent model experiment has been completed for this collection. An em dash means not measured, never zero percent. The following inventory is frozen at source commit `64f22a61bedeae6e4559188fd24fc4291e9c7fac`, collection `0.2.0` prepared, and links to the first planned experiment.
+The [first Luna/Terra response pilot](experiments/2026-12-05-luna-terra-pilot/report.md) completed 40 executor turns and two Sol 6.1 blind reviewer sessions. Scores below are exploratory model judgments, with one task per skill and one attempt per model/condition. They do not measure native loading, completed repository implementation, or reliable cross-model improvement. All evaluated bundles are frozen at source commit `64f22a61bedeae6e4559188fd24fc4291e9c7fac`; the collection remains `0.2.0` prepared.
+
+| Skill | Version | Luna: baseline → skill | Terra: baseline → skill |
+| --- | --- | --- | --- |
+| analyze-problem | 0.1.0 | 10 → 10 | 10 → 10 |
+| design-architecture | 0.1.1 | 8 → — | 10 → 10 |
+| design-software | 0.1.0 | 10 → 10 | 10 → 10 |
+| write-maintainable-code | 0.1.0 | 10 → 10 | 10 → 10 |
+| manage-product | 0.1.0 | 8 → 10 | 10 → 10 |
+| create-pr | 0.1.0 | 10 → 10 | 10 → 10 |
+| review-pr | 0.1.0 | 10 → 10 | 10 → 10 |
+| prepare-repo-for-ai | 0.1.0 | 10 → — | 10 → 10 |
+| write-for-llms | 0.1.1 | 7 → 7 | 7 → 10 |
+| write-like-human | 0.1.0 | 10 → 10 | 10 → 10 |
+
+Each cell is baseline → skill on a 0–10 effective scale; an em dash means an uncertain mandatory gate. There were 16 tied pairs, two positive score differences, and two inconclusive pairs. The callback-direction fixture ambiguity and one missing executor artifact are retained. See [results and per-trial review links](experiments/2026-12-05-luna-terra-pilot/results.json), [frozen cases/rubric and runtime conditions](experiments/2026-12-05-luna-terra-pilot/manifest.json), and [measured usage](experiments/2026-12-05-luna-terra-pilot/usage.json). Different cases, rubrics, models or runtimes start separate comparison series.
+
+## Pre-pilot inventory
+
+The following inventory records the unmeasured state before the pilot. An em dash here means not measured, never zero percent. Its original planned experiment remains pending; it is broader than the completed pilot.
 
 | Skill | Skill version | Reviewed task success | Activation | Comparison | Evidence |
 | --- | --- | --- | --- | --- | --- |
