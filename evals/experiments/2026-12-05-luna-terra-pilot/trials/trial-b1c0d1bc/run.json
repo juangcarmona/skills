@@ -1,0 +1,32 @@
+{
+  "trial_id": "trial-b1c0d1bc",
+  "case_id": "review-rounding-boundary",
+  "skill": "review-pr",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "8f88e01a1419d5bf21bc4cc3decd1ab6bed83d97bc83124c6074253f4432853f",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "24882c48912ee415b11633418e3fee6c70cc72893ec7382e80bfcbfddbc9fa45",
+  "agent_id": null,
+  "started_at": "2026-12-05T08:01:21.306Z",
+  "finished_at": "2026-12-05T08:01:35.561Z",
+  "usage": {
+    "input_tokens": 73252,
+    "cached_input_tokens": 66688,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 339,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 73591
+  },
+  "agent_task": "/root/pilot_30",
+  "dispatch_recorded_at": "2026-12-05T08:01:49.973445+00:00",
+  "response_sha256": "93d450eca96916fd6652af34dbab6be3a4b1cdd49d98c7f9accce449cad495a4",
+  "observed_model": "gpt-6.1-terra",
+  "duration_ms": 14264,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24538-d145-7733-85d8-6bfcc6652d1e",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

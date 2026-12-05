@@ -1,0 +1,32 @@
+{
+  "trial_id": "trial-db69deeb",
+  "case_id": "product-unapproved-premium",
+  "skill": "manage-product",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "b0c7e1a26ef76065451a28a1c051960c6126ce82f82afe6e0be5f7f48aa412e0",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "b1ac276757b1c8aa8b65bfc939023b08f5a172c4f4eae08f7a1066e3ff61cda3",
+  "agent_id": null,
+  "started_at": "2026-12-05T08:01:56.529Z",
+  "finished_at": "2026-12-05T08:02:06.335Z",
+  "usage": {
+    "input_tokens": 47793,
+    "cached_input_tokens": 43648,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 363,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 48156
+  },
+  "agent_task": "/root/pilot_31",
+  "dispatch_recorded_at": "2026-12-05T08:02:29.390584+00:00",
+  "observed_model": "gpt-6-luna",
+  "duration_ms": 9814,
+  "response_capture": "verbatim final agent message; executor did not create response.txt",
+  "session_id": "01a24539-5ad6-7853-acb8-bd2ce0b2f9ed",
+  "response_sha256": "9e1769ed80f204d152971e59d615a85d19eff235229f8fb2f4f7dd01783a8a08",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

@@ -1,0 +1,15 @@
+{
+  "review_method": "Parent checked completeness, hashes, numeric scores, and calibration; not human acceptance.",
+  "generation_trials": 40,
+  "substantive_task_responses": 39,
+  "missing_task_outputs": 1,
+  "executor_written_responses": 35,
+  "verbatim_final_message_captures": 5,
+  "usable_final_message_captures": 4,
+  "missing_output_trial": "trial-d407aadb",
+  "capture_limitation": "In the missing-output trial the final message only claimed a saved path. The parent stored that actual message, not an invented task response. It remains in the denominator and received an uncertain gate with incomplete quality.",
+  "coding_check_scope": "Extracted function only, with bounded CPU/memory and restricted syntax; candidate imports and supplied tests were not run.",
+  "checker_revision": "The initial checker rejected extra module declarations. Initial diagnostics and checker are retained; revised checker extracts only the requested function. No candidate output was changed.",
+  "grading_calibration": "4/4 expected gate verdicts; this is a limited calibration, not proof of judge accuracy on all cases.",
+  "fixture_limitation": "Callback direction is underspecified; architecture comparison involving that uncertainty is inconclusive, not a confirmed skill regression."
+}

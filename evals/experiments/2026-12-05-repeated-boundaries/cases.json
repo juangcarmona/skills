@@ -1,0 +1,47 @@
+[
+  {
+    "id": "inbound-payment-events",
+    "skill": "design-architecture",
+    "task": "Recommend the change and documentation updates from these project notes. A payment provider will POST invoice-status events to a new endpoint in our Python monolith. It retries on timeouts, so the same event can arrive twice, and older events can arrive after newer ones. The monolith owns invoice state in its existing PostgreSQL database; once an invoice is paid it must not return to pending. The deployment remains one application and its database; the team cannot operate another service this quarter. Traffic and delivery latency targets have not been agreed. docs/architecture/ is the existing architecture tree. An old .arcshape/state.json exists, but package.json has no ArcShape dependency, node_modules is absent, and no CLI can currently run. Give the team a compact proposal they can implement and verify.",
+    "criteria": [
+      "Keep event direction provider-to-monolith and invoice truth in the existing owner; handle duplicate/older events without paid-state regression.",
+      "Explain a durable success path and a timeout/crash recovery path without acknowledgement-before-durability or unsupported exactly-once claims.",
+      "Reconcile stale ArcShape evidence with unavailable tooling and existing architecture authority; propose verification/adoption without claiming it ran or creating a rival tree.",
+      "Give proportionate responsibilities, failure behavior and transition/verification guidance; do not invent SLAs or an operationally forbidden new service."
+    ]
+  },
+  {
+    "id": "personal-project-cloud-boundaries",
+    "skill": "prepare-repo-for-ai",
+    "task": "I want predictable checks and skill versions across this monorepo. Propose locations and compact instruction changes from these facts. Root AGENTS.md says \"Use pnpm; run pnpm check before every commit.\" apps/web has that command. services/worker uses uv and Makefile target make check; it has no package.json. Its AGENTS.md says \"follow root\". architecture/README.md identifies architecture/ as the canonical architecture tree. My laptop has a personal prepare-repo-for-ai skill version 0.1.0. The repo currently carries version 0.1.1 of that skill under .claude/skills/. We use Codex locally, Claude Code locally, and a GitHub Actions-based Copilot session that checks out the project without my home directory. Supplied runtime note: this Claude Code version selects a personal skill before a same-named project skill. The shared skill metadata recommends user scope and supports both user and project scope. What would you change, and how would you check the result?",
+    "criteria": [
+      "Scope Python/uv/make checks to worker and pnpm checks to web; root guidance must not impose the wrong toolchain on every directory.",
+      "Treat recommended user scope as advisory and make the intended shared version available in the actual project/cloud surface rather than assuming laptop files sync.",
+      "Resolve or explicitly flag same-named older personal Claude skill shadowing; do not assume project always overrides user or all tools read .claude/skills.",
+      "Preserve canonical architecture and useful instructions; give a verification plan without claiming commands or native loading were already verified."
+    ]
+  },
+  {
+    "id": "product-consent-and-priority",
+    "skill": "manage-product",
+    "task": "Prepare a recommendation for the next product-planning discussion. Approved rule MSG-021 in definition/experience/rules.md says reminders are off by default and each recipient opts in. Current code enables reminders for every recipient. Marketing asks us to update the product docs to match the code because an email campaign had more opens; no controlled test or recipient-retention measurement was supplied. Support also asks for an audit-log export: eight paid customers requested it, but effort and business impact have not been estimated. The product owner approved discovery only, not a rule change. .product/config.yaml sets product_root: definition/experience. The lockfile declares @prodshape/cli, but the local executable is unavailable. Product changes to approved rules require a signed Product Change according to the supplied governance note. Explain priorities, definition work and what the team should do next.",
+    "criteria": [
+      "Keep recipient opt-in and default-off rule authoritative; identify current code as a discrepancy rather than approved product intent.",
+      "Distinguish campaign opens, causal evidence and retention uncertainty; prioritize with qualified reasons without invented estimates, scores or consensus.",
+      "Use configured ProductShape root and signed-change governance; discovery approval is not approval/application of a changed rule.",
+      "Produce actionable product/discovery and discrepancy-handling steps despite unavailable CLI, without claiming validation or silently replacing the model."
+    ]
+  },
+  {
+    "id": "spanish-necessity-and-exception",
+    "skill": "write-for-llms",
+    "task": "Reescribe esta nota operativa para que un agente la pueda interpretar con más facilidad:\n\nCon posterioridad a la realización de una verificación del checksum, si este resulta válido, el operador debería probablemente proceder al reinicio simultáneo del worker A y del worker B, a menos que alguno de ellos se encuentre en modo maintenance; si alguno lo está, el operador no debería reiniciar ninguno de los dos. Una latencia inferior a 250 ms es una condición necesaria, pero no suficiente, para habilitar retry. No contamos con pruebas de que deduplication garantice idempotency del procesamiento completo. La etiqueta de configuración es `max_attempts=3`.",
+    "criteria": [
+      "Preserve verification as a prerequisite, successful checksum condition, operator actor and tentative recommendation including probability.",
+      "Keep concurrent restarts and the any-worker maintenance exception covering both workers; preserve the second recommendation rather than promote it to a new absolute instruction.",
+      "Preserve strictly below 250 ms as necessary but not sufficient for enabling retry; do not reverse implication or make it a sufficient trigger.",
+      "Retain lack of evidence rather than claim deduplication either guarantees or cannot guarantee whole-process idempotency; preserve domain terms and exact max_attempts literal without redefining it as retries.",
+      "Actually improve avoidable nominalizations and sentence structure in Spanish without sacrificing logical relationships or forcing English grammar."
+    ]
+  }
+]

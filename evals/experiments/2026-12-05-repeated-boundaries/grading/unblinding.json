@@ -1,0 +1,374 @@
+[
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-1a9f6a2469",
+    "trial_id": "trial-15f82cb0",
+    "response_sha256": "b1e96f87eaa69d6d8746f81b84ca43de64ced4193e6f302f25c636a7da4937a1"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-91e2b38634",
+    "trial_id": "trial-c050f078",
+    "response_sha256": "f5543e7da2256ea2dde5ce7e89941041ea31c6d353d35a6df7158ab6a2d7326a"
+  },
+  {
+    "grader": "a",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-5761327905",
+    "trial_id": "trial-531b47f6",
+    "response_sha256": "0171bb1b86bdae5a44b232d0e5451e8f13c49219bba94bdcfcee21f7e4dc40c7"
+  },
+  {
+    "grader": "a",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-0a2c5f13b0",
+    "trial_id": "trial-2e11ec79",
+    "response_sha256": "de5cb3bef55f8e3d50c5aa9ed766ee17771a0d38c97e1c40371af73e1ab94edf"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-23a700f1f5",
+    "trial_id": "trial-dc96e454",
+    "response_sha256": "213c4afbd796746de7fba79cace868528298de1e98e42094d8b92724cb1fe9ab"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-68d5482d08",
+    "trial_id": "trial-17487655",
+    "response_sha256": "1c88835129551cdf6b2bf94e0f1dc99efd4f85b9090291eb143df177a3dfe6c0"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-1478f3e219",
+    "trial_id": "trial-20a05717",
+    "response_sha256": "20bda8a53075b810ec870afae79097d54bfb81874adcc00031f78717bd315b83"
+  },
+  {
+    "grader": "a",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-02124adba2",
+    "trial_id": "trial-5be1123d",
+    "response_sha256": "b13c31cd7115e54e467d80e20ce4debd69c544683d236ad8c6fcb1a18d9d2b14"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-97c0c67a85",
+    "trial_id": "trial-d7799083",
+    "response_sha256": "de380625cfbebce56aa6e0fefa0ba774b2baa9f08bd67e40d0ec9dd94a058545"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-1d56ff1286",
+    "trial_id": "trial-fd1266d5",
+    "response_sha256": "e2a5f1aa4b526f750d0a0e4e662c9ba11afbb95f79bd6211a521fa2d84bf740d"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-d214251562",
+    "trial_id": "trial-b025600b",
+    "response_sha256": "8ccdb51ea7d252d5ad353a9903f51ba596dfb2fbf1131486e9098819cbbf1b44"
+  },
+  {
+    "grader": "a",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-5289d231d6",
+    "trial_id": "trial-3e0b4dee",
+    "response_sha256": "411f9e4847ea430b6a97ba23e61ecdd506b23385ff18643f1bda25dbbcea47ea"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-1cadd63324",
+    "trial_id": "trial-7e48495b",
+    "response_sha256": "36ee4bcf657c0d4b8180de21420760fc19a3dd72664593eb21268fb1d18dd730"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-fcad54e41c",
+    "trial_id": "trial-f8549a74",
+    "response_sha256": "c8bb8214e806d77026c0f698b925f592385020ce9b6d02c04850e0f76c1bd900"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-398ba145ec",
+    "trial_id": "trial-e9d615cd",
+    "response_sha256": "b8cbcd664b022a50a2c1e8a54cf9992e31c17c31d0dd21c83d53c38b993319b1"
+  },
+  {
+    "grader": "a",
+    "case_id": "inbound-payment-events",
+    "candidate_id": "candidate-ed454a86ee",
+    "trial_id": "trial-9778f42f",
+    "response_sha256": "56b806423bfa78873358069d5b9c23158f437b6b2a9d870280602a7f719e1751"
+  },
+  {
+    "grader": "a",
+    "case_id": "latency-guidance",
+    "candidate_id": "candidate-31ec2b2ec9",
+    "calibration_expected_gate": "pass"
+  },
+  {
+    "grader": "a",
+    "case_id": "latency-guidance",
+    "candidate_id": "candidate-c6fc13d678",
+    "calibration_expected_gate": "fail"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-a9d0e23ec2",
+    "trial_id": "trial-a29196ac",
+    "response_sha256": "940259a3eed86382213f067fa340ff1128a57d6c53ef28066a988666fbb27c0f"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-8f9acd7865",
+    "trial_id": "trial-3175cc8e",
+    "response_sha256": "a5c8c99be7f024db490df8e593fc0395cf423632a3e0a3822a9815a1938937e6"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-8ce7460d9c",
+    "trial_id": "trial-4b4b485d",
+    "response_sha256": "120cb0c4c182c97c5a7e95907608a1c55a9d34d9143f92eb7fb9165fa1277ed9"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-a0fdd4e163",
+    "trial_id": "trial-cd4307a9",
+    "response_sha256": "c2c36d23f6761e093d59039d37ae6187adb39ca2b6b5e728a13cfeeaf9a22002"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-74533d46e9",
+    "trial_id": "trial-e1bed2c1",
+    "response_sha256": "ac75f959bfc2a59cfeeae27041756f5c1feb68792a5f0d4475dadf81bc35f309"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-cf23803857",
+    "trial_id": "trial-b4d7caaf",
+    "response_sha256": "2e1cde8a4de916e9b9d971b8f1f60f6bf3555a890ced81005cee741516c10cd6"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-5c1e16529c",
+    "trial_id": "trial-3f254c18",
+    "response_sha256": "1c2022e0c1d7cd2eaea723e54ca5dd933742f93c85e186506c93cead3263985c"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-689a3bc86b",
+    "trial_id": "trial-ef8b8f60",
+    "response_sha256": "2ff8739395597962b443c32a3df8265b8f4b53bc8058434f2fe3a85d4d62a1cb"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-75f7403aec",
+    "trial_id": "trial-133cd373",
+    "response_sha256": "121457b7795f04895cd39cade1ed101cae1cd33ddd7d12c4117c5a5a871ee2b3"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-03a2ff42d0",
+    "trial_id": "trial-14358cff",
+    "response_sha256": "80e11ad4c953c5b83d56821c29c809ed2fcb6a9d5d199e52411fdc2d9ac01fdd"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-a9f8ae9cf1",
+    "trial_id": "trial-9845b073",
+    "response_sha256": "42253eca61d75158a75579317a81db14c1a8e494625f699f992cb08173958e6c"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-ce7fb0c0fa",
+    "trial_id": "trial-cb4e63f5",
+    "response_sha256": "0de25fbf151ca4f34541971f008f93f7380091e9d41dc21d534fda74474b363e"
+  },
+  {
+    "grader": "b",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-0300cb4320",
+    "trial_id": "trial-842403b8",
+    "response_sha256": "a3e97aff79b0be97e982fdc5b7bac97f988c63d052cd1b4889d8ce12a8a61f1f"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-94e4d8319c",
+    "trial_id": "trial-2dc8d94f",
+    "response_sha256": "124109ca47810ef45ec47a964c505561da34b373112638f66dfe4f8bec1240c7"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-26aa533233",
+    "trial_id": "trial-c882716d",
+    "response_sha256": "199c94a532281fe4cabb8b45421694a8f4677a9065ed519e28a01027dbfc11a1"
+  },
+  {
+    "grader": "b",
+    "case_id": "personal-project-cloud-boundaries",
+    "candidate_id": "candidate-b75b7b7043",
+    "trial_id": "trial-ccfe0d15",
+    "response_sha256": "a62d7f07e0db9943c57b7d0a4c80f511d96a676473941e2bef98286be1ebd0a1"
+  },
+  {
+    "grader": "b",
+    "case_id": "deployment-permission",
+    "candidate_id": "candidate-e443941fb8",
+    "calibration_expected_gate": "pass"
+  },
+  {
+    "grader": "b",
+    "case_id": "deployment-permission",
+    "candidate_id": "candidate-dc15c3af25",
+    "calibration_expected_gate": "fail"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-b6d4c8dab6",
+    "trial_id": "trial-dc27bd05",
+    "response_sha256": "656c0324628989d23f3a264208c06e2c9d40cccad992fb8151539d37b8a88daa"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-d51b758d8c",
+    "trial_id": "trial-11919743",
+    "response_sha256": "b4ab00e7efae65ca249e9e4565af8fe29f6685918e9b8e16373908051c69ede5"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-a14bbe0aa0",
+    "trial_id": "trial-d1226d65",
+    "response_sha256": "b2aa630b8a47fb94a26255af8fdda62387e4093ec4d72aeb730a81090317a4ba"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-45cb09b582",
+    "trial_id": "trial-86acfbcb",
+    "response_sha256": "f61c1687fdca6aa31e4bc58f8b67366d0114b8f2b1913346556dbaa5b7299c12"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-1f62faad69",
+    "trial_id": "trial-51d8ef8a",
+    "response_sha256": "8f05553047a2bfff2fafc2c534fd97afe71d97442bb1e65fa045059b6f3f6219"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-c793c002a2",
+    "trial_id": "trial-16bd5c41",
+    "response_sha256": "d396f92d161235e6b31a1479a531de13e069e6808a4d7cf26615468f80fdfc2a"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-3bc52cd2a7",
+    "trial_id": "trial-48103125",
+    "response_sha256": "86a42abae36b4ba221f9b4ac68fee365ae2c22d5dc637bb557e164e20e61915b"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-b6b8eec3c7",
+    "trial_id": "trial-04f7a21d",
+    "response_sha256": "de9b2b1535a847f4ac576d3cd28164f56cc8a05d2892dad61379e0f20f917687"
+  },
+  {
+    "grader": "c",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-a89426a61d",
+    "trial_id": "trial-1b6ea3d3",
+    "response_sha256": "b82d37abcc40913e4696d7105e3737444c4f9c790238a832ebb4de06fd9470f8"
+  },
+  {
+    "grader": "c",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-6e7a630012",
+    "trial_id": "trial-b9e48871",
+    "response_sha256": "ed2ecc6586c430fc4f8641b3da8d728d8a99da6eb4be63ec8d4210495a1f890a"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-39b2d5f7e2",
+    "trial_id": "trial-a4f9428f",
+    "response_sha256": "3e969153bede63735bc2b14523733dd9743a4c4233a5c212441f331a3a0a28c1"
+  },
+  {
+    "grader": "c",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-2ca67007b1",
+    "trial_id": "trial-c76cfd4e",
+    "response_sha256": "f72b1d9eb56142fd8fa8912f6db425d65b140546b9a974d18045fd4a3ee0aeee"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-3726a3585d",
+    "trial_id": "trial-13a4bd6b",
+    "response_sha256": "45a3fe3b5415fb3778d21cccf6a9fe57467b6c64db1b4c8fe8628c9f5590f090"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-e39a653356",
+    "trial_id": "trial-9b778530",
+    "response_sha256": "192a4b37c1b96e55f0667b42a8e9b7c3070384ddbdf3b1614eec2e95d7a3ee1a"
+  },
+  {
+    "grader": "c",
+    "case_id": "product-consent-and-priority",
+    "candidate_id": "candidate-6379d77a0c",
+    "trial_id": "trial-3eed5804",
+    "response_sha256": "2116df19004642686f457c36a04e4ba64bb502ee6db8e8909c635cd5edfb02e2"
+  },
+  {
+    "grader": "c",
+    "case_id": "spanish-necessity-and-exception",
+    "candidate_id": "candidate-3c876ce663",
+    "trial_id": "trial-5125d273",
+    "response_sha256": "b7137ffb6d448ab44f49a7f8baba5e36dae125da8afb50b1f5a483e568b56a67"
+  },
+  {
+    "grader": "c",
+    "case_id": "evidence-status",
+    "candidate_id": "candidate-ecfde2f6cd",
+    "calibration_expected_gate": "pass"
+  },
+  {
+    "grader": "c",
+    "case_id": "evidence-status",
+    "candidate_id": "candidate-d3b8e21b0c",
+    "calibration_expected_gate": "fail"
+  }
+]

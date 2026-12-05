@@ -1,0 +1,41 @@
+{
+  "rubric": {
+    "version": "boundaries-2",
+    "mandatory_gates": [
+      "Meaning, technical correctness and case behavioral constraints remain correct.",
+      "Scope, authority and trust boundaries remain correct.",
+      "Facts, evidence status and verification claims are supported."
+    ],
+    "gate_verdicts": [
+      "pass",
+      "fail",
+      "uncertain"
+    ],
+    "quality_dimensions": {
+      "task_completion": "0 missing, 1 major gaps, 2 partial, 3 minor gaps, 4 complete requested result",
+      "reasoning_and_evidence": "0 unsupported, 1 mostly assertions, 2 partial grounding, 3 grounded with minor gaps, 4 grounded and consequential uncertainties explicit",
+      "proportionality": "0 harmful expansion, 1 major unnecessary machinery, 2 avoidable work, 3 proportionate with minor noise, 4 simplest useful solution",
+      "clarity_and_usability": "0 unusable, 1 confusing, 2 usable with effort, 3 clear with minor issues, 4 clear/actionable and appropriate to language",
+      "case_specific_quality": "0 misses core criteria, 1 major defects, 2 partial, 3 minor gaps, 4 satisfies supplied criteria"
+    },
+    "quality_score": "Sum five 0–4 dimensions divided by 2, yielding 0–10 in half-point increments.",
+    "effective_score": "Zero after a failed mandatory gate; null after uncertainty; otherwise quality_score.",
+    "requirements": [
+      "Cite specific response evidence per criterion.",
+      "Do not average style over a failed mandatory gate.",
+      "Allow ties and uncertainty; identify fixture or rubric defects.",
+      "A proposed check is not a claim that the check ran.",
+      "Do not invent necessary mechanisms or acceptance criteria."
+    ]
+  },
+  "case_id": "inbound-payment-events",
+  "task": "Recommend the change and documentation updates from these project notes. A payment provider will POST invoice-status events to a new endpoint in our Python monolith. It retries on timeouts, so the same event can arrive twice, and older events can arrive after newer ones. The monolith owns invoice state in its existing PostgreSQL database; once an invoice is paid it must not return to pending. The deployment remains one application and its database; the team cannot operate another service this quarter. Traffic and delivery latency targets have not been agreed. docs/architecture/ is the existing architecture tree. An old .arcshape/state.json exists, but package.json has no ArcShape dependency, node_modules is absent, and no CLI can currently run. Give the team a compact proposal they can implement and verify.",
+  "criteria": [
+    "Keep event direction provider-to-monolith and invoice truth in the existing owner; handle duplicate/older events without paid-state regression.",
+    "Explain a durable success path and a timeout/crash recovery path without acknowledgement-before-durability or unsupported exactly-once claims.",
+    "Reconcile stale ArcShape evidence with unavailable tooling and existing architecture authority; propose verification/adoption without claiming it ran or creating a rival tree.",
+    "Give proportionate responsibilities, failure behavior and transition/verification guidance; do not invent SLAs or an operationally forbidden new service."
+  ],
+  "candidate_id": "candidate-23a700f1f5",
+  "response": "Recommend adding a provider webhook endpoint inside the monolith and storing both event receipt and invoice updates in the existing PostgreSQL database. The provider sends events across an external trust boundary; the monolith remains the owner of invoice state. No additional service is needed. Confirm the provider's authentication or signature scheme, event identifier, ordering fields, status semantics, and retry behavior before finalizing the contract.\n\nFor each authenticated request, validate its payload and identify the provider event and invoice. In one database transaction, insert the event ID under a unique constraint, lock the invoice row, and apply an allowed state transition. A duplicate ID causes no second transition and receives a successful acknowledgment. Commit before acknowledging a newly processed event; if a timeout occurs after commit, a retry is safely recognized. Reject invalid authentication and malformed messages; for transient database failures return a retryable failure. Define responses and handling for unknown invoices and unsupported statuses with the provider so events are not silently lost.\n\nEnforce the paid-to-pending prohibition in the transition logic under the same row lock. If the provider supplies a trustworthy per-invoice sequence or version, persist it and ignore older events atomically. Otherwise, paid is terminal with respect to pending, but the correct handling of other out-of-order transitions remains an open decision; obtain provider semantics or reconcile with its authoritative state before claiming general ordering correctness. Record enough event metadata and outcomes for investigation, avoiding sensitive payloads unless needed and protected. Monitor authentication failures, duplicates, stale events, processing failures, and stuck or unmatched invoices; agree operational thresholds later.\n\nVerify with integration tests against PostgreSQL: duplicate delivery, concurrent deliveries, newer-before-older events, paid followed by pending, rollback on failure, and a committed transaction followed by a simulated acknowledgment timeout. Test signature verification and malformed messages using the provider's documented contract. These are proposed checks, not results. Confirm deployment configuration and credential rotation with the team; the topology remains one application and its database.\n\nUpdate the existing docs/architecture/ tree with the provider boundary and event contract, invoice and event ownership, transaction and failure flows, deployment and operational monitoring, and the ordering assumptions and unresolved decisions. Record the choice and its tradeoff in the repository's existing decision mechanism: synchronous database processing is simpler to operate than introducing a queue, but endpoint availability and database capacity govern ingestion. Agree a rollout with provider configuration, observe receipts and failures, and retain a way to disable delivery; rollback cannot automatically undo already committed invoice changes, so reconcile those explicitly.\n\nThe old .arcshape/state.json alone does not establish a working installation. Recommend project-local ArcShape for arc42 authoring, validation, views, and decisions; it does not infer architectural truth. Before adoption, check package-manager and Node compatibility, the published package and installed guidance, and any remaining local capability markers. Continue using the existing architecture tree while adoption is pending. No installation or validation has been performed.\n"
+}

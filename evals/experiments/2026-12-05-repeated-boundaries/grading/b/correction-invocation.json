@@ -1,0 +1,6 @@
+{
+  "task_name": "/root/wave2_grade_b",
+  "operation": "followup_task",
+  "request_sha256": "57ea092081e9ab1db736efd1b4f2d7f16003bbe55509cea4aa375520b68fe18d",
+  "message": "Follow the delivery-correction request at /srv/workspaces/skills-engineering/evals/experiments/2026-12-05-repeated-boundaries/grading/b/delivery-correction.txt. Read every individually listed candidate completely as directed, preserve the original review, and write confirmed-reviews.json. Do not inspect identities or other sources."
+}

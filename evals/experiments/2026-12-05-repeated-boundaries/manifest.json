@@ -1,0 +1,179 @@
+{
+  "id": "2026-12-05-repeated-boundaries",
+  "status": "completed",
+  "source_commit": "79526fd30228b202d03a6154bb8fc4b08cc2a715",
+  "collection_version": "0.2.0",
+  "skills": [
+    {
+      "name": "analyze-problem",
+      "version": "0.1.1",
+      "bundle_sha256": "251f409e2c0a522b1ea3a2b835b5dbfa3d2dd6d29696e8a59c609f2579d41b7a",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "615cbc8c63fa774cdbddf83333ec8ba6c28615a7a0eb736edadd0689bfeea8a7",
+        "references/interview.md": "35b20a72256fd9a57369798f33f3f82e8ac0c5113e40e27e2e8fce09e131559d"
+      }
+    },
+    {
+      "name": "create-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "809fe7b8bc84f17359aa68c8c6ad99b52d1bc4d4201d583015a6fdce059044db",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5a26a9fe2c82a873ff3f87b9cd7f0930ead4d53988d1ec7b6566f4e0de3286e4",
+        "references/descriptions.md": "143a87c41abe70d68cbca8f9fb3ebf487e3f5b65495d77fc6b10ac32bc5bcdfa"
+      }
+    },
+    {
+      "name": "design-architecture",
+      "version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5160635bbef4b606a950c79312977a3356c5afca41daf11c14b6a02a7d5089e3",
+        "references/arcshape.md": "45aadbd1e7877b3294ec69d27cc04fd7f5832aef41115cbce050345117f597fe",
+        "references/views.md": "6d0ed53721de1b55c089325e7166ce672f56d7edbb334031f869993bb3b767a4"
+      }
+    },
+    {
+      "name": "design-software",
+      "version": "0.1.1",
+      "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5358376448b848388561e79c477a8141af1033392372a254e26cfb5144222edb",
+        "references/decisions.md": "8d42277efdee8931d3dd0ffc7821ecab9d1a52f2036db9f1703262b8ca105883"
+      }
+    },
+    {
+      "name": "manage-product",
+      "version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "c1094371d1a5fe8ed0fc0429c76eacbb5ea13e0d187a86faa6b8ee9582aaf36d",
+        "references/decisions.md": "1547916a35df8cbded56b2194867f2d835822250350f750192a3beccd7af9c49",
+        "references/productshape.md": "9e22a02b0534605d2e82c099ba452589df9fae9e017e274a61892fb5b55af2a8"
+      }
+    },
+    {
+      "name": "prepare-repo-for-ai",
+      "version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "fb52e859540bc663f04e02f1896374613a1f35f1ba4e67dbe71103203b4bc67d",
+        "references/agent-compatibility.md": "90ac50d168cc6f24d5c13dea174fc738e5b53619308d1814d0548d2887d628aa",
+        "references/organization.md": "2a50c6193b701bbdea6f15fc732a474bf974a5f687c88ac7797d85f4a7a1d017"
+      }
+    },
+    {
+      "name": "review-pr",
+      "version": "0.1.1",
+      "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "bc7453d7df10d04d8527424574b1b837a368e98b98ba4e5a80ba1ec8ab13361a",
+        "references/findings.md": "798a1b9c75308d87e82bd1cbea288abc1e2c42847d73921f136fc8cd9b58deee"
+      }
+    },
+    {
+      "name": "write-for-llms",
+      "version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "bf615c96c6b5742c79406df9a7b77614e83e9eb6989b1c66a861976460b893f8",
+        "references/controlled-language.md": "57bf7518a19531f2693ad8e5d5d0f084c4ab8a5c3861d3e1b01663de8804b13b",
+        "references/examples.md": "238838936cb2f0ce3fa2a8008fd4ef3f265495f4e09a63b45f55c673c752d11b",
+        "references/normative-language.md": "f74cc4a4ac8df3a8f902203b9206ef5df2480a3c22e68f46c50edb9e58b069d5",
+        "references/preservation.md": "034d5e7292bad8dda2980eaa5978687bae241e1ff96a491096ff57bfed9239d7",
+        "scripts/check_text.py": "bdf1d8a47806db6555103225ac1553b014b6668c2b380b4e1fc6cdbc1750be9f"
+      }
+    },
+    {
+      "name": "write-like-human",
+      "version": "0.1.1",
+      "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "c58d26974c74cb12d56462bfcb7239426098a03a5f3343a3f5fd4c79af841142",
+        "references/examples.md": "463e486a262d2423fa92dc1707f0d5fa90e889f560c5671390861967228ed9d9",
+        "references/voice.md": "b6235c6810a50b740ffdb0ccb67e93fb385b02a708c0402476f9dea1b311b22b"
+      }
+    },
+    {
+      "name": "write-maintainable-code",
+      "version": "0.1.1",
+      "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "2c544d971f6a98ce4d76287266d3cdcb1acbe8be236327d35911f83580120391",
+        "references/changes.md": "bfe673c8e2565c8830fa5472504ae8c9e10c47644e50fc18234dcc9699b73af0"
+      }
+    }
+  ],
+  "cases_sha256": "f43ab7ffaf8d1c69a570b157abc6d5cbbbdefec40ffabaeb264622fdd80be7ba",
+  "rubric_sha256": "222147cc2b2d0aecac8b8cc67e2cac685d34dd69d4056e341706db5ff302169d",
+  "generation_models": [
+    "gpt-6-luna",
+    "gpt-6.1-terra"
+  ],
+  "grader_model": "gpt-6.1-sol",
+  "model_snapshot_revision": null,
+  "planned_trials": 48,
+  "repetitions": 3,
+  "conditions": [
+    "baseline",
+    "skill"
+  ],
+  "protocol": "protocol.md",
+  "limits": {
+    "parallel_children": 3,
+    "max_generation_trials": 48,
+    "max_grader_agents": 3,
+    "automatic_retries": 0,
+    "response_words": 450,
+    "wall_clock_minutes": 60,
+    "external_api_calls_from_scripts": 0,
+    "generation_reasoning": "low",
+    "reviewer_reasoning": "medium",
+    "monetary_usage": "No separately priced total or hard token cap exposed by collaboration tool; no additional provider credentials/services."
+  },
+  "limitations": [
+    "Fresh task wording selected from first-pilot failure themes; not an untouched held-out sample.",
+    "Four selected skills only; remaining six new versions are unmeasured.",
+    "New cases and rubric define a new series; no version-uplift claim against pilot scores.",
+    "Explicit entrypoint/reference injection, not native activation or a hardened sandbox.",
+    "Shared tools, filesystem and ambient system instructions remain; fresh fork_turns=none and scoped read/write restrictions provide procedural isolation only.",
+    "Ordinal reviewer scores are not provider attestations or human acceptance."
+  ],
+  "protocol_sha256": "a37923b77b17670b4a3f6868f38792a25526db8e45e695ff13248c9afb67f9d9",
+  "observed_protocol_limits": [
+    "Nine skill-assigned reads show truncation without demonstrated complete-request recovery: eight Luna and one Terra. All 48 attempts are retained; assignment comparisons are confounded by incomplete exposure.",
+    "Forty executor artifacts were saved directly; eight actual answers required verbatim final-message capture. No generation retries or replacements.",
+    "The exact complete request is visible in a retained tool result for 39 attempts; this does not establish model attention or native loading.",
+    "One Luna executor enumerated exec_command tool metadata beyond the read/write restriction; the retained trace redacts that non-trial input. No outside task source was used. This is a procedural policy deviation, not an enforced containment claim.",
+    "Two outputs exceeded the 450-word request target by a whitespace count (475 and 498). Outputs and reviewer scores are retained; the length audit is a separate observed instruction-following limitation.",
+    "After initial review, two reviewer packets showed truncated display and complete candidate coverage could not be confirmed. The same two blind contexts received one corrective reread turn using individual candidate files. Initial reviews/receipts/traces remain; final reviews are separate artifacts. No additional generation attempts or reviewer agents were launched."
+  ],
+  "generation_started_at": "2026-12-05T09:31:37.436Z",
+  "generation_finished_at": "2026-12-05T09:43:24.257Z",
+  "review_finished_at": "2026-12-05T09:51:12.339Z",
+  "completed_trials": 48,
+  "completed_grader_agents": 3,
+  "calibration_passed": 6,
+  "loading_audit_sha256": "66e9753219b477f4af20bbc86d341ff15b35e52b957bc43accea94e0988eaf0d",
+  "review_delivery_correction": {
+    "reviewer_contexts": [
+      "a",
+      "b"
+    ],
+    "additional_turns": 2,
+    "reason": "Complete candidate response exposure was not confirmed after truncated packet reads.",
+    "initial_artifacts_retained": true,
+    "identity_disclosure": false
+  },
+  "grading_loading_audit_sha256": "e747ff7ba7943cdd05abde336e231531ea6318c6c1e06fa9d49630879026e2e3",
+  "completed_review_turns": 5
+}

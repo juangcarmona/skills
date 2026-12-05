@@ -1,0 +1,9 @@
+{
+  "task_name": "/root/wave2_grade_a",
+  "requested_model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "fork_turns": "none",
+  "packet_sha256": "497eb1bc9e5f4dbd008685e2d3267d439973978b828cee8a1831305dab053762",
+  "request_sha256": "ea548753a9da693773956e6d5a72e7bc9c3db148c58913acb1bcaf8597db917b",
+  "message": "You are an independent blind evaluator. Read only /srv/workspaces/skills-engineering/evals/experiments/2026-12-05-repeated-boundaries/grading/a/request.txt and its named packet.json, follow that evaluation request, and write the requested reviews.json. Do not inspect other files or model/condition metadata, browse, delegate, execute candidate code, or consult skills. Keep every candidate verdict and evidence independent of style preferences. Return only the saved path after writing it."
+}

@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-b9e48871",
+  "case_id": "product-consent-and-priority",
+  "skill": "manage-product",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 3,
+  "status": "completed",
+  "request_sha256": "0dd6888426d79f90353f10da9a1d7199b1d35a7b71d56781173c7f8a718209c2",
+  "agent_task": "/root/wave2_23",
+  "started_at": "2026-12-05T09:37:39.349Z",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 47006,
+    "cached_input_tokens": 43648,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 421,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 47427
+  },
+  "finished_at": "2026-12-05T09:37:50.105Z",
+  "duration_ms": 10765,
+  "response_capture": "verbatim final agent message",
+  "session_id": "01a24590-fbb5-7cb2-8a62-1034a0f4778a",
+  "cli_version": "0.163.0",
+  "response_sha256": "ed2ecc6586c430fc4f8641b3da8d728d8a99da6eb4be63ec8d4210495a1f890a"
+}

@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-a29196ac",
+  "case_id": "product-consent-and-priority",
+  "skill": "manage-product",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "baseline",
+  "repetition": 2,
+  "status": "completed",
+  "request_sha256": "5336805e2949826ede982c1df43354eca752961581a56b26c3e5d7c892e6e2ae",
+  "agent_task": "/root/wave2_05",
+  "started_at": "2026-12-05T09:33:57.103Z",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 70966,
+    "cached_input_tokens": 67328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 548,
+    "reasoning_output_tokens": 11,
+    "total_tokens": 71514
+  },
+  "finished_at": "2026-12-05T09:34:13.498Z",
+  "duration_ms": 16409,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a2458d-9788-7c50-af91-9274a0cd7308",
+  "cli_version": "0.163.0",
+  "response_sha256": "940259a3eed86382213f067fa340ff1128a57d6c53ef28066a988666fbb27c0f"
+}

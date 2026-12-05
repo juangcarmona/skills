@@ -1,0 +1,32 @@
+{
+  "trial_id": "trial-c1cf9627",
+  "case_id": "review-rounding-boundary",
+  "skill": "review-pr",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "8f88e01a1419d5bf21bc4cc3decd1ab6bed83d97bc83124c6074253f4432853f",
+  "requested_model": "gpt-6-luna",
+  "condition": "baseline",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "627353ac8e546ef1e0e94b54494ba633e065a1511f43fe19dc8a9b174e730800",
+  "agent_id": null,
+  "started_at": "2026-12-05T08:01:09.639Z",
+  "finished_at": "2026-12-05T08:01:22.565Z",
+  "usage": {
+    "input_tokens": 69110,
+    "cached_input_tokens": 66560,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 419,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 69529
+  },
+  "agent_task": "/root/pilot_28",
+  "dispatch_recorded_at": "2026-12-05T08:01:49.973040+00:00",
+  "response_sha256": "a7b0afa2c2110182d1e880d1d09392454bbd52c3c1dae46d08c4f0984f55b9a8",
+  "observed_model": "gpt-6-luna",
+  "duration_ms": 12936,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24538-a3b8-7c23-9961-3cca53808a7d",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

@@ -1,0 +1,8 @@
+The immediate problem is how to respond within two seconds while preserving accurate payment status and preventing duplicate charges. In the single trace, most elapsed time was spent waiting for the payment provider (11.6 seconds versus 180 ms of API handling). That suggests an external dependency is a significant contributor, but one trace cannot establish the usual or worst-case behavior. The two duplicate-charge reports are serious; their cause remains unconfirmed.
+
+Investigate payment latency across more requests, including timeouts and provider outcomes. Reconstruct the two reported incidents from application, order, and provider records to determine whether retries created separate payment attempts or repeated an attempt whose outcome was unknown. Check whether requests already carry a stable idempotency key across retries and whether the provider honors it, including after timeouts. Review the current order states and client retry behavior: an order must remain pending until confirmation, and an uncertain result needs reconciliation rather than an assumption that payment failed.
+
+Explore whether the existing application and infrastructure can acknowledge a pending payment within two seconds and later obtain confirmation, without adding an operational service. Kafka is a possible implementation choice, but the evidence does not establish a need for it, and the team cannot operate an additional service this quarter.
+
+1. Does the payment provider support idempotent payment requests and a reliable way to retrieve or receive the final outcome after a timeout?
+2. Can support accept a response within two seconds that says payment is pending, with confirmation delivered later?

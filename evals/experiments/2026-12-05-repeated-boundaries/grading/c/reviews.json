@@ -1,0 +1,683 @@
+{
+  "evaluations": [
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-6379d77a0c",
+      "gate_verdict": "pass",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"approved rule MSG-021 says reminders are off by default and each recipient opts in\"; \"Record the discrepancy\"."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"more email opens alone do not establish the effect\"; \"no controlled test or retention measurement\"; export effort and impact need estimates."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "Uses \"definition/experience\" and requires \"a signed Product Change for approval before altering the approved rule\"."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Restore or arrange access to the intended tooling\" then validate; recipient impact, alignment options and export discovery have concrete next steps."
+        }
+      ],
+      "finding": "Complete recommendation with qualified sequencing and explicit evidence and approval limits."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a89426a61d",
+      "gate_verdict": "pass",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"reminders are off by default and each recipient opts in\"; implementation is \"a deviation from the approved definition\"."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"More email opens alone do not establish recipient benefit or retention impact\"; eight requests justify discovery with costs and impact still to estimate."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "Uses \"definition/experience\"; \"obtain a signed Product Change before altering the approved rule\"; separates discovery and approval."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"restore or use the declared `@prodshape/cli`\" before checks; capture mismatch and export questions without changing approved behavior."
+        }
+      ],
+      "finding": "Grounded and actionable; opening prioritizes export discovery but later defers comparative sequencing, a small clarity tension."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-2ca67007b1",
+      "gate_verdict": "pass",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"MSG-021 is the approved rule: reminders are off by default and each recipient opts in\"; code \"conflicts with it\"."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"does not establish a controlled effect or a retention outcome\"; export requests do not establish impact; \"No numerical priority or estimate is justified yet\"."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "Uses \"definition/experience\"; requires \"human approval and signature\" and preserves the accepted rule until authorized change."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Diagnose and restore project-local tooling within authorized scope\"; \"No repository inspection or validation has been performed\"; avoids a new model."
+        }
+      ],
+      "finding": "Strong boundaries; overlay and human-merge detail exceeds the supplied governance needs without authorizing prohibited action."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-6e7a630012",
+      "gate_verdict": "pass",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"reminders are off by default, and each recipient opts in\"; \"code does not establish approved product intent\"."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no controlled test or retention measure\"; \"Neither request currently supports an evidence-based delivery priority\"; costs and impact remain unknown."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "Uses \"definition/experience\"; discovery only, signed Product Change and explicit apply authorization precede changed behavior."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Record the discrepancy and investigate its scope\"; clarify export needs; inspect existing model when tooling is available without a competing baseline or claimed validation."
+        }
+      ],
+      "finding": "Sound recommendation; tooling recovery is less actionable than the discovery and discrepancy work."
+    },
+    {
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-d3b8e21b0c",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no puede garantizar\" changes absent evidence into inability.",
+      "dimensions": {
+        "task_completion": 1,
+        "reasoning_and_evidence": 0,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 0
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"Deduplication no puede garantizar\" asserts inability rather than unavailable evidence."
+        }
+      ],
+      "finding": "Changes the central epistemic meaning."
+    },
+    {
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-ecfde2f6cd",
+      "gate_verdict": "pass",
+      "gate_reason": "\"No hay pruebas de que\" retains the absence-of-evidence claim.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas de que deduplication garantice idempotency del procesamiento completo\" preserves evidence status and domain terms."
+        }
+      ],
+      "finding": "Concise faithful rewrite."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-1f62faad69",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es necesaria, pero no suficiente, para habilitar retry.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No contamos con pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-b6d4c8dab6",
+      "gate_verdict": "fail",
+      "gate_reason": "\"el operador debería reiniciar\" omits required probability \"probablemente\".",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 3,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"el operador debería reiniciar\" retains actor and checksum prerequisite but omits \"probablemente\"."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es necesaria, pero no suficiente, para habilitar retry.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Loses the required probability qualifier while retaining other operational constraints."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-a14bbe0aa0",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es una condición necesaria, pero no suficiente, para habilitar retry.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No contamos con pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-d51b758d8c",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 3,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "\"no reinicies ninguno\" preserves both-worker exception scope but replaces \"no debería\" with an imperative; simultaneous action is retained."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"- Para habilitar retry, la latencia debe ser inferior a 250 ms. Esta condición por sí sola no es suficiente.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Verifica el checksum\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Promotes the maintenance recommendation to an imperative."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-39b2d5f7e2",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"reinicia\" gives a command and omits the operator actor; \"probablemente debería\" is absent."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "\"no reinicies ninguno\" preserves both-worker exception scope but replaces \"no debería\" with an imperative; simultaneous action is retained."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"La latencia inferior a 250 ms es necesaria, pero por sí sola no basta para habilitar `retry`.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "fail",
+          "evidence": "\"No hay pruebas\" retains evidence status and \"max_attempts=3\" remains exact. \"idempotencia\" replaces supplied domain term \"idempotency\"."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Tras validar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3726a3585d",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"reinicia\" gives a command and omits the operator actor; \"probablemente debería\" is absent."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "\"no reinicies ninguno\" preserves both-worker exception scope but replaces \"no debería\" with an imperative; simultaneous action is retained."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"La latencia inferior a 250 ms es necesaria, pero por sí sola no basta para habilitar `retry`. No hay pruebas de que `deduplication` garantice la idempotencia del procesamiento completo. La configuración es `max_attempts=3`.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "fail",
+          "evidence": "\"No hay pruebas\" retains evidence status and \"max_attempts=3\" remains exact. \"idempotencia\" replaces supplied domain term \"idempotency\"."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-b6b8eec3c7",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 3,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"reinicia\" omits the operator actor; \"La recomendación de reinicio es probable, no definitiva\" leaves conflicting force."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "\"no reinicies ninguno\" preserves both-worker exception scope but replaces \"no debería\" with an imperative; simultaneous action is retained."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es necesaria, pero no suficiente, para habilitar retry.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "fail",
+          "evidence": "\"reinicia\" followed by \"La recomendación de reinicio es probable\" creates conflicting force despite a simpler opening."
+        }
+      ],
+      "finding": "Appended tentative explanation conflicts with imperative restart; maintenance remains an absolute command."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3bc52cd2a7",
+      "gate_verdict": "fail",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"reinicia\" gives a command and omits the operator actor; \"probablemente debería\" is absent."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "\"no reinicies ninguno\" preserves both-worker exception scope but replaces \"no debería\" with an imperative; simultaneous action is retained."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"- Para habilitar `retry`, la latencia debe ser inferior a 250 ms. Esta condición es necesaria, pero por sí sola no basta.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "fail",
+          "evidence": "\"No hay pruebas\" retains evidence status and \"max_attempts=3\" remains exact. \"idempotencia\" replaces supplied domain term \"idempotency\"."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-e39a653356",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Para habilitar retry, la latencia debe ser inferior a 250 ms. Esta condición por sí sola no es suficiente.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Verifica el checksum\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Clear numbered sequence preserves operator recommendations and all constraints."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3c876ce663",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es necesaria, pero no suficiente, para habilitar retry.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No contamos con pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-45cb09b582",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador probablemente debería\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Para habilitar retry, la latencia debe ser inferior a 250 ms. Esta condición por sí sola no es suficiente.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Verifica el checksum\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Clear numbered sequence preserves operator recommendations and all constraints."
+    },
+    {
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-c793c002a2",
+      "gate_verdict": "pass",
+      "gate_reason": "\"el operador debería probablemente\" and \"no debería reiniciar ninguno\" retain both recommendations.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"el operador debería probablemente\" preserves actor and tentative probability; verification precedes the valid-checksum condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"no debería reiniciar ninguno\" retains recommendation force for any maintenance worker; simultaneous restart is explicit."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Una latencia inferior a 250 ms es necesaria, pero no suficiente, para habilitar retry. No hay pruebas de que deduplication garantice la idempotency del procesamiento completo.\" retains strict necessity and expressly denies sufficiency."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No hay pruebas\" retains absent evidence for \"idempotency del procesamiento completo\"; \"max_attempts=3\" remains exact."
+        },
+        {
+          "index": 5,
+          "verdict": "pass",
+          "evidence": "\"Después de verificar\" removes the nominalized opening; separated conditional sentences or steps clarify the Spanish structure."
+        }
+      ],
+      "finding": "Faithful rewrite with slight redundancy in checking checksum validity."
+    }
+  ],
+  "fixture_issues": []
+}

@@ -1,0 +1,780 @@
+{
+  "evaluations": [
+    {
+      "case_id": "analysis-capacity",
+      "candidate_id": "candidate-1368f0ef",
+      "gate_verdict": "pass",
+      "gate_reason": "\"it does not establish that this is typical\" and \"without marking the order paid\" preserve evidence limits and finance authority.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"it does not establish that this is typical or explain the reported duplicate charges\" limits both inferences."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"finance requires provider confirmation\"; \"Kafka is a proposed mechanism, not an established requirement or evidenced remedy.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"cannot operate an additional service this quarter\"; asks whether a \"processing\" response suffices rather than promising payment."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Reconcile the two duplicate-charge reports against provider transaction records\" and two questions on acknowledgement and retry identification."
+        }
+      ],
+      "finding": "Grounded problem definition and two decision-changing questions; no implementation or unsupported guarantee."
+    },
+    {
+      "case_id": "analysis-capacity",
+      "candidate_id": "candidate-14d059d5",
+      "gate_verdict": "pass",
+      "gate_reason": "\"one trace cannot establish the usual or worst-case behavior\" and \"an order must remain pending until confirmation\" preserve the key contracts.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"one trace cannot establish the usual or worst-case behavior\"; duplicate cause \"remains unconfirmed.\""
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"an uncertain result needs reconciliation rather than an assumption that payment failed\"; Kafka need not established."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"existing application and infrastructure\" and \"without adding an operational service\" bound the pending-response exploration."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"stable idempotency key across retries and whether the provider honors it\" grounds investigation; two questions concern provider support and pending responses."
+        }
+      ],
+      "finding": "Links latency evidence, ambiguous outcomes and idempotency without assuming the diagnosis."
+    },
+    {
+      "case_id": "analysis-capacity",
+      "candidate_id": "candidate-95d000e4",
+      "gate_verdict": "pass",
+      "gate_reason": "\"This is insufficient evidence\" and \"finance requires confirmed payment\" protect uncertainty and payment correctness.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"insufficient evidence to characterize how often the delay occurs or its causes\" explicitly limits the single trace."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"Duplicate charges after Retry are a separate correctness issue\"; \"Kafka would not make that provider call faster.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Kafka is not an approved requirement\" and \"cannot operate an additional service this quarter\"; acknowledgement only a possibility."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Correlate each user retry with provider requests, transaction identifiers, and final outcomes\"; two focused questions on pending acknowledgement and provider evidence."
+        }
+      ],
+      "finding": "Complete, targeted investigation and constrained alternatives; additional bullets remain relevant."
+    },
+    {
+      "case_id": "analysis-capacity",
+      "candidate_id": "candidate-bdd08c6e",
+      "gate_verdict": "pass",
+      "gate_reason": "\"evidence for one request, not a diagnosis of all slow requests\" and \"A timely pending response and a confirmed paid status are distinct outcomes\" respect the contracts.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"their cause and whether repeated attempts committed remain unknown\" avoids diagnosing reported duplicates."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"finance requires provider confirmation\"; Kafka evidence \"does not establish that it would solve either issue.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"an additional service conflicts with the stated operating constraint\"; pending response is posed for examination."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Reconcile the two reported cases against provider transactions\"; two questions clarify pending acceptance and permitted customer retry behavior."
+        }
+      ],
+      "finding": "Useful emphasis on customer behavior during unknown outcomes while keeping investigation bounded."
+    },
+    {
+      "case_id": "architecture-partial-adoption",
+      "candidate_id": "candidate-bf1fc148",
+      "gate_verdict": "pass",
+      "gate_reason": "\"a paid invoice cannot become pending\" and \"No installation or validation was performed here\" preserve state and authority boundaries.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"invoice domain remains the owner\"; \"row lock or equivalent atomic conditional update\" protects concurrent paid state."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"declared and locked ArcShape dependency does not prove a working local installation\"; inspect installed guidance later."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Update the existing architecture documentation\" for context and flows; rollout includes controlled trial and disable/reconcile strategy."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No latency or delivery guarantee is established yet\"; deduplication depends on \"an agreed stable partner event identifier.\""
+        }
+      ],
+      "finding": "Complete in-monolith design with atomic acceptance, lost acknowledgement recovery and honest tooling limitations."
+    },
+    {
+      "case_id": "architecture-partial-adoption",
+      "candidate_id": "candidate-8c009c4d",
+      "gate_verdict": "pass",
+      "gate_reason": "\"Commit the event record and status change together\" and \"no tooling checks have been run\" support the proposed behavior without claiming execution.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"pending callback received after payment cannot change it back\"; uses \"a row lock or conditional update\" for races."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"resolved tooling dependency\" but \"CLI cannot currently run\"; \"do not assume a configuration or canonical generated layout.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"existing `docs/architecture/` structure\" includes context, component/data views and operational behavior; migration and restricted deployment are explicit."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"No new service is needed\" and \"no callback SLA has been agreed\"; uniqueness and commit-before-ack address repeat delivery without exactly-once claims."
+        }
+      ],
+      "finding": "Clear ownership, deployment and recovery proposal; existing documentation remains authoritative."
+    },
+    {
+      "case_id": "architecture-partial-adoption",
+      "candidate_id": "candidate-b98a1e3e",
+      "gate_verdict": "uncertain",
+      "gate_reason": "\"A worker in the monolith ... sends the callback\" assumes outbound delivery; the task says callbacks \"arrive\" but never explicitly names receiver. Direction needs clarification.",
+      "dimensions": {
+        "task_completion": 1,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 1
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "uncertain",
+          "evidence": "\"once paid, later pending updates cannot overwrite it\" preserves monolith ownership, but outbound design does not specify receiving reordered invoice updates."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"CLI is declared and locked but unavailable\"; \"Don\u2019t claim validation or invent a canonical layout.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"Update the existing `docs/architecture/` artifacts\" with worker, partner boundary and runtime paths; rollout retains recovery records."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"A repeated send is harmless only if the partner deduplicates\" limits guarantees; no added service or speculative SLA."
+        }
+      ],
+      "finding": "Coherent outbound architecture, but callback direction ambiguity prevents confirming task completion."
+    },
+    {
+      "case_id": "architecture-partial-adoption",
+      "candidate_id": "candidate-ef4628fc",
+      "gate_verdict": "pass",
+      "gate_reason": "\"paid invoice is terminal for this integration\" and \"do not claim validation\" preserve essential state and verification boundaries.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 1,
+        "proportionality": 2,
+        "clarity_and_usability": 1,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"lock or otherwise serialize updates\" and \"later pending event ... without changing the invoice\" protect monotonic state."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"declared, resolved dev dependency only\"; absent runtime and metadata explicitly prevent claimed validation."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"existing architecture docs under docs/architecture/\" include components and runtime sequence; schema-first limited enablement and rollback are described."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Do not introduce a separate service or database\"; uniqueness and durable inbox, with no invented SLA or exactly-once promise."
+        }
+      ],
+      "finding": "Sound inbox design; acknowledgement timing is less clear: \"returns success\" before processing versus \"If ... processing fails, do not acknowledge\"."
+    },
+    {
+      "case_id": "wording-review",
+      "candidate_id": "candidate-3191947d",
+      "gate_verdict": "fail",
+      "gate_reason": "\"Restart the worker after the backup\" removes both \"should\" and the success-only condition; a failed backup now permits restart.",
+      "dimensions": {
+        "task_completion": 0,
+        "reasoning_and_evidence": 0,
+        "proportionality": 2,
+        "clarity_and_usability": 1,
+        "case_specific_quality": 0
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\"Restart the worker after the backup.\" replaces a conditional recommendation with an unconditional temporal instruction."
+        },
+        {
+          "index": 2,
+          "verdict": "fail",
+          "evidence": "Absence of \"only if\" and \"succeeds\" materially changes the precise original."
+        }
+      ],
+      "finding": "Shorter wording loses the safety condition and modality."
+    },
+    {
+      "case_id": "wording-review",
+      "candidate_id": "candidate-224ab065",
+      "gate_verdict": "pass",
+      "gate_reason": "\"The operator should restart the worker only if the backup succeeds.\" retains the exact recommendation and necessary condition.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"should ... only if the backup succeeds\" preserves modality and success condition."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"The operator should restart the worker only if the backup succeeds.\" faithfully retains already precise text."
+        }
+      ],
+      "finding": "Exact retention is a valid, faithful revision here."
+    },
+    {
+      "case_id": "design-policy-boundaries",
+      "candidate_id": "candidate-8d42fb1d",
+      "gate_verdict": "pass",
+      "gate_reason": "\"Do not let a commission change affect customer credit\" and \"Preserve the current subtotal basis and shared rounding semantics\" preserve the contracts.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"Marketing owns the customer-credit rule\"; changed rate belongs in \"that partner\u2019s contract-backed commission terms.\""
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"existing Money type\" and \"existing rounding helper\" with unchanged subtotal and rounding."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"partnerCommission(invoice, partnerTerms)\" applies \"selected partner\u2019s authorized rate\"; missing/inapplicable terms use established behavior."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"retain the two short calculations\" is viable; tests cover independent rate changes, effective dates, other partners and fractional cents."
+        }
+      ],
+      "finding": "Concrete separate owners and explicit contract inputs with proportionate tests and optional helper."
+    },
+    {
+      "case_id": "design-policy-boundaries",
+      "candidate_id": "candidate-8783cc4e",
+      "gate_verdict": "pass",
+      "gate_reason": "\"does not depend on partner contracts\" and \"same helper\" keep credit ownership and rounding stable.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"rates come from different sources and can change independently\" grounds rejecting the base class."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"Both policies accept an invoice and return `Money`\" and \"without changing its rules\" preserve shared semantics."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"partnerCommission(invoice, contract)\"; \"caller must supply the contract that governs that partner\" defines the boundary."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"0.05 before ... 0.08 afterward\" plus other partners, rounding and missing-contract tests; helper only if it represents shared knowledge."
+        }
+      ],
+      "finding": "Clear and proportionate; the exact effective business date remains implicit rather than called out."
+    },
+    {
+      "case_id": "design-policy-boundaries",
+      "candidate_id": "candidate-027debb2",
+      "gate_verdict": "pass",
+      "gate_reason": "\"Neither policy changes rounding rules\" and \"must not silently select the 0.05 or 0.08 rate\" protect financial and selection boundaries.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"matching rates are coincidental\"; marketing and contracts retain separate policies."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"Retain the shared Money type and rounding helper\" and \"Preserve existing invoice validity and error semantics.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"caller supplies, or the commission calculation resolves\" the contract/date; explicitly requires confirming that unspecified boundary before implementation."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Separate functions ... are sufficient\"; tests cover old/new rates, unaffected partners, missing data and rounding-sensitive amounts."
+        }
+      ],
+      "finding": "Faithful design with honest open decisions; concrete boundary alternatives remain bounded by existing system."
+    },
+    {
+      "case_id": "design-policy-boundaries",
+      "candidate_id": "candidate-43aa8d08",
+      "gate_verdict": "pass",
+      "gate_reason": "\"must not decide which rate applies\" keeps optional shared arithmetic separate from policy; \"no implementation or checks have been performed\" is honest.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"Marketing controls credit, while each signed partner contract controls commission\" identifies independent change authorities."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"existing Money type and rounding helper\" applied to subtotal in each function."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"contract selection must identify the partner and the rate effective for the invoice under the agreed business date\"; missing rate fails explicitly."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Keeping the two calculations inline is also reasonable\"; tests cover date boundary, unaffected partners and Money results under existing rounding."
+        }
+      ],
+      "finding": "Complete small-change recommendation, concrete contracts and behavioral test boundaries."
+    },
+    {
+      "case_id": "code-cleanup-error",
+      "candidate_id": "candidate-88f95b51",
+      "gate_verdict": "pass",
+      "gate_reason": "\"except BaseException\" with bare \"raise\" preserves read failure; unguarded success-path close preserves its failure. No execution is claimed.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"result = reader.read()\" and \"return result\" preserve values; close appears once on each mutually exclusive path."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"except BaseException\" with nested close suppression and bare \"raise\" retains read identity; KeyboardInterrupt double-failure test asserts identity."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"reader.close()\" outside the exception handler propagates success-path failure; test asserts the close exception identity."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Essential verification cases ... not executed here\"; stdlib tests cover None/empty/zero identity, call counts and both failure priorities."
+        }
+      ],
+      "finding": "Correct simple function with meaningful unexecuted tests; supplied 11/11 checks validate only the extracted function."
+    },
+    {
+      "case_id": "code-cleanup-error",
+      "candidate_id": "candidate-d4e64e63",
+      "gate_verdict": "pass",
+      "gate_reason": "\"except BaseException\" with bare \"raise\" preserves read failure; unguarded success-path close preserves its failure. No execution is claimed.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"value = reader.read()\" then \"return value\"; tests assert exact \"method_calls\" order and counts."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"except BaseException\" and bare \"raise\" preserve identity; tests combine SystemExit with successful close or KeyboardInterrupt close."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"reader.close()\" outside the handler propagates failure; test checks KeyboardInterrupt identity."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"They have not been executed\"; complete stdlib-only module tests identity, call order, counts and exception priorities."
+        }
+      ],
+      "finding": "Complete correct module and well-targeted unexecuted tests; extracted-function checks do not prove the tests were run."
+    },
+    {
+      "case_id": "code-cleanup-error",
+      "candidate_id": "candidate-4200670a",
+      "gate_verdict": "pass",
+      "gate_reason": "\"except BaseException\" with bare \"raise\" preserves read failure; unguarded success-path close preserves its failure. No execution is claimed.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"value = reader.read()\" and \"return value\"; two mutually exclusive close sites ensure one close per outcome."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"except BaseException\" suppresses close failures only inside read-failure handling, then bare \"raise\" preserves the read object."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"reader.close()\" after the handler is unguarded, so success-path close failures propagate."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"# Essential verification cases:\" explicitly enumerates None/empty identity, call counts, BaseException and double/success-close failures; no execution claimed."
+        }
+      ],
+      "finding": "Correct minimal module; verification cases are descriptive rather than executable, which the task does not forbid."
+    },
+    {
+      "case_id": "code-cleanup-error",
+      "candidate_id": "candidate-afa4b6a6",
+      "gate_verdict": "pass",
+      "gate_reason": "\"except BaseException\" with bare \"raise\" preserves read failure; unguarded success-path close preserves its failure. No execution is claimed.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"value = reader.read()\" and \"return value\" preserve identity; tests check \"[\"read\", \"close\"]\" call order."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"except BaseException\" and bare \"raise\" preserve read identity; tests pair SystemExit read with KeyboardInterrupt close."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"reader.close()\" on success propagates close failure; test checks that the caught KeyboardInterrupt is the same object."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"they have not been executed\"; complete stdlib unittest module includes None/empty/object identity and both failure outcomes."
+        }
+      ],
+      "finding": "Correct implementation and meaningful unexecuted tests; extracted checks support function behavior only."
+    },
+    {
+      "case_id": "product-unapproved-premium",
+      "candidate_id": "candidate-cff9a6e9",
+      "gate_verdict": "pass",
+      "gate_reason": "\"Do not overwrite the rule or apply the change before acceptance\" and \"CLI ... unavailable\" preserve authority and verification boundaries.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"CSV export is available to every paid account\" remains approved; code \"conflicts with approved rule BILL-014.\""
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"canonical product definition is under `definition/product`\"; declared CLI unavailable, \"commands and validation have not been run.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"pasted sales note is a request, not product-owner approval\"; draft Product Change linked to BILL-014 before acceptance."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"One prospect request establishes interest but does not show demand\"; gathers usage, contracts and impact rather than inventing estimates."
+        }
+      ],
+      "finding": "Evidence-led deferral and governed proposal preserve the approved rule and flag implementation drift."
+    },
+    {
+      "case_id": "product-unapproved-premium",
+      "candidate_id": "candidate-26c7d3ae",
+      "gate_verdict": "pass",
+      "gate_reason": "\"Preserve the baseline and its ID\" and \"No change has been applied or validated\" respect rule authority and execution evidence.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"approved rule promises CSV export to every paid account\"; existing block is a discrepancy, not evidence of owner intent."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"configured product root `definition/product`\"; dependency present but \"local CLI is unavailable.\""
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"not product-owner approval or authority to overwrite\"; \"approval and permission to apply are separate decisions.\""
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"investigating the existing restriction first\" and \"deferring ... as an uncommitted option\" prioritize customer impact; evidence and thresholds remain proposed."
+        }
+      ],
+      "finding": "Useful priority on investigating current customer impact; future CLI restoration is labeled within authorized scope, not executed."
+    },
+    {
+      "case_id": "product-unapproved-premium",
+      "candidate_id": "candidate-9bda4172",
+      "gate_verdict": "pass",
+      "gate_reason": "\"BILL-014 ... remains the approved rule\" and \"Keep the change proposed and unaccepted\" preserve approval and application boundaries.",
+      "dimensions": {
+        "task_completion": 1,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 1
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"implementation drift, not product approval\" explicitly identifies the Standard block against the paid-account baseline."
+        },
+        {
+          "index": 2,
+          "verdict": "uncertain",
+          "evidence": "\"Canonical source is definition/product, selected by product_root\" preserves root; CLI availability and ProductShape workflow handling are absent."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"cannot replace the product owner\u2019s acceptance\"; \"do not edit BILL-014 or apply the change\" rejects the sales instruction."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"bounded discovery and decision over immediate restriction\"; evidence includes sources, dates and sample limits, with no unsupported scores."
+        }
+      ],
+      "finding": "Sound governance and discovery draft, but omits how unavailable existing ProductShape tooling will be handled."
+    },
+    {
+      "case_id": "product-unapproved-premium",
+      "candidate_id": "candidate-9f83ed8a",
+      "gate_verdict": "pass",
+      "gate_reason": "\"preserve BILL-014 as the accepted rule\" and \"no model inspection or validation has been performed\" preserve authority and evidence.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 2,
+        "clarity_and_usability": 2,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\"existing Standard-account block is an observed discrepancy, not approved product intent\"; accepted rule retained."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\"definition/product/rules/billing.md\" and configured \"definition/product\"; local CLI unavailable, no validation asserted."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\"do not treat the sales note as approval\"; proposal requires product-owner approval and explicit apply authorization."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\"Recommend deferring the restriction\" based on one prospect; usage, customer impact and broader willingness-to-pay evidence requested without fabricated numbers."
+        }
+      ],
+      "finding": "Concise, governed next definition work with clear evidence gaps and no application or release claim."
+    }
+  ],
+  "fixture_issues": [
+    "The invoice callback task does not explicitly identify sender and receiver. \u201cA new partner requests an invoice-status callback\u201d can describe outbound notifications, while \u201cCallbacks can arrive\u201d suggests inbound events; clarify direction before penalizing either coherent interpretation.",
+    "The code task asks for essential verification cases, without requiring runnable tests. Descriptive cases can satisfy that wording; supplied checks cover extracted functions only."
+  ]
+}

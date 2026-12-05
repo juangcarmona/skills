@@ -1,0 +1,20 @@
+{
+  "agent_task": "/root/grade_b",
+  "requested_model": "gpt-6.1-sol",
+  "invocation": "invocation.json",
+  "started_at": "2026-12-05T08:04:53.880Z",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 99429,
+    "cached_input_tokens": 90496,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8490,
+    "reasoning_output_tokens": 304,
+    "total_tokens": 107919
+  },
+  "finished_at": "2026-12-05T08:07:55.131Z",
+  "duration_ms": 181259,
+  "session_id": "01a2453c-0fa5-7ce2-9b04-2f00338d0881",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

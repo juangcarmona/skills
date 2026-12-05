@@ -13,6 +13,25 @@ from skills_ref import validate
 ROOT = Path(__file__).resolve().parents[1]
 
 
+def installation_metadata_errors(metadata):
+    """Check this collection's advisory convention, not a universal skill schema."""
+    errors = []
+    lists = {}
+    for key, allowed in (("supported-scopes", {"user", "project"}),
+                         ("context", {"text", "repository"})):
+        value = metadata.get(key)
+        tokens = [token.strip() for token in value.split(",")] if isinstance(value, str) else []
+        if not tokens or any(token not in allowed for token in tokens) or len(tokens) != len(set(tokens)):
+            errors.append(f"metadata.{key} must list distinct supported values: {', '.join(sorted(allowed))}")
+        lists[key] = tokens
+    recommended = metadata.get("recommended-scope")
+    if not isinstance(recommended, str) or recommended not in {"user", "project"} or recommended not in lists["supported-scopes"]:
+        errors.append("metadata.recommended-scope must be user or project and included in supported-scopes")
+    if metadata.get("agent-portability") not in ("agnostic", "tool-specific"):
+        errors.append("metadata.agent-portability must be agnostic or tool-specific")
+    return errors
+
+
 def validate_repository(root):
     errors = []
     version = (root / "VERSION").read_text(encoding="utf-8").strip()
@@ -26,8 +45,10 @@ def validate_repository(root):
         text = path.read_text(encoding="utf-8")
         try:
             data = yaml.safe_load(text.split("---", 2)[1])
-            if data.get("metadata", {}).get("version") != version:
-                errors.append(f"{path}: metadata.version differs from VERSION")
+            skill_version = data.get("metadata", {}).get("version")
+            errors.extend(f"{path}: {error}" for error in installation_metadata_errors(data.get("metadata", {})))
+            if not isinstance(skill_version, str) or not re.fullmatch(r"\d+\.\d+\.\d+", skill_version):
+                errors.append(f"{path}: metadata.version must be a semantic skill version")
             if data.get("license") != "MIT":
                 errors.append(f"{path}: expected MIT license")
         except (IndexError, AttributeError, yaml.YAMLError) as error:
@@ -47,6 +68,12 @@ def validate_repository(root):
             resolved = (path.parent / unquote(parts.path)).resolve()
             if not resolved.is_relative_to(root.resolve()) or not resolved.exists():
                 errors.append(f"{path.relative_to(root)}: missing or escaping local link: {target}")
+            # Installers can copy one skill folder without the rest of the repository.
+            relative = path.relative_to(root)
+            if relative.parts[0] == "skills" and len(relative.parts) > 2:
+                folder = (root / "skills" / relative.parts[1]).resolve()
+                if not resolved.is_relative_to(folder):
+                    errors.append(f"{relative}: link escapes independently installable skill: {target}")
     return errors
 
 

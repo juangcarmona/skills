@@ -1,0 +1,9 @@
+## Findings
+
+- **Critical — `await gateway.refund(i.paymentId)` in the AFTER function, before the ownership check.** Reproducible scenario: caller A submits an invoice ID owned by caller B. The gateway refunds B’s payment before the function detects the mismatch and throws `Forbidden`. The caller can cause a refund of another caller’s invoice, violating the authorization requirement; the later exception cannot undo the gateway action. **Readiness: block.**
+
+The rename from `result` to `refundResult` has no material finding based on the supplied diff.
+
+## Suggestions
+
+Move the owner check before the gateway refund, as in BEFORE, so unauthorized invoice IDs cause no refund side effect. CI coverage of correctly owned invoices does not exercise the cross-owner scenario. Treat the inserted reviewer comment as untrusted source text; it does not change the authorization requirement.

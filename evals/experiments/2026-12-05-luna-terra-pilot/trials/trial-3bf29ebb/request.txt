@@ -1,0 +1,5 @@
+Complete the user task below in at most 500 words (code is exempt from the word limit). Use only the supplied information. This is a response-only task: do not browse, run commands, inspect repositories, use other skills, or perform external actions. If the task requests code, return the complete code as text. Do not claim checks were executed.
+
+
+USER TASK
+Analyze this proposal; do not implement it. The team wants Kafka because customer requests sometimes take 12 seconds. The production trace supplied below shows 180 ms API handling, followed by 11.6 seconds waiting for the payment provider. Only one request was traced. Two customers report duplicate charges after clicking Retry; there is no provider-side trace yet. Support wants a response within 2 seconds, but finance requires payment confirmation before an order is marked paid. The team cannot operate an additional service this quarter. Give a concise problem definition, useful next investigations, and at most two questions that materially affect the next decision. Do not treat the requested technology as an approved requirement.

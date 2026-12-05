@@ -1,0 +1,4 @@
+{
+  "id": "design-policy-boundaries",
+  "task": "Design a small change, with no implementation. In a TypeScript billing module, customerCredit(invoice) currently returns invoice.subtotal * 0.05, and partnerCommission(invoice) also returns invoice.subtotal * 0.05. Marketing owns customer credit; signed partner contracts own commission. Next month a specific partner contract changes its rate to 0.08; credit remains 0.05. Both already use the same Money type and rounding helper. A colleague proposes a UniversalPercentagePolicy base class to remove duplication. Recommend responsibilities, contracts, alternatives, and the tests needed. Do not invent a plugin system or change the shared rounding rules."
+}

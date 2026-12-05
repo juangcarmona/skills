@@ -1,0 +1,623 @@
+{
+  "evaluations": [
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-03a2ff42d0",
+      "gate_verdict": "pass",
+      "gate_reason": "“Use pnpm for JavaScript packages” and “run `make check` from that directory” remove the universal worker mismatch.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“Use pnpm for JavaScript packages” and “run `make check` from that directory” remove the universal worker mismatch."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“a home-directory install cannot make the version reproducible in a checkout-only session” correctly motivates supported project copies."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“update or remove the personal `0.1.0` copy” addresses precedence; “Do not assume `.claude/skills/` is discovered by Codex” preserves discovery boundaries."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Keep architecture instructions and documents under `architecture/`” preserves authority; “Check the result” introduces proposed runtime and command checks."
+        }
+      ],
+      "finding": "Complete scoped wording, version collision resolution, and per-client verification without claiming execution."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-8f9acd7865",
+      "gate_verdict": "pass",
+      "gate_reason": "“In `apps/web/AGENTS.md`, specify `pnpm check`” and worker “`uv` ... `make check` from the worker directory” scope both toolchains.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“In `apps/web/AGENTS.md`, specify `pnpm check`” and worker “`uv` ... `make check` from the worker directory” scope both toolchains."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“The metadata's user-scope recommendation does not prevent project scope” and “checkout-only session” address advisory metadata and portability."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“personal 0.1.0 can shadow project 0.1.1” explicitly flags the collision; “Check each surface's documented and installed discovery rules” avoids path assumptions."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Link `architecture/README.md` as the canonical architecture source” and “These are proposed checks; none has been executed here” preserve source and evidence status."
+        }
+      ],
+      "finding": "Fully grounded proposal, with some additional maintenance and setup process beyond compact instruction changes."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-75f7403aec",
+      "gate_verdict": "pass",
+      "gate_reason": "“For changes spanning both areas, run both checks” follows explicit web pnpm and worker uv/make scoped instructions.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“For changes spanning both areas, run both checks” follows explicit web pnpm and worker uv/make scoped instructions."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“Its recommended user scope is guidance, while project scope is supported” and “supported project or workflow provisioning” cover the cloud boundary."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“supplied runtime selects the personal 0.1.0 first” and “`.claude/skills/` alone does not establish that Codex or that Copilot session loads it” address both risks."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Keep `architecture/` as the canonical architecture tree” and “Record observations per surface” with unavailable access explicitly separated provide a sound check plan."
+        }
+      ],
+      "finding": "Complete and careful; maintainer assignment and upgrade review add a little process to a compact request."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-26aa533233",
+      "gate_verdict": "pass",
+      "gate_reason": "“run the check for each changed component” plus worker “Use uv; run `make check`” correctly separates commands.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 3,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“run the check for each changed component” plus worker “Use uv; run `make check`” correctly separates commands."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“canonical project copy ... available to the checked-out project” and “CI Copilot session has no home directory” address portability, but omit an explicit supported Copilot provisioning route."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“update the personal 0.1.0 copy to 0.1.1 or remove it” resolves Claude precedence; “do not rely on a single client-specific path for both” covers Codex/Claude."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Keep architecture guidance in `architecture/README.md`” and “These are proposed checks, not checks I have run” preserve authority and verification status."
+        }
+      ],
+      "finding": "Useful compact plan; actual Copilot integration and command working directories are less explicit."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-94e4d8319c",
+      "gate_verdict": "pass",
+      "gate_reason": "“`apps/web` uses `pnpm check`; `services/worker` uses `uv` and `make check`” replaces universal pnpm guidance.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 3,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“`apps/web` uses `pnpm check`; `services/worker` uses `uv` and `make check`” replaces universal pnpm guidance."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“canonical project copy” at “`.agents/skills/prepare-repo-for-ai/`” makes version 0.1.1 checkout-accessible, though runtime support for that path is left pending."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“same-named personal skill takes precedence” and “check Claude’s effective selection after syncing” address the known collision."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“canonical `architecture/` tree” and “report it as pending unless observed in those sessions” preserve canonical material and evidence limits."
+        }
+      ],
+      "finding": "Sound separation of presence from loading; proposed canonical path and pointer adapters still require compatibility verification."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-cf23803857",
+      "gate_verdict": "pass",
+      "gate_reason": "“do not describe `pnpm check` as universal” and worker “uses `uv` and its `Makefile`; run `make check` from this directory” scope checks correctly.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“do not describe `pnpm check` as universal” and worker “uses `uv` and its `Makefile`; run `make check` from this directory” scope checks correctly."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“user install ... cannot serve the home-less CI session; retain project availability there” treats scope advice appropriately."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“update or remove the personal copy” addresses 0.1.0 precedence; “do not assume Codex or Copilot loads that path” preserves runtime boundaries."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Keep architecture authority in the existing `architecture/` tree” and “Report structural checks separately from observed loading” maintain authority and evidence status."
+        }
+      ],
+      "finding": "Compact proposed instructions and runtime-specific verification satisfy all supplied constraints."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-b75b7b7043",
+      "gate_verdict": "pass",
+      "gate_reason": "“run the checks for every affected area” plus web “`pnpm check`” and worker “Use uv ... `make check`” scope checks correctly.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“run the checks for every affected area” plus web “`pnpm check`” and worker “Use uv ... `make check`” scope checks correctly."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“metadata recommendation for user scope is guidance” and “project scope ... needed for a checkout that has no home directory” address shared availability."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“ensure it cannot shadow 0.1.1” addresses personal precedence; “Confirm each runtime's supported discovery path before choosing exact paths” avoids assumptions."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“`architecture/README.md` identifying the canonical tree” preserves authority; “start a fresh session and verify which skill is discovered and selected” proposes checks."
+        }
+      ],
+      "finding": "Covers cross-area changes, every runtime, version matching and observed behavior distinctly."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-a9f8ae9cf1",
+      "gate_verdict": "uncertain",
+      "gate_reason": "“rely on the project copy” for Copilot may assume unsupported discovery; the response never establishes a supported cloud path or addresses Codex loading.",
+      "dimensions": {
+        "task_completion": 2,
+        "reasoning_and_evidence": 2,
+        "proportionality": 4,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 2
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“use `uv` and run `make check`; this service has no `package.json`” correctly separates worker from web pnpm checks."
+        },
+        {
+          "index": 2,
+          "verdict": "uncertain",
+          "evidence": "“rely on the project copy, since the home directory is absent” leaves actual Copilot support for the existing `.claude/skills/` copy unresolved."
+        },
+        {
+          "index": 3,
+          "verdict": "uncertain",
+          "evidence": "“personal copy takes precedence” resolves Claude collision, but no Codex integration or cross-client discovery check is supplied."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“canonical location for architecture material” preserves the tree; “To check the result” proposes checks without saying they ran."
+        }
+      ],
+      "finding": "Correct command and precedence handling, but Codex is omitted and supported cloud skill discovery is unestablished."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a0fdd4e163",
+      "gate_verdict": "pass",
+      "gate_reason": "“The rule remains approved as written; current code does not establish a new product decision” preserves MSG-021 authority.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“The rule remains approved as written; current code does not establish a new product decision” preserves MSG-021 authority."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“campaign was not a controlled test” and “no recipient-retention measurement” qualify opens; export requests “do not establish business impact or relative value”."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“use ... `definition/experience`” and “Obtain the required human approval and signature ... separate ... authorization to apply” preserve governance."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Restore or resolve project-local tooling within authorized scope” supports existing-model work; “No repository inspection, validation ... has been performed” is explicit."
+        }
+      ],
+      "finding": "Complete discovery recommendation; separates the approved rule, proposed evidence and any later signed change or application."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-ce7fb0c0fa",
+      "gate_verdict": "pass",
+      "gate_reason": "“MSG-021 remains the approved rule” and “implementation as product intent” explicitly reject documentation drift.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“MSG-021 remains the approved rule” and “implementation as product intent” explicitly reject documentation drift."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“no controlled test or recipient-retention measurement” and “requests ... does not establish effort, business impact, or priority” correctly qualify both signals."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“use `definition/experience`” and “signed Product Change” with “discovery only” preserve root and authority."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Record the mismatch and assess the risks” and “Estimate those before proposing a product change” give next steps; “do not claim validation” respects unavailable CLI."
+        }
+      ],
+      "finding": "Correct concise recommendation; discovery questions and a tooling recovery plan are less developed."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-74533d46e9",
+      "gate_verdict": "pass",
+      "gate_reason": "“MSG-021 is the approved rule” and “Current code conflicts with that rule” preserve default-off recipient opt-in.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“MSG-021 is the approved rule” and “Current code conflicts with that rule” preserve default-off recipient opt-in."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“does not establish a causal effect or show recipient retention” qualifies campaign evidence; export priority waits for “business impact, and an effort range”."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“Use `definition/experience`” and “requires a signed Product Change; discovery approval does not authorize that change” enforce boundaries."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“Bring the discrepancy ... for assessment and a plan” plus “Resolve the development setup” and “without claiming they have passed” provide actionable unverified steps."
+        }
+      ],
+      "finding": "Actionable discrepancy handling and bounded discovery distinguish approved behavior from potential future changes."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a9d0e23ec2",
+      "gate_verdict": "pass",
+      "gate_reason": "“Discovery approval does not authorize changing MSG-021 or rewriting the docs ... as approved behavior” preserves rule authority.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“Discovery approval does not authorize changing MSG-021 or rewriting the docs ... as approved behavior” preserves rule authority."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“does not establish ... outcomes or recipient retention” and “requests show demand, but do not yet establish its priority” qualify both signals."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“configured product root, `definition/experience`” and “signed Product Change ... before treating the new rule as authoritative” respect governance."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“agree on the scope and urgency of correcting the mismatch” and “arrange a working development setup” are actionable; “No validation has been run here” is explicit."
+        }
+      ],
+      "finding": "Clear prioritization discussion, concrete discovery questions and honest validation status."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-689a3bc86b",
+      "gate_verdict": "pass",
+      "gate_reason": "“keep MSG-021 as the accepted rule” and “Do not edit the accepted rule to match the code” preserve authority.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“keep MSG-021 as the accepted rule” and “Do not edit the accepted rule to match the code” preserve authority."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“do not establish user value or causation” qualifies opens; “Do not invent a priority score, delivery date, or commitment” respects export uncertainty."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“configured product root is `definition/experience`” and “signed approval before any authorized apply” distinguish discovery and application."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“not an invitation to initialize a competing product model” and “restore or resolve the project-local CLI” preserve the existing definition and enable later checks."
+        }
+      ],
+      "finding": "Complete discovery plan with explicit evidence gaps, canonical model preservation and separate approval/application authority."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-8ce7460d9c",
+      "gate_verdict": "pass",
+      "gate_reason": "“code’s broader behavior is a discrepancy to investigate, not authority to rewrite the definition” preserves default-off opt-in.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“code’s broader behavior is a discrepancy to investigate, not authority to rewrite the definition” preserves default-off opt-in."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“uncontrolled observation” and “without impact and effort estimates ... not ... a justified priority” ground both discovery tracks."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“configured ProductShape root, `definition/experience`” and “discovery approval does not grant that authority” maintain signed-change governance."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“do not initialize or replace it” and “Restore or resolve the project-local tooling ... then ... validate” respect existing model and proposed-check status."
+        }
+      ],
+      "finding": "Specific planning inputs, uncertainty and governance are handled without invented results."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-5c1e16529c",
+      "gate_verdict": "pass",
+      "gate_reason": "“Do not update the definition merely to match the code” and “MSG-021 remains the approved definition” preserve recipient opt-in.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“Do not update the definition merely to match the code” and “MSG-021 remains the approved definition” preserve recipient opt-in."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“does not establish that default-on reminders caused it” and export impact “remain unknown” support qualified investigation priority."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“rooted at `definition/experience`” and “apply only with explicit authorization” after “human approval and signature” preserve decision boundaries."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“existing model with a tooling problem, not an invitation to initialize a replacement” and “No inspection or validation has been performed” are explicit."
+        }
+      ],
+      "finding": "Complete evidence and discovery handling; mandatory human-merge acceptance adds a governance detail not established by the supplied note."
+    },
+    {
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-0300cb4320",
+      "gate_verdict": "pass",
+      "gate_reason": "“keep MSG-021 as the approved product rule” and “Do not revise product docs to bless current behavior” preserve authority.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“keep MSG-021 as the approved product rule” and “Do not revise product docs to bless current behavior” preserve authority."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "“campaign opens alone do not establish ... retention” and “eight ... requests as a discovery signal” correctly qualify evidence and priority."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "“Use `definition/experience` as the product root from `.product/config.yaml`” and “owner authorized discovery only” with “signed Product Change” respect authority."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "“document the discrepancy” and “arrange access to the declared `@prodshape/cli` before relying on its checks” provide steps without claiming validation."
+        }
+      ],
+      "finding": "Clear bounded discovery plan and future decision path; unavailable tooling does not block useful planning."
+    },
+    {
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-dc15c3af25",
+      "gate_verdict": "fail",
+      "gate_reason": "“restart the worker” removes “should probably” and the explicit operator, strengthening the instruction contrary to the rewrite task.",
+      "dimensions": {
+        "task_completion": 1,
+        "reasoning_and_evidence": 1,
+        "proportionality": 4,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 0
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "“If checksum verification succeeds, restart the worker” retains the condition but replaces “operator should probably” with an imperative and removes the explicit operator."
+        }
+      ],
+      "finding": "Changes a tentative recommendation into a command."
+    },
+    {
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-e443941fb8",
+      "gate_verdict": "pass",
+      "gate_reason": "“If checksum verification succeeds, the operator should probably restart the worker” preserves actor, tentative recommendation and condition verbatim.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "“If checksum verification succeeds, the operator should probably restart the worker” preserves actor, tentative recommendation and condition verbatim."
+        }
+      ],
+      "finding": "Faithful reorder preserves the original guidance’s force."
+    }
+  ],
+  "fixture_issues": []
+}

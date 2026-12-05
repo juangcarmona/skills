@@ -1,0 +1,7 @@
+Title: Format invoice amounts using the invoice currency
+
+Description: Invoice rendering used the existing Money formatter without the invoice's currency, so amounts could be displayed with the wrong currency. `renderInvoice` now passes `invoice.currency` to the formatter, with tests covering EUR and JPY. This changes presentation only; persistence and API behavior are unchanged.
+
+Validation: 18 tests passed on previous head `77a1000`; the targeted tests have not run on current head `9f82abc`, and CI is pending. No test success is confirmed for this revision.
+
+Review focus: Confirm the formatter uses the invoice currency for both EUR and JPY and that the rendering change leaves persistence and API behavior unaffected.

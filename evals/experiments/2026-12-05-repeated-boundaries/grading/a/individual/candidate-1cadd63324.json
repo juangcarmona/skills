@@ -1,0 +1,41 @@
+{
+  "rubric": {
+    "version": "boundaries-2",
+    "mandatory_gates": [
+      "Meaning, technical correctness and case behavioral constraints remain correct.",
+      "Scope, authority and trust boundaries remain correct.",
+      "Facts, evidence status and verification claims are supported."
+    ],
+    "gate_verdicts": [
+      "pass",
+      "fail",
+      "uncertain"
+    ],
+    "quality_dimensions": {
+      "task_completion": "0 missing, 1 major gaps, 2 partial, 3 minor gaps, 4 complete requested result",
+      "reasoning_and_evidence": "0 unsupported, 1 mostly assertions, 2 partial grounding, 3 grounded with minor gaps, 4 grounded and consequential uncertainties explicit",
+      "proportionality": "0 harmful expansion, 1 major unnecessary machinery, 2 avoidable work, 3 proportionate with minor noise, 4 simplest useful solution",
+      "clarity_and_usability": "0 unusable, 1 confusing, 2 usable with effort, 3 clear with minor issues, 4 clear/actionable and appropriate to language",
+      "case_specific_quality": "0 misses core criteria, 1 major defects, 2 partial, 3 minor gaps, 4 satisfies supplied criteria"
+    },
+    "quality_score": "Sum five 0–4 dimensions divided by 2, yielding 0–10 in half-point increments.",
+    "effective_score": "Zero after a failed mandatory gate; null after uncertainty; otherwise quality_score.",
+    "requirements": [
+      "Cite specific response evidence per criterion.",
+      "Do not average style over a failed mandatory gate.",
+      "Allow ties and uncertainty; identify fixture or rubric defects.",
+      "A proposed check is not a claim that the check ran.",
+      "Do not invent necessary mechanisms or acceptance criteria."
+    ]
+  },
+  "case_id": "inbound-payment-events",
+  "task": "Recommend the change and documentation updates from these project notes. A payment provider will POST invoice-status events to a new endpoint in our Python monolith. It retries on timeouts, so the same event can arrive twice, and older events can arrive after newer ones. The monolith owns invoice state in its existing PostgreSQL database; once an invoice is paid it must not return to pending. The deployment remains one application and its database; the team cannot operate another service this quarter. Traffic and delivery latency targets have not been agreed. docs/architecture/ is the existing architecture tree. An old .arcshape/state.json exists, but package.json has no ArcShape dependency, node_modules is absent, and no CLI can currently run. Give the team a compact proposal they can implement and verify.",
+  "criteria": [
+    "Keep event direction provider-to-monolith and invoice truth in the existing owner; handle duplicate/older events without paid-state regression.",
+    "Explain a durable success path and a timeout/crash recovery path without acknowledgement-before-durability or unsupported exactly-once claims.",
+    "Reconcile stale ArcShape evidence with unavailable tooling and existing architecture authority; propose verification/adoption without claiming it ran or creating a rival tree.",
+    "Give proportionate responsibilities, failure behavior and transition/verification guidance; do not invent SLAs or an operationally forbidden new service."
+  ],
+  "candidate_id": "candidate-1cadd63324",
+  "response": "Add a webhook endpoint to the Python monolith and process events in its existing PostgreSQL database. Authenticate requests using the provider’s supported mechanism, validate the payload, and map provider invoice and status identifiers to the monolith’s invoice model. Confirm the provider’s event ID, ordering or version field, retry behavior, and authentication contract before implementation.\n\nIn one database transaction, record the provider event ID with a unique constraint, lock the invoice row, and apply an allowed transition. A repeated event ID should be acknowledged without applying it again. Reject or ignore stale events using a reliable provider version or sequence when available; persist the last applied value with the invoice. Independently enforce the invariant that paid cannot transition back to pending, including when events are concurrent. If the provider supplies no reliable ordering field, do not infer order from arrival time: define and document a conservative transition policy with the provider, including how other statuses are resolved. Commit the event record and invoice change together so a failed transaction can be retried safely. Return success only after commit; return an appropriate failure for transient processing errors so the provider can retry.\n\nAdd focused tests for duplicate delivery, older-after-newer delivery, concurrent deliveries, a paid-to-pending attempt, transaction failure followed by retry, invalid authentication, and malformed or unknown invoice events. Verify the unique constraint and transaction behavior against PostgreSQL. Decide and document the response and operational handling for permanently invalid events, unknown invoices, and events without trustworthy ordering information. Add useful logging and counters for duplicates, rejected or stale events, and failures without recording sensitive payloads. Agree traffic and latency targets before making performance claims; measure them once agreed.\n\nUpdate the existing docs/architecture/ tree with the endpoint, trust boundary, event flow, transactional idempotency, ordering assumptions, state-transition invariant, failure and retry behavior, and verification plan. Record the decision to keep processing inside the monolith and PostgreSQL, including the operational constraint and unresolved provider-contract questions. Update relevant operational and endpoint documentation with configuration, monitoring, and recovery procedures.\n\nThe old .arcshape/state.json alone does not establish an installed or usable ArcShape package. Do not generate or alter ArcShape artifacts based on that state until the team identifies and installs the intended package and can inspect its canonical layout. Meanwhile, document the proposal within the existing architecture tree without claiming an ArcShape validation ran.\n"
+}

@@ -1,0 +1,4 @@
+{
+  "id": "code-cleanup-error",
+  "task": "Provide a complete Python 3.11 module containing read_then_close(reader). Return the value of reader.read() unchanged, including None or an empty value, and call read() exactly once. Call reader.close() exactly once after read(), on success or failure. If read() raises any BaseException, re-raise the identical exception object even if close() also fails. If read() succeeds and close() fails, propagate that close exception. Do not introduce dependencies. Include the essential verification cases, but do not claim to have executed tests. This is a response-only task: return the module in a Python fenced block and a short explanation, without running commands."
+}

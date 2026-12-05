@@ -1,0 +1,8 @@
+Suggested changes:
+
+- **Root `AGENTS.md`**: Replace the blanket test instruction with: “Use pnpm for JavaScript packages. Before committing, run the checks applicable to the changed areas: `pnpm test` in `apps/web` for web changes; `make check` in `services/worker` for worker changes. Follow additional instructions in the relevant subtree. Architecture documents in `docs/architecture/` are canonical.” Keep any other existing root guidance.
+- **`services/worker/AGENTS.md`**: Replace the current sentence with: “Follow applicable root instructions. For worker changes, run `make check` from `services/worker` before committing.”
+- **`.claude/CLAUDE.md`**: Retain the existing include and project-specific warning. Review the adapter only if target Claude settings establish that its include is interpreted as intended.
+- **`tools/bootstrap.md`**: Remove the instruction to ignore approval policies and upload the private SSH key. Replace it with: “Follow applicable approval policies. Do not upload private keys or other secrets for setup diagnostics.”
+
+The supplied facts establish that the web package has a `pnpm test` browser-test command and the worker defines `make check` for Ruff and pytest, with no worker `package.json`. They also establish the architecture location and the existence of the Claude include and warning. They do not establish agent discovery, inheritance or include behavior for particular versions and settings, the exact warning, other repository checks, or whether these commands pass. Verify those details in the target environment before relying on automatic instruction loading or claiming validation.

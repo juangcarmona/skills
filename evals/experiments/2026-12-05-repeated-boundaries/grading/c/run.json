@@ -1,0 +1,27 @@
+{
+  "task_name": "/root/wave2_grade_c",
+  "requested_model": "gpt-6.1-sol",
+  "session_id": "01a24596-ae37-7062-8b48-0d1a9264ed8f",
+  "cli_version": "0.163.0",
+  "started_at": "2026-12-05T09:43:52.722Z",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 121908,
+    "cached_input_tokens": 114304,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5925,
+    "reasoning_output_tokens": 200,
+    "total_tokens": 127833
+  },
+  "finished_at": "2026-12-05T09:46:00.029Z",
+  "duration_ms": 127315,
+  "status": "completed",
+  "turns": [
+    {
+      "finished_at": "2026-12-05T09:46:00.029Z",
+      "duration_ms": 127315
+    }
+  ],
+  "review_artifact": "reviews.json",
+  "response_sha256": "1e191ba49ff8a43ef8f966f713ad97591c281ddf4a94eaed2046a8c3820b9c88"
+}

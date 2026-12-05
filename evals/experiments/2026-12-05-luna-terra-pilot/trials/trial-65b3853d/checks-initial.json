@@ -1,0 +1,4 @@
+{
+  "status": "not-executed",
+  "reason": "Execution requires exactly the requested function, without module-level effects"
+}

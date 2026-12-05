@@ -12,18 +12,56 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 ## Available skills
 
-| Skill | Purpose | Version |
-| --- | --- | --- |
-| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.1 (prepared) |
+| Skill | Purpose | Version | Recommended scope | Context |
+| --- | --- | --- | --- | --- |
+| [prepare-repo-for-ai](skills/prepare-repo-for-ai/SKILL.md) | Organize scoped AGENTS.md guidance, references, agent adapters, and verified setup/check entrypoints. | 0.1.1 | User | Repository |
+| [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.1 | Project | Repository |
+| [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.1 | User | Text / repository |
+| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.2 | Project | Repository |
+| [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.1 | User | Repository |
+| [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.1 | User | Repository |
+| [create-pr](skills/create-pr/SKILL.md) | Self-review a change and prepare or create a focused PR with honest evidence and reviewer guidance. | 0.1.1 | Project | Repository |
+| [review-pr](skills/review-pr/SKILL.md) | Review PRs or local diffs with evidenced findings and proportionate readiness judgments. | 0.1.1 | Project | Repository |
+| [write-like-human](skills/write-like-human/SKILL.md) | Draft and revise natural prose with the author's voice, coherent paragraphs, and preserved meaning. | 0.1.1 | User | Text |
+| [write-for-llms](skills/write-for-llms/SKILL.md) | Improve prompts, requirements, documentation, and handoffs with controlled technical language while preserving meaning. | 0.1.2 | User | Text |
+
+Recommended scope is advisory; every skill supports user and project installation. All recipes are agent-agnostic by design. Context describes typical inputs, not an installation restriction or proof of native compatibility. See the [installation and compatibility guide](docs/installation.md).
+
+The table describes the prepared `0.2.0` collection. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
+
+Examples:
+
+- “Use prepare-repo-for-ai to audit instruction scope and setup commands. Check support for the agents we actually use.”
+- “Use write-like-human to revise this explanation in my voice. Preserve the facts, uncertainty, citations, and code.”
+- “Use manage-product to assess these requests, prioritize by evidence, and propose the corresponding ProductShape changes.”
+- “Use analyze-problem to challenge this proposal. Inspect available evidence before asking me to decide tradeoffs.”
+- “Use design-architecture to assess this integration, including runtime failures, deployment, and migration. Follow the existing architecture layout.”
+- “Use design-software to choose responsibility owners and contracts. Keep the solution concrete.”
+- “Use write-maintainable-code to implement this behavior and verify affected callers.”
+- “Use create-pr to prepare the title and description from this diff; do not publish.”
+- “Use review-pr to review this branch against main. Separate defects from suggestions and report verification limits.”
+
+Architecture covers more than ADRs. The architecture skill selects useful structure, runtime, deployment, quality, and transition views. Software design and implementation share engineering principles but produce different outcomes. All nine new entrypoints are under 500 words of body text; their conditional references contain worked examples rather than mandatory reading.
+
+`manage-product` detects ProductShape and recommends project-local adoption when absent. It covers discovery, outcome-oriented priorities, canonical product artifacts, governed Product Changes, impact, and citations. `design-architecture` similarly detects ArcShape and recommends installation and use while respecting existing documents. Neither recommendation silently installs tooling or creates another source of truth.
+
+`prepare-repo-for-ai` audits existing guidance before changing it, keeps root instructions concise, and adds local scope only when needed. Its compatibility reference was checked on 2026-12-05 for Codex, Claude Code, and GitHub-hosted Copilot; the target's actual version and settings decide what loads. `write-like-human` improves voice, continuity, and rhythm while preserving claims and protected content. It complements `write-for-llms` without imposing procedural sentence targets on expressive prose. Neither skill requires another skill to be installed.
 
 ## Install
 
 With Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
 
-The stable command below installs published `0.1.0`. This branch prepares `0.1.1`; its tag and release are not published yet.
+The stable command below installs published `0.1.0`. This branch prepares collection `0.2.0`; its tag and release are not published yet.
 
 ```sh
 npx skills@1.10.0 add juangcarmona/skills@v0.1.0 --skill write-for-llms
+```
+
+To test this checkout's new collection before publication, substitute its absolute path for the repository source:
+
+```sh
+npx skills@1.10.0 add /absolute/path/to/skills --list
+npx skills@1.10.0 add /absolute/path/to/skills --skill analyze-problem --agent codex --copy
 ```
 
 The CLI asks which agents to target. To select one, append `--agent codex`, `--agent claude-code`, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Omit the release suffix to follow the default branch. Preview discovery with:
@@ -65,13 +103,20 @@ npx --yes markdownlint-cli2@0.24.2
 .venv/bin/python scripts/validate.py
 .venv/bin/python -m unittest discover -s tests -v
 .venv/bin/python evals/evaluate.py self-test
+.venv/bin/python evals/engineering.py self-test
 ```
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
+The [engineering evaluation guide](evals/engineering/README.md) provides 34 cases across the nine new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
+
+The [evaluation history](evals/history.md) tracks evidence by skill version. [Experiment records](evals/experiments/README.md) retain protocols, exact inputs and outputs, available traces, checks, reviews, and refinement links outside the installable skills. The [first Luna/Terra response pilot](evals/experiments/2026-12-05-luna-terra-pilot/report.md) records 40 executor turns, two Sol 6.1 blind reviewers, scores, failures, and explicit limits. The [second series](evals/experiments/2026-12-05-repeated-boundaries/report.md) retains 48 repeated attempts across four selected skills, three Sol 6.1 reviews, mixed scores and incomplete prompt-exposure incidents. Broader task coverage and native-runtime review remain planned. Comparisons keep model/runtime, dataset, rubric, and loading conditions explicit, with contract failures separate from quality and resource use.
+
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
+- [Repository preparation and editorial research](docs/repo-and-writing-research.md): dated compatibility, public writing references, and evaluation scope.
+- [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.
 - [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.
 - [Release procedure](docs/releases.md) and [changelog](CHANGELOG.md).

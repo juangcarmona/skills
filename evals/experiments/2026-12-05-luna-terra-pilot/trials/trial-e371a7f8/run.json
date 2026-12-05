@@ -1,0 +1,32 @@
+{
+  "trial_id": "trial-e371a7f8",
+  "case_id": "controlled-spanish-scope",
+  "skill": "write-for-llms",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "bb109f9bf01989eb555a58a667e81bab9844fd96b0d68cfe17041d2de740f78c",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "dfc8a0e4dd464425b87880be7d79d43b793a60e16b7183a57e9b8513f2c8a2c4",
+  "agent_id": null,
+  "started_at": "2026-12-05T08:03:34.022Z",
+  "finished_at": "2026-12-05T08:03:46.565Z",
+  "usage": {
+    "input_tokens": 80896,
+    "cached_input_tokens": 72320,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 408,
+    "reasoning_output_tokens": 59,
+    "total_tokens": 81304
+  },
+  "agent_task": "/root/pilot_38",
+  "dispatch_recorded_at": "2026-12-05T08:03:45.205390+00:00",
+  "response_sha256": "68d27bc6534d9f7cc67137693fd8dcd0fe31fb638903b8244b1ca40b2d77b284",
+  "observed_model": "gpt-6.1-terra",
+  "duration_ms": 12549,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a2453a-d7ad-7373-a335-88dd77147513",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted."
+}

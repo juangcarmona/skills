@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-14358cff",
+  "case_id": "personal-project-cloud-boundaries",
+  "skill": "prepare-repo-for-ai",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "baseline",
+  "repetition": 2,
+  "status": "completed",
+  "request_sha256": "0140a1901fcfc3dd29a9a6c39f6e9dc3af5cc97214bb19a1ad936c0e11b23efe",
+  "agent_task": "/root/wave2_28",
+  "started_at": "2026-12-05T09:38:53.546Z",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 71150,
+    "cached_input_tokens": 68992,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 673,
+    "reasoning_output_tokens": 10,
+    "total_tokens": 71823
+  },
+  "finished_at": "2026-12-05T09:39:11.010Z",
+  "duration_ms": 17472,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24592-1d89-78e0-91a9-4adf413fef43",
+  "cli_version": "0.163.0",
+  "response_sha256": "80e11ad4c953c5b83d56821c29c809ed2fcb6a9d5d199e52411fdc2d9ac01fdd"
+}

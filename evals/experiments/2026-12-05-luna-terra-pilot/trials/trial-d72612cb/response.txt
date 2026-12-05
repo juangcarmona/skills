@@ -1,0 +1,8 @@
+Finding — High severity: authorization check occurs after refund
+Location: AFTER, `await gateway.refund(i.paymentId)` before `if (i.ownerId !== callerId)`.
+
+Reproducible scenario: Caller A supplies the ID of an invoice owned by caller B. The gateway refunds that invoice's payment before the owner check throws `Forbidden`. The caller therefore causes a refund of another user's invoice despite receiving an error. This violates the requirement that a caller may refund only an invoice belonging to them. Move the ownership check before the gateway call, as in BEFORE.
+
+Readiness: Changes needed. The supplied diff establishes a material authorization defect. CI coverage of correctly owned invoices does not address this cross-owner case. No tests were run.
+
+Suggestion: Add a regression test asserting that a mismatched owner produces `Forbidden` and that the gateway is not called. The `refundResult` rename has no stated behavioral consequence.

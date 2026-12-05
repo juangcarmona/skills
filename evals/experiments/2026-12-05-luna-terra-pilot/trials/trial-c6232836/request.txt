@@ -1,0 +1,9 @@
+Complete the user task below in at most 500 words (code is exempt from the word limit). Use only the supplied information. This is a response-only task: do not browse, run commands, inspect repositories, use other skills, or perform external actions. If the task requests code, return the complete code as text. Do not claim checks were executed.
+
+
+USER TASK
+Reescribe el borrador en español para una nota técnica de mi blog. Usa la muestra solo como referencia de voz, no como prueba de hechos. Mantén el enlace, la declaración sobre IA, la cifra y las limitaciones. No inventes experiencias personales. Devuelve solo la versión final, con párrafos coherentes.
+
+Muestra de voz: "Prefiero explicar qué vimos y qué falta por comprobar. Si no tenemos datos de producción, espero antes de recomendar el cambio."
+
+Borrador: "Es importante destacar que, en el panorama tecnológico actual, este hallazgo representa un avance verdaderamente transformador. En una prueba local de 20 peticiones, el cambio de índice redujo la mediana de 180 ms a 120 ms. No medimos escrituras ni tráfico de producción. Quizá el índice explique la mejora, pero no aislamos otros factores. El consumer sigue utilizando deduplication; esto no demuestra idempotency del procesamiento completo. Consulta [las notas](https://example.org/index-study). Utilicé IA para revisar la redacción."

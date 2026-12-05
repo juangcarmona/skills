@@ -1,6 +1,25 @@
 # Changelog
 
-## 0.1.1 — Unreleased
+## 0.2.0 — Unreleased
+
+- Retain a second 48-attempt Luna/Terra series with three repetitions per condition, three blind Sol 6.1 reviews, calibrated scores, usage and explicit prompt-truncation/delivery limitations. Keep historical scores and unmeasured versions distinct.
+
+- Add advisory installation scope, context, and agent-portability metadata to all ten skills, with an installation/compatibility guide and validation. Bump changed skill patches while preserving recipe bodies and historical experiment bundles.
+
+- Add a dated adversarial-review protocol, frozen skill inventory, experiment retention convention, and per-version evidence history outside installable skills. Retain the first 40-turn Luna/Terra response pilot, Sol 6.1 reviews, calibration, scores, usage, and failures with explicit exploratory limits.
+
+- Add `prepare-repo-for-ai` for scoped AGENTS.md guidance, conditional references, and version-aware agent compatibility, checked on 2026-12-05.
+- Add `write-like-human` for voice, paragraph continuity, and editorial revision with a hard meaning-preservation constraint and original English/Spanish examples.
+
+- Add independently installable `manage-product`, `analyze-problem`, `design-architecture`, `design-software`, `write-maintainable-code`, `create-pr`, and `review-pr` skills, with conditional worked examples.
+- Add ProductShape discovery/adoption and outcome-oriented product management, including canonical artifacts, change governance, impact, and citations.
+- Update design-architecture to 0.1.1 with explicit ArcShape detection and project-local adoption guidance.
+- Cover system structure, runtime, deployment, quality, and evolution in architecture; apply SOLID, GRASP, DRY, KISS (Keep It Super Simple), and YAGNI contextually in design and implementation.
+- Add 34 collection evaluation tasks, labeled adversarial controls, paired prompt export, evidence-bound review scoring, and a four-test retry calibration fixture.
+- Allow independent skill versions, validate skill-local resource links, and check installation of the complete collection in CI.
+- Retain `write-for-llms` at skill version 0.1.1: its verb-first name already matches the collection convention and preserves existing installation paths.
+
+## 0.1.1 — Merged refinement, included in 0.2.0
 
 - Restore controlled technical language as the primary writing method, with explicit vocabulary guidance, rule precedence, and 20/25/6/3 writing targets.
 - Distinguish procedures from descriptions and clarify strict revision and source/candidate comparison without weakening semantic safeguards.

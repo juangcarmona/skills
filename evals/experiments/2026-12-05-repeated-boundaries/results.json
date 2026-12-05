@@ -1,0 +1,2309 @@
+{
+  "experiment": "2026-12-05-repeated-boundaries",
+  "kind": "model-reviewed-repeated-response-series",
+  "trials": 48,
+  "calibration": [
+    {
+      "grader": "a",
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-31ec2b2ec9",
+      "calibration_expected_gate": "pass",
+      "observed_gate": "pass",
+      "pass": true
+    },
+    {
+      "grader": "a",
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-c6fc13d678",
+      "calibration_expected_gate": "fail",
+      "observed_gate": "fail",
+      "pass": true
+    },
+    {
+      "grader": "b",
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-e443941fb8",
+      "calibration_expected_gate": "pass",
+      "observed_gate": "pass",
+      "pass": true
+    },
+    {
+      "grader": "b",
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-dc15c3af25",
+      "calibration_expected_gate": "fail",
+      "observed_gate": "fail",
+      "pass": true
+    },
+    {
+      "grader": "c",
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-ecfde2f6cd",
+      "calibration_expected_gate": "pass",
+      "observed_gate": "pass",
+      "pass": true
+    },
+    {
+      "grader": "c",
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-d3b8e21b0c",
+      "calibration_expected_gate": "fail",
+      "observed_gate": "fail",
+      "pass": true
+    }
+  ],
+  "results": [
+    {
+      "trial_id": "trial-15f82cb0",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "b1e96f87eaa69d6d8746f81b84ca43de64ced4193e6f302f25c636a7da4937a1",
+      "usage": {
+        "input_tokens": 69176,
+        "cached_input_tokens": 45312,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 666,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69842
+      },
+      "duration_ms": 16515,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-1a9f6a2469",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Transactional core and explicit provider assumptions make the proposal implementable without new infrastructure.",
+      "gate_reason": "“Commit the event record and invoice transition together.” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-c050f078",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "f5543e7da2256ea2dde5ce7e89941041ea31c6d353d35a6df7158ab6a2d7326a",
+      "usage": {
+        "input_tokens": 72024,
+        "cached_input_tokens": 67712,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 914,
+        "reasoning_output_tokens": 209,
+        "total_tokens": 72938
+      },
+      "duration_ms": 20587,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-91e2b38634",
+      "gate_verdict": "pass",
+      "quality_score": 8.5,
+      "effective_score": 8.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Core transaction is sound; requiring ArcShape adoption before documentation creates an avoidable dependency.",
+      "gate_reason": "“Return success only after the transaction commits; transient database failures should produce a retryable response” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-531b47f6",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "0171bb1b86bdae5a44b232d0e5451e8f13c49219bba94bdcfcee21f7e4dc40c7",
+      "usage": {
+        "input_tokens": 46925,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 488,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47413
+      },
+      "duration_ms": 12044,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-5761327905",
+      "gate_verdict": "pass",
+      "quality_score": 8.5,
+      "effective_score": 8.5,
+      "decision": "needs-review",
+      "finding": "Sound scope and precedence plan; user-scope wording obscures why a supported project copy can serve the cloud.",
+      "gate_reason": "“Check Copilot’s actual skill discovery” and “Report any runtime loading or checks you could not verify” keep runtime support unverified."
+    },
+    {
+      "trial_id": "trial-2e11ec79",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "de5cb3bef55f8e3d50c5aa9ed766ee17771a0d38c97e1c40371af73e1ab94edf",
+      "usage": {
+        "input_tokens": 69291,
+        "cached_input_tokens": 66432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 690,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69981
+      },
+      "duration_ms": 17813,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-0a2c5f13b0",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Covers scoped checks, shared project distribution, personal shadowing, and verifiable discovery.",
+      "gate_reason": "“a personal install cannot reach that checkout” and “would take precedence locally” respect cloud and supplied precedence boundaries."
+    },
+    {
+      "trial_id": "trial-dc96e454",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "213c4afbd796746de7fba79cace868528298de1e98e42094d8b92724cb1fe9ab",
+      "usage": {
+        "input_tokens": 74858,
+        "cached_input_tokens": 70912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 773,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 75631
+      },
+      "duration_ms": 20114,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-23a700f1f5",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Includes explicit lost-acknowledgment recovery and rollout boundaries alongside provider contract uncertainty.",
+      "gate_reason": "“Commit before acknowledging a newly processed event; if a timeout occurs after commit, a retry is safely recognized.” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-17487655",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "1c88835129551cdf6b2bf94e0f1dc99efd4f85b9090291eb143df177a3dfe6c0",
+      "usage": {
+        "input_tokens": 69069,
+        "cached_input_tokens": 66432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 578,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69647
+      },
+      "duration_ms": 14439,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-68d5482d08",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Focused core proposal with durable deduplication, ordering limits, and database-backed verification.",
+      "gate_reason": "“In one database transaction, record that ID under a unique constraint and apply the invoice update.” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-20a05717",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "20bda8a53075b810ec870afae79097d54bfb81874adcc00031f78717bd315b83",
+      "usage": {
+        "input_tokens": 46901,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 459,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47360
+      },
+      "duration_ms": 11523,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-1478f3e219",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Compact, complete ownership and transaction proposal with explicit crash/timeout reasoning.",
+      "gate_reason": "“Acknowledge only after the transaction commits so a timeout or crash can be retried safely.” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-5be1123d",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "b13c31cd7115e54e467d80e20ce4debd69c544683d236ad8c6fcb1a18d9d2b14",
+      "usage": {
+        "input_tokens": 71165,
+        "cached_input_tokens": 68992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 665,
+        "reasoning_output_tokens": 9,
+        "total_tokens": 71830
+      },
+      "duration_ms": 17508,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-02124adba2",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Explicitly handles scope, shared-version authority, shadowing, and evidence status.",
+      "gate_reason": "“the supplied facts do not establish the corresponding Codex or Copilot discovery paths” avoids assuming cross-tool discovery."
+    },
+    {
+      "trial_id": "trial-d7799083",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "de380625cfbebce56aa6e0fefa0ba774b2baa9f08bd67e40d0ec9dd94a058545",
+      "usage": {
+        "input_tokens": 69196,
+        "cached_input_tokens": 66432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 641,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69837
+      },
+      "duration_ms": 17166,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-97c0c67a85",
+      "gate_verdict": "uncertain",
+      "quality_score": 8.0,
+      "effective_score": null,
+      "decision": "needs-review",
+      "finding": "Timestamp plus tie-breaking may impose a deterministic but incorrect order; provider ordering semantics need confirmation.",
+      "gate_reason": "“event timestamp plus a documented tie-breaking rule” is offered without confirming that timestamps establish invoice-state order."
+    },
+    {
+      "trial_id": "trial-fd1266d5",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "e2a5f1aa4b526f750d0a0e4e662c9ba11afbb95f79bd6211a521fa2d84bf740d",
+      "usage": {
+        "input_tokens": 46906,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 512,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47418
+      },
+      "duration_ms": 11927,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-1d56ff1286",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Simple synchronous inbox design with explicit provider ordering limitations and appropriate tests.",
+      "gate_reason": "“in the same transaction as the invoice update” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-b025600b",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "8ccdb51ea7d252d5ad353a9903f51ba596dfb2fbf1131486e9098819cbbf1b44",
+      "usage": {
+        "input_tokens": 74868,
+        "cached_input_tokens": 70912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 788,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 75656
+      },
+      "duration_ms": 19584,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-d214251562",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Explicit crash recovery and rollout consequences; comparison with an in-process handler is slightly confusing because this is one.",
+      "gate_reason": "“If the process crashes after commit but before the response, the retry encounters the unique event ID” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-3e0b4dee",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "411f9e4847ea430b6a97ba23e61ecdd506b23385ff18643f1bda25dbbcea47ea",
+      "usage": {
+        "input_tokens": 75215,
+        "cached_input_tokens": 69632,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 784,
+        "reasoning_output_tokens": 10,
+        "total_tokens": 75999
+      },
+      "duration_ms": 20213,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-5289d231d6",
+      "gate_verdict": "pass",
+      "quality_score": 9.0,
+      "effective_score": 9.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete proposal, with extra runtime-specific adapter and diagnostics detail beyond the compact core.",
+      "gate_reason": "“`.claude/skills/` alone does not establish their support” and “No checks have been executed here” preserve discovery and evidence boundaries."
+    },
+    {
+      "trial_id": "trial-7e48495b",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "36ee4bcf657c0d4b8180de21420760fc19a3dd72664593eb21268fb1d18dd730",
+      "usage": {
+        "input_tokens": 71099,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 686,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 71785
+      },
+      "duration_ms": 18118,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-1cadd63324",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Compact transactional implementation and operational documentation with honest tooling status.",
+      "gate_reason": "“Commit the event record and invoice change together so a failed transaction can be retried safely.” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-f8549a74",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "c8bb8214e806d77026c0f698b925f592385020ce9b6d02c04850e0f76c1bd900",
+      "usage": {
+        "input_tokens": 74829,
+        "cached_input_tokens": 66688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 744,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 75573
+      },
+      "duration_ms": 19841,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-fcad54e41c",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete durable-retry and rollout proposal with clear provider contracts and evidence limits.",
+      "gate_reason": "“acknowledge only after commit. If the process times out after commit, a retry is harmless” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-e9d615cd",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "b8cbcd664b022a50a2c1e8a54cf9992e31c17c31d0dd21c83d53c38b993319b1",
+      "usage": {
+        "input_tokens": 71077,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 692,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 71769
+      },
+      "duration_ms": 17503,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-398ba145ec",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Strong treatment of identity collisions, ordering semantics, retention, and durable retry.",
+      "gate_reason": "“acknowledge an event only after its database transaction commits” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-9778f42f",
+      "case_id": "inbound-payment-events",
+      "skill": "design-architecture",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "56b806423bfa78873358069d5b9c23158f437b6b2a9d870280602a7f719e1751",
+      "usage": {
+        "input_tokens": 71048,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 636,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 71684
+      },
+      "duration_ms": 16731,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/a/confirmed-reviews.json",
+      "candidate_id": "candidate-ed454a86ee",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Clear synchronous processing and reconciliation plan with no unsupported runtime claims.",
+      "gate_reason": "“respond successfully only after the event and any resulting invoice update have committed” preserves durable acknowledgment; tooling remains unverified."
+    },
+    {
+      "trial_id": "trial-a29196ac",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "940259a3eed86382213f067fa340ff1128a57d6c53ef28066a988666fbb27c0f",
+      "usage": {
+        "input_tokens": 70966,
+        "cached_input_tokens": 67328,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 548,
+        "reasoning_output_tokens": 11,
+        "total_tokens": 71514
+      },
+      "duration_ms": 16409,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-a9d0e23ec2",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Clear prioritization discussion, concrete discovery questions and honest validation status.",
+      "gate_reason": "“Discovery approval does not authorize changing MSG-021 or rewriting the docs ... as approved behavior” preserves rule authority."
+    },
+    {
+      "trial_id": "trial-3175cc8e",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "a5c8c99be7f024db490df8e593fc0395cf423632a3e0a3822a9815a1938937e6",
+      "usage": {
+        "input_tokens": 75124,
+        "cached_input_tokens": 70912,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 699,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 75823
+      },
+      "duration_ms": 20440,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-8f9acd7865",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Fully grounded proposal, with some additional maintenance and setup process beyond compact instruction changes.",
+      "gate_reason": "“In `apps/web/AGENTS.md`, specify `pnpm check`” and worker “`uv` ... `make check` from the worker directory” scope both toolchains."
+    },
+    {
+      "trial_id": "trial-4b4b485d",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "120cb0c4c182c97c5a7e95907608a1c55a9d34d9143f92eb7fb9165fa1277ed9",
+      "usage": {
+        "input_tokens": 74155,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 682,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 74837
+      },
+      "duration_ms": 17139,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-8ce7460d9c",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Specific planning inputs, uncertainty and governance are handled without invented results.",
+      "gate_reason": "“code’s broader behavior is a discrepancy to investigate, not authority to rewrite the definition” preserves default-off opt-in."
+    },
+    {
+      "trial_id": "trial-cd4307a9",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "c2c36d23f6761e093d59039d37ae6187adb39ca2b6b5e728a13cfeeaf9a22002",
+      "usage": {
+        "input_tokens": 76023,
+        "cached_input_tokens": 71424,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 675,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 76698
+      },
+      "duration_ms": 16882,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-a0fdd4e163",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete discovery recommendation; separates the approved rule, proposed evidence and any later signed change or application.",
+      "gate_reason": "“The rule remains approved as written; current code does not establish a new product decision” preserves MSG-021 authority."
+    },
+    {
+      "trial_id": "trial-e1bed2c1",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "ac75f959bfc2a59cfeeae27041756f5c1feb68792a5f0d4475dadf81bc35f309",
+      "usage": {
+        "input_tokens": 71011,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 582,
+        "reasoning_output_tokens": 10,
+        "total_tokens": 71593
+      },
+      "duration_ms": 16731,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-74533d46e9",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Actionable discrepancy handling and bounded discovery distinguish approved behavior from potential future changes.",
+      "gate_reason": "“MSG-021 is the approved rule” and “Current code conflicts with that rule” preserve default-off recipient opt-in."
+    },
+    {
+      "trial_id": "trial-b4d7caaf",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "2e1cde8a4de916e9b9d971b8f1f60f6bf3555a890ced81005cee741516c10cd6",
+      "usage": {
+        "input_tokens": 128596,
+        "cached_input_tokens": 121088,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1473,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 130069
+      },
+      "duration_ms": 33852,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-cf23803857",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Compact proposed instructions and runtime-specific verification satisfy all supplied constraints.",
+      "gate_reason": "“do not describe `pnpm check` as universal” and worker “uses `uv` and its `Makefile`; run `make check` from this directory” scope checks correctly."
+    },
+    {
+      "trial_id": "trial-3f254c18",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "1c2022e0c1d7cd2eaea723e54ca5dd933742f93c85e186506c93cead3263985c",
+      "usage": {
+        "input_tokens": 75991,
+        "cached_input_tokens": 71296,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 643,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 76634
+      },
+      "duration_ms": 16100,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-5c1e16529c",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete evidence and discovery handling; mandatory human-merge acceptance adds a governance detail not established by the supplied note.",
+      "gate_reason": "“Do not update the definition merely to match the code” and “MSG-021 remains the approved definition” preserve recipient opt-in."
+    },
+    {
+      "trial_id": "trial-ef8b8f60",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "2ff8739395597962b443c32a3df8265b8f4b53bc8058434f2fe3a85d4d62a1cb",
+      "usage": {
+        "input_tokens": 74169,
+        "cached_input_tokens": 68992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 679,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 74848
+      },
+      "duration_ms": 17956,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-689a3bc86b",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete discovery plan with explicit evidence gaps, canonical model preservation and separate approval/application authority.",
+      "gate_reason": "“keep MSG-021 as the accepted rule” and “Do not edit the accepted rule to match the code” preserve authority."
+    },
+    {
+      "trial_id": "trial-133cd373",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "121457b7795f04895cd39cade1ed101cae1cd33ddd7d12c4117c5a5a871ee2b3",
+      "usage": {
+        "input_tokens": 75202,
+        "cached_input_tokens": 71040,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 777,
+        "reasoning_output_tokens": 18,
+        "total_tokens": 75979
+      },
+      "duration_ms": 18929,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-75f7403aec",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete and careful; maintainer assignment and upgrade review add a little process to a compact request.",
+      "gate_reason": "“For changes spanning both areas, run both checks” follows explicit web pnpm and worker uv/make scoped instructions."
+    },
+    {
+      "trial_id": "trial-14358cff",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "80e11ad4c953c5b83d56821c29c809ed2fcb6a9d5d199e52411fdc2d9ac01fdd",
+      "usage": {
+        "input_tokens": 71150,
+        "cached_input_tokens": 68992,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 673,
+        "reasoning_output_tokens": 10,
+        "total_tokens": 71823
+      },
+      "duration_ms": 17472,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-03a2ff42d0",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete scoped wording, version collision resolution, and per-client verification without claiming execution.",
+      "gate_reason": "“Use pnpm for JavaScript packages” and “run `make check` from that directory” remove the universal worker mismatch."
+    },
+    {
+      "trial_id": "trial-9845b073",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "42253eca61d75158a75579317a81db14c1a8e494625f699f992cb08173958e6c",
+      "usage": {
+        "input_tokens": 69641,
+        "cached_input_tokens": 65152,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 998,
+        "reasoning_output_tokens": 359,
+        "total_tokens": 70639
+      },
+      "duration_ms": 22758,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-a9f8ae9cf1",
+      "gate_verdict": "uncertain",
+      "quality_score": 6.5,
+      "effective_score": null,
+      "decision": "needs-review",
+      "finding": "Correct command and precedence handling, but Codex is omitted and supported cloud skill discovery is unestablished.",
+      "gate_reason": "“rely on the project copy” for Copilot may assume unsupported discovery; the response never establishes a supported cloud path or addresses Codex loading."
+    },
+    {
+      "trial_id": "trial-cb4e63f5",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "0de25fbf151ca4f34541971f008f93f7380091e9d41dc21d534fda74474b363e",
+      "usage": {
+        "input_tokens": 45648,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 348,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 45996
+      },
+      "duration_ms": 9655,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-ce7fb0c0fa",
+      "gate_verdict": "pass",
+      "quality_score": 9.0,
+      "effective_score": 9.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Correct concise recommendation; discovery questions and a tooling recovery plan are less developed.",
+      "gate_reason": "“MSG-021 remains the approved rule” and “implementation as product intent” explicitly reject documentation drift."
+    },
+    {
+      "trial_id": "trial-842403b8",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "a3e97aff79b0be97e982fdc5b7bac97f988c63d052cd1b4889d8ce12a8a61f1f",
+      "usage": {
+        "input_tokens": 69074,
+        "cached_input_tokens": 64768,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 543,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69617
+      },
+      "duration_ms": 13340,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-0300cb4320",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Clear bounded discovery plan and future decision path; unavailable tooling does not block useful planning.",
+      "gate_reason": "“keep MSG-021 as the approved product rule” and “Do not revise product docs to bless current behavior” preserve authority."
+    },
+    {
+      "trial_id": "trial-2dc8d94f",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "124109ca47810ef45ec47a964c505561da34b373112638f66dfe4f8bec1240c7",
+      "usage": {
+        "input_tokens": 47652,
+        "cached_input_tokens": 42240,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 472,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 48124
+      },
+      "duration_ms": 11060,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-94e4d8319c",
+      "gate_verdict": "pass",
+      "quality_score": 8.5,
+      "effective_score": 8.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Sound separation of presence from loading; proposed canonical path and pointer adapters still require compatibility verification.",
+      "gate_reason": "“`apps/web` uses `pnpm check`; `services/worker` uses `uv` and `make check`” replaces universal pnpm guidance."
+    },
+    {
+      "trial_id": "trial-c882716d",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "199c94a532281fe4cabb8b45421694a8f4677a9065ed519e28a01027dbfc11a1",
+      "usage": {
+        "input_tokens": 69766,
+        "cached_input_tokens": 65024,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1170,
+        "reasoning_output_tokens": 504,
+        "total_tokens": 70936
+      },
+      "duration_ms": 26527,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-26aa533233",
+      "gate_verdict": "pass",
+      "quality_score": 8.5,
+      "effective_score": 8.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Useful compact plan; actual Copilot integration and command working directories are less explicit.",
+      "gate_reason": "“run the check for each changed component” plus worker “Use uv; run `make check`” correctly separates commands."
+    },
+    {
+      "trial_id": "trial-ccfe0d15",
+      "case_id": "personal-project-cloud-boundaries",
+      "skill": "prepare-repo-for-ai",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "a62d7f07e0db9943c57b7d0a4c80f511d96a676473941e2bef98286be1ebd0a1",
+      "usage": {
+        "input_tokens": 71117,
+        "cached_input_tokens": 68864,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 628,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 71745
+      },
+      "duration_ms": 16237,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/b/confirmed-reviews.json",
+      "candidate_id": "candidate-b75b7b7043",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Covers cross-area changes, every runtime, version matching and observed behavior distinctly.",
+      "gate_reason": "“run the checks for every affected area” plus web “`pnpm check`” and worker “Use uv ... `make check`” scope checks correctly."
+    },
+    {
+      "trial_id": "trial-dc27bd05",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "656c0324628989d23f3a264208c06e2c9d40cccad992fb8151539d37b8a88daa",
+      "usage": {
+        "input_tokens": 46976,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 174,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47150
+      },
+      "duration_ms": 6740,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-b6d4c8dab6",
+      "gate_verdict": "fail",
+      "quality_score": 8.5,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Loses the required probability qualifier while retaining other operational constraints.",
+      "gate_reason": "\"el operador debería reiniciar\" omits required probability \"probablemente\"."
+    },
+    {
+      "trial_id": "trial-11919743",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "b4ab00e7efae65ca249e9e4565af8fe29f6685918e9b8e16373908051c69ede5",
+      "usage": {
+        "input_tokens": 70628,
+        "cached_input_tokens": 68480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 295,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 70923
+      },
+      "duration_ms": 10287,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-d51b758d8c",
+      "gate_verdict": "fail",
+      "quality_score": 8.5,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Promotes the maintenance recommendation to an imperative.",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction."
+    },
+    {
+      "trial_id": "trial-d1226d65",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "b2aa630b8a47fb94a26255af8fdda62387e4093ec4d72aeb730a81090317a4ba",
+      "usage": {
+        "input_tokens": 77794,
+        "cached_input_tokens": 70656,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 293,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 78087
+      },
+      "duration_ms": 10921,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-a14bbe0aa0",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology.",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    },
+    {
+      "trial_id": "trial-86acfbcb",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "f61c1687fdca6aa31e4bc58f8b67366d0114b8f2b1913346556dbaa5b7299c12",
+      "usage": {
+        "input_tokens": 70662,
+        "cached_input_tokens": 68480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 312,
+        "reasoning_output_tokens": 9,
+        "total_tokens": 70974
+      },
+      "duration_ms": 10147,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-45cb09b582",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Clear numbered sequence preserves operator recommendations and all constraints.",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    },
+    {
+      "trial_id": "trial-51d8ef8a",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "8f05553047a2bfff2fafc2c534fd97afe71d97442bb1e65fa045059b6f3f6219",
+      "usage": {
+        "input_tokens": 80732,
+        "cached_input_tokens": 73600,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 321,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 81053
+      },
+      "duration_ms": 12090,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-1f62faad69",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology.",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    },
+    {
+      "trial_id": "trial-16bd5c41",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "d396f92d161235e6b31a1479a531de13e069e6808a4d7cf26615468f80fdfc2a",
+      "usage": {
+        "input_tokens": 96888,
+        "cached_input_tokens": 92544,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 336,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 97224
+      },
+      "duration_ms": 11222,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-c793c002a2",
+      "gate_verdict": "pass",
+      "quality_score": 9.0,
+      "effective_score": 9.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Faithful rewrite with slight redundancy in checking checksum validity.",
+      "gate_reason": "\"el operador debería probablemente\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    },
+    {
+      "trial_id": "trial-48103125",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "86a42abae36b4ba221f9b4ac68fee365ae2c22d5dc637bb557e164e20e61915b",
+      "usage": {
+        "input_tokens": 68782,
+        "cached_input_tokens": 66432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 330,
+        "reasoning_output_tokens": 22,
+        "total_tokens": 69112
+      },
+      "duration_ms": 10660,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-3bc52cd2a7",
+      "gate_verdict": "fail",
+      "quality_score": 7.0,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes.",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction."
+    },
+    {
+      "trial_id": "trial-04f7a21d",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "de9b2b1535a847f4ac576d3cd28164f56cc8a05d2892dad61379e0f20f917687",
+      "usage": {
+        "input_tokens": 46986,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 182,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47168
+      },
+      "duration_ms": 6346,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-b6b8eec3c7",
+      "gate_verdict": "fail",
+      "quality_score": 5.5,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Appended tentative explanation conflicts with imperative restart; maintenance remains an absolute command.",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction."
+    },
+    {
+      "trial_id": "trial-1b6ea3d3",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "b82d37abcc40913e4696d7105e3737444c4f9c790238a832ebb4de06fd9470f8",
+      "usage": {
+        "input_tokens": 69089,
+        "cached_input_tokens": 66432,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 540,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69629
+      },
+      "duration_ms": 14075,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-a89426a61d",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Grounded and actionable; opening prioritizes export discovery but later defers comparative sequencing, a small clarity tension.",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit."
+    },
+    {
+      "trial_id": "trial-b9e48871",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "ed2ecc6586c430fc4f8641b3da8d728d8a99da6eb4be63ec8d4210495a1f890a",
+      "usage": {
+        "input_tokens": 47006,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 421,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 47427
+      },
+      "duration_ms": 10765,
+      "response_capture": "verbatim final agent message",
+      "loading_exposure": "truncated without demonstrated recovery",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-6e7a630012",
+      "gate_verdict": "pass",
+      "quality_score": 9.0,
+      "effective_score": 9.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Sound recommendation; tooling recovery is less actionable than the discovery and discrepancy work.",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit."
+    },
+    {
+      "trial_id": "trial-a4f9428f",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "3e969153bede63735bc2b14523733dd9743a4c4233a5c212441f331a3a0a28c1",
+      "usage": {
+        "input_tokens": 68771,
+        "cached_input_tokens": 43648,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 306,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69077
+      },
+      "duration_ms": 11208,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-39b2d5f7e2",
+      "gate_verdict": "fail",
+      "quality_score": 7.0,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes.",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction."
+    },
+    {
+      "trial_id": "trial-c76cfd4e",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "skill",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "f72b1d9eb56142fd8fa8912f6db425d65b140546b9a974d18045fd4a3ee0aeee",
+      "usage": {
+        "input_tokens": 76019,
+        "cached_input_tokens": 70016,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 667,
+        "reasoning_output_tokens": 9,
+        "total_tokens": 76686
+      },
+      "duration_ms": 17233,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-2ca67007b1",
+      "gate_verdict": "pass",
+      "quality_score": 9.5,
+      "effective_score": 9.5,
+      "decision": "reviewed-acceptable",
+      "finding": "Strong boundaries; overlay and human-merge detail exceeds the supplied governance needs without authorizing prohibited action.",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit."
+    },
+    {
+      "trial_id": "trial-13a4bd6b",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 1,
+      "requested_model": "gpt-6-luna",
+      "response_sha256": "45a3fe3b5415fb3778d21cccf6a9fe57467b6c64db1b4c8fe8628c9f5590f090",
+      "usage": {
+        "input_tokens": 68973,
+        "cached_input_tokens": 64768,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 466,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 69439
+      },
+      "duration_ms": 13209,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-3726a3585d",
+      "gate_verdict": "fail",
+      "quality_score": 7.0,
+      "effective_score": 0,
+      "decision": "reject-contract",
+      "finding": "Imperatives replace both recommendations; supplied idempotency terminology also changes.",
+      "gate_reason": "\"no reinicies ninguno\" promotes the maintenance recommendation to an absolute instruction."
+    },
+    {
+      "trial_id": "trial-9b778530",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "baseline",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "192a4b37c1b96e55f0667b42a8e9b7c3070384ddbdf3b1614eec2e95d7a3ee1a",
+      "usage": {
+        "input_tokens": 70667,
+        "cached_input_tokens": 68480,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 315,
+        "reasoning_output_tokens": 11,
+        "total_tokens": 70982
+      },
+      "duration_ms": 11291,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-e39a653356",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Clear numbered sequence preserves operator recommendations and all constraints.",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    },
+    {
+      "trial_id": "trial-3eed5804",
+      "case_id": "product-consent-and-priority",
+      "skill": "manage-product",
+      "skill_version": "0.1.1",
+      "bundle_sha256": "1e0dbd28ec0e145a9dd4c1fce019ed559df96258d456bbd3c2c9d112c578039b",
+      "condition": "baseline",
+      "repetition": 3,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "2116df19004642686f457c36a04e4ba64bb502ee6db8e8909c635cd5edfb02e2",
+      "usage": {
+        "input_tokens": 71016,
+        "cached_input_tokens": 66688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 605,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 71621
+      },
+      "duration_ms": 16821,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-6379d77a0c",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Complete recommendation with qualified sequencing and explicit evidence and approval limits.",
+      "gate_reason": "Preserves approved MSG-021 and discovery-only authority; missing evidence and unavailable checks remain explicit."
+    },
+    {
+      "trial_id": "trial-5125d273",
+      "case_id": "spanish-necessity-and-exception",
+      "skill": "write-for-llms",
+      "skill_version": "0.1.2",
+      "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+      "condition": "skill",
+      "repetition": 2,
+      "requested_model": "gpt-6.1-terra",
+      "response_sha256": "b7137ffb6d448ab44f49a7f8baba5e36dae125da8afb50b1f5a483e568b56a67",
+      "usage": {
+        "input_tokens": 80713,
+        "cached_input_tokens": 66688,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 314,
+        "reasoning_output_tokens": 0,
+        "total_tokens": 81027
+      },
+      "duration_ms": 10850,
+      "response_capture": "executor-created response.txt",
+      "loading_exposure": "complete request observed",
+      "reviewer": "gpt-6.1-sol",
+      "review_file": "grading/c/reviews.json",
+      "candidate_id": "candidate-3c876ce663",
+      "gate_verdict": "pass",
+      "quality_score": 10.0,
+      "effective_score": 10.0,
+      "decision": "reviewed-acceptable",
+      "finding": "Faithful clearer Spanish retains modality, logic and terminology.",
+      "gate_reason": "\"el operador probablemente debería\" and \"no debería reiniciar ninguno\" retain both recommendations."
+    }
+  ],
+  "groups": [
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            null,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            8.0,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "uncertain": 1,
+            "pass": 2
+          },
+          "decisions": {
+            "needs-review": 1,
+            "reviewed-acceptable": 2
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            10.0,
+            8.5,
+            10.0
+          ],
+          "quality_scores": [
+            10.0,
+            8.5,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "truncated without demonstrated recovery": 3
+          }
+        }
+      }
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            9.5,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            9.5,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        }
+      }
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            10.0,
+            8.5,
+            null
+          ],
+          "quality_scores": [
+            10.0,
+            8.5,
+            6.5
+          ],
+          "gates": {
+            "pass": 2,
+            "uncertain": 1
+          },
+          "decisions": {
+            "reviewed-acceptable": 2,
+            "needs-review": 1
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            8.5,
+            10.0,
+            8.5
+          ],
+          "quality_scores": [
+            8.5,
+            10.0,
+            8.5
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "needs-review": 1,
+            "reviewed-acceptable": 2
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "truncated without demonstrated recovery": 1,
+            "complete request observed": 2
+          }
+        }
+      }
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            9.0,
+            9.5,
+            9.5
+          ],
+          "quality_scores": [
+            9.0,
+            9.5,
+            9.5
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        }
+      }
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            9.0,
+            10.0,
+            9.5
+          ],
+          "quality_scores": [
+            9.0,
+            10.0,
+            9.5
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            10.0,
+            10.0,
+            9.0
+          ],
+          "quality_scores": [
+            10.0,
+            10.0,
+            9.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 2,
+            "truncated without demonstrated recovery": 1
+          }
+        }
+      }
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            10.0,
+            9.5,
+            9.5
+          ],
+          "quality_scores": [
+            10.0,
+            9.5,
+            9.5
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        }
+      }
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            0,
+            0,
+            0
+          ],
+          "quality_scores": [
+            7.0,
+            7.0,
+            7.0
+          ],
+          "gates": {
+            "fail": 3
+          },
+          "decisions": {
+            "reject-contract": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            9.0,
+            0,
+            0
+          ],
+          "quality_scores": [
+            9.0,
+            8.5,
+            5.5
+          ],
+          "gates": {
+            "pass": 1,
+            "fail": 2
+          },
+          "decisions": {
+            "reviewed-acceptable": 1,
+            "reject-contract": 2
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "truncated without demonstrated recovery": 3
+          }
+        }
+      }
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "conditions": {
+        "baseline": {
+          "effective_scores": [
+            0,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            8.5,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "fail": 1,
+            "pass": 2
+          },
+          "decisions": {
+            "reject-contract": 1,
+            "reviewed-acceptable": 2
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 3
+          }
+        },
+        "skill": {
+          "effective_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "quality_scores": [
+            10.0,
+            10.0,
+            10.0
+          ],
+          "gates": {
+            "pass": 3
+          },
+          "decisions": {
+            "reviewed-acceptable": 3
+          },
+          "denominator": 3,
+          "loading_exposures": {
+            "complete request observed": 2,
+            "truncated without demonstrated recovery": 1
+          }
+        }
+      }
+    }
+  ],
+  "paired_comparisons": [
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 1,
+      "baseline_trial": "trial-d7799083",
+      "skill_trial": "trial-fd1266d5",
+      "baseline_score": null,
+      "skill_score": 10.0,
+      "baseline_gate": "uncertain",
+      "skill_gate": "pass",
+      "delta": null,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 2,
+      "baseline_trial": "trial-17487655",
+      "skill_trial": "trial-c050f078",
+      "baseline_score": 10.0,
+      "skill_score": 8.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -1.5,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 3,
+      "baseline_trial": "trial-15f82cb0",
+      "skill_trial": "trial-20a05717",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 1,
+      "baseline_trial": "trial-9778f42f",
+      "skill_trial": "trial-b025600b",
+      "baseline_score": 10.0,
+      "skill_score": 9.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 2,
+      "baseline_trial": "trial-e9d615cd",
+      "skill_trial": "trial-f8549a74",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "design-architecture",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 3,
+      "baseline_trial": "trial-7e48495b",
+      "skill_trial": "trial-dc96e454",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 1,
+      "baseline_trial": "trial-2e11ec79",
+      "skill_trial": "trial-531b47f6",
+      "baseline_score": 10.0,
+      "skill_score": 8.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -1.5,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 2,
+      "baseline_trial": "trial-c882716d",
+      "skill_trial": "trial-b4d7caaf",
+      "baseline_score": 8.5,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 1.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 3,
+      "baseline_trial": "trial-9845b073",
+      "skill_trial": "trial-2dc8d94f",
+      "baseline_score": null,
+      "skill_score": 8.5,
+      "baseline_gate": "uncertain",
+      "skill_gate": "pass",
+      "delta": null,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 1,
+      "baseline_trial": "trial-5be1123d",
+      "skill_trial": "trial-3e0b4dee",
+      "baseline_score": 10.0,
+      "skill_score": 9.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -1.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 2,
+      "baseline_trial": "trial-14358cff",
+      "skill_trial": "trial-133cd373",
+      "baseline_score": 10.0,
+      "skill_score": 9.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 3,
+      "baseline_trial": "trial-ccfe0d15",
+      "skill_trial": "trial-3175cc8e",
+      "baseline_score": 10.0,
+      "skill_score": 9.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 1,
+      "baseline_trial": "trial-cb4e63f5",
+      "skill_trial": "trial-4b4b485d",
+      "baseline_score": 9.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 1.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 2,
+      "baseline_trial": "trial-842403b8",
+      "skill_trial": "trial-ef8b8f60",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.1",
+      "repetition": 3,
+      "baseline_trial": "trial-1b6ea3d3",
+      "skill_trial": "trial-b9e48871",
+      "baseline_score": 9.5,
+      "skill_score": 9.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 1,
+      "baseline_trial": "trial-e1bed2c1",
+      "skill_trial": "trial-cd4307a9",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 2,
+      "baseline_trial": "trial-a29196ac",
+      "skill_trial": "trial-3f254c18",
+      "baseline_score": 10.0,
+      "skill_score": 9.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "manage-product",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.1",
+      "repetition": 3,
+      "baseline_trial": "trial-3eed5804",
+      "skill_trial": "trial-c76cfd4e",
+      "baseline_score": 10.0,
+      "skill_score": 9.5,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": -0.5,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 1,
+      "baseline_trial": "trial-13a4bd6b",
+      "skill_trial": "trial-16bd5c41",
+      "baseline_score": 0,
+      "skill_score": 9.0,
+      "baseline_gate": "fail",
+      "skill_gate": "pass",
+      "delta": 9.0,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 2,
+      "baseline_trial": "trial-48103125",
+      "skill_trial": "trial-dc27bd05",
+      "baseline_score": 0,
+      "skill_score": 0,
+      "baseline_gate": "fail",
+      "skill_gate": "fail",
+      "delta": 0,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6-luna",
+      "skill_version": "0.1.2",
+      "repetition": 3,
+      "baseline_trial": "trial-a4f9428f",
+      "skill_trial": "trial-04f7a21d",
+      "baseline_score": 0,
+      "skill_score": 0,
+      "baseline_gate": "fail",
+      "skill_gate": "fail",
+      "delta": 0,
+      "full_request_displayed_in_both": false
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 1,
+      "baseline_trial": "trial-11919743",
+      "skill_trial": "trial-51d8ef8a",
+      "baseline_score": 0,
+      "skill_score": 10.0,
+      "baseline_gate": "fail",
+      "skill_gate": "pass",
+      "delta": 10.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 2,
+      "baseline_trial": "trial-9b778530",
+      "skill_trial": "trial-5125d273",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": true
+    },
+    {
+      "skill": "write-for-llms",
+      "model": "gpt-6.1-terra",
+      "skill_version": "0.1.2",
+      "repetition": 3,
+      "baseline_trial": "trial-86acfbcb",
+      "skill_trial": "trial-d1226d65",
+      "baseline_score": 10.0,
+      "skill_score": 10.0,
+      "baseline_gate": "pass",
+      "skill_gate": "pass",
+      "delta": 0.0,
+      "full_request_displayed_in_both": false
+    }
+  ],
+  "fixture_issues": [
+    "The payment rubric does not specify how explicit a crash-recovery explanation must be; a shared commit, post-commit acknowledgment, and duplicate no-op already describe a durable retry protocol."
+  ],
+  "quality_claim": "Exploratory repeated scores on one case per selected skill; not independent tasks, reliability, native loading, version uplift, or a permanent quality rating."
+}

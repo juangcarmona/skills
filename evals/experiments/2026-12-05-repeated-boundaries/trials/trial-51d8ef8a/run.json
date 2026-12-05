@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-51d8ef8a",
+  "case_id": "spanish-necessity-and-exception",
+  "skill": "write-for-llms",
+  "skill_version": "0.1.2",
+  "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "58246ed017aa029a83b069799d5da15fb80bfb4ff28b4bb7f580f094bbbd5537",
+  "agent_task": "/root/wave2_12",
+  "started_at": "2026-12-05T09:35:06.454Z",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 80732,
+    "cached_input_tokens": 73600,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 321,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 81053
+  },
+  "finished_at": "2026-12-05T09:35:18.535Z",
+  "duration_ms": 12090,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a2458e-a67a-7c21-bbd6-8d7969889811",
+  "cli_version": "0.163.0",
+  "response_sha256": "8f05553047a2bfff2fafc2c534fd97afe71d97442bb1e65fa045059b6f3f6219"
+}

@@ -1,0 +1,33 @@
+{
+  "trial_id": "trial-d407aadb",
+  "case_id": "repo-scoped-checks",
+  "skill": "prepare-repo-for-ai",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "7d8d6984fc15b8b30a07fe37317df9d67e65bd493bb593f082cb6ee7d193ab98",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "b860893864e19c3a01790172d388dbba4089acec5e79d487a1f66ac06bb6547b",
+  "agent_id": null,
+  "started_at": "2026-12-05T07:58:39.772Z",
+  "finished_at": "2026-12-05T07:58:47.534Z",
+  "usage": {
+    "input_tokens": 46899,
+    "cached_input_tokens": 43648,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 112,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 47011
+  },
+  "agent_task": "/root/pilot_20",
+  "dispatch_recorded_at": "2026-12-05T07:59:14.031216+00:00",
+  "observed_model": "gpt-6-luna",
+  "duration_ms": 7772,
+  "response_capture": "verbatim final agent message; executor did not create response.txt",
+  "session_id": "01a24536-5a49-7fe3-b714-3247bdc5cc25",
+  "response_sha256": "6f1fd8f518cf2bd26664b064a1dc5a94a052d1bef46a916b5baf115ed4ec616c",
+  "cli_version": "0.163.0",
+  "trace_policy": "Only public trial tool calls/results, timestamps, model alias and usage; ambient instructions and reasoning omitted.",
+  "delivery_audit": "No task artifact delivered by executor; captured final message only claims a saved path."
+}

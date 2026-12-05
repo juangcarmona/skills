@@ -1,5 +1,9 @@
 # Evaluating write-for-llms
 
+This guide covers `write-for-llms`. For the product and engineering skills, see the [engineering evaluation guide](engineering/README.md). Their tasks and judgments use a separate harness because design quality is not a literal-preservation check.
+
+Publish actual runs under [experiment records](experiments/README.md) and index reviewed results in the [skill evaluation history](history.md). Keep this public regression corpus distinct from fresh evaluation cases, and preserve prompts, outputs, available traces, reviews, and limitations for each version.
+
 Controlled technical language is the writing method. Semantic fidelity is the hard quality gate. Clarity and interpretability are the intended benefits. Assess writing improvement and fidelity separately: a shorter semantic failure is still a failure, while an unchanged unnecessarily complex source fails its writing goal. An unchanged precise source can be acceptable.
 
 The corpus contains 42 original synthetic cases, including all 18 v0.1.0 cases and four Spanish cases with English technical terms. Each has a task, source, curated example, invariant checks, review questions, and negative controls. New fields identify `language`, `text_type`, `writing_goal`, and `writing_checks`. `writing_goal` is `improve` for identified avoidable complexity, `retain` for text that needs no forced transformation, or `review` for an assessment task. Examples are illustrative targets, not required wording.

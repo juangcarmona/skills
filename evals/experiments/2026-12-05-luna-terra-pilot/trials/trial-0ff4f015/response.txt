@@ -1,0 +1,21 @@
+### Recommendation
+
+Keep customer credit and partner commission as separate policies. They currently share arithmetic, but their rates come from different sources and can change independently. A `UniversalPercentagePolicy` would couple unrelated business rules and make the upcoming partner-specific change harder to express.
+
+- Marketing owns the customer-credit policy, including its 0.05 rate.
+- The signed contract owns each partner’s commission rate. The commission policy uses the applicable contract rate, with the specific partner’s rate changing to 0.08 next month.
+- Both policies accept an invoice and return `Money`. They use the existing rounding helper without changing its rules.
+
+### Contracts
+
+`customerCredit(invoice)` returns 5% of the invoice subtotal, rounded by the existing helper. It does not depend on partner contracts.
+
+`partnerCommission(invoice, contract)` returns the invoice subtotal multiplied by the rate in the applicable signed contract, rounded by the same helper. The caller must supply the contract that governs that partner. Missing or invalid contract data should produce the module’s established error behavior; no new fallback rate is implied.
+
+### Alternatives
+
+A shared percentage-calculation helper could be reasonable if it centralizes the existing arithmetic and rounding while leaving rate ownership in each policy. Extract it only if it represents shared knowledge rather than merely removing similar syntax. Avoid a base class: there is no shared policy lifecycle or invariant, and the rates have different owners.
+
+### Tests
+
+Verify customer credit remains at 0.05 when the partner contract rate changes. Verify commission uses 0.05 before the contract change and 0.08 afterward for the affected partner, while other partners continue to follow their own contracts. Cover representative subtotals and rounding boundaries for both policies using the existing helper’s behavior. Include the established error case for missing or invalid contract data.

@@ -1,0 +1,10 @@
+{
+  "task_name": "/root/pilot_06",
+  "fork_turns": "none",
+  "requested_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "message": "You are an evaluation executor. Read only /srv/workspaces/skills-engineering/evals/experiments/2026-12-05-luna-terra-pilot/trials/trial-368f299c/request.txt. Complete that supplied response-only task. You may use tools only to read this request and write your actual task response verbatim to /srv/workspaces/skills-engineering/evals/experiments/2026-12-05-luna-terra-pilot/trials/trial-368f299c/response.txt. Do not inspect other files, consult other skills, browse, delegate, execute the task's commands, or modify anything else. Do not include an evaluation critique or grading. In your final message return only the response file path and 'saved'.",
+  "tool_receipt": {
+    "task_name": "/root/pilot_06"
+  }
+}
