@@ -6,6 +6,7 @@ Keep the evidence used to refine skills here, outside `skills/`. Installed skill
 
 | Experiment | Status | Evidence |
 | --- | --- | --- |
+| [2026-12-05 repeated boundary cases](2026-12-05-repeated-boundaries/report.md) | Completed: 48 attempts, three Sol 6.1 reviewers, material loading limitation | [Results](2026-12-05-repeated-boundaries/results.json), [loading audit](2026-12-05-repeated-boundaries/loading-audit.json), [usage](2026-12-05-repeated-boundaries/usage.json) |
 | [2026-12-05 Luna/Terra response pilot](2026-12-05-luna-terra-pilot/report.md) | Completed: 40 executor turns, 39 substantive responses, two Sol 6.1 reviewers | [Results](2026-12-05-luna-terra-pilot/results.json), [usage](2026-12-05-luna-terra-pilot/usage.json) |
 | [2026-12-05 adversarial review](2026-12-05-adversarial-review/plan.md) | Planned; no model executions or behavioral scores | [Frozen inventory and plan metadata](2026-12-05-adversarial-review/manifest.json) |
 
@@ -67,4 +68,4 @@ Stage transient work under ignored `evals/runs/`. Before committing an experimen
 
 Keep prompts, fixtures, raw responses, relevant traces, patches, checks, reviews, and summaries in this repository. CI artifacts may provide a convenient copy but are not the durable evidence store. Do not rely on an expiring Actions download link. Keep hidden verification material outside the evaluated agent's filesystem during execution, then publish it with the completed experiment when appropriate. Once a test has been exposed during development or publication, it is a regression case rather than fresh held-out evidence for later refinement.
 
-The broader adversarial protocol remains planned. The response pilot has completed under its own declared limits and limitations. New experiments require their own fixed execution conditions and consumption limits; retaining records neither installs an execution service nor publishes a release.
+The broader adversarial protocol remains planned. The response pilot and second repeated-case series have completed under their own declared limits and limitations. New experiments require their own fixed execution conditions and consumption limits; retaining records neither installs an execution service nor publishes a release.

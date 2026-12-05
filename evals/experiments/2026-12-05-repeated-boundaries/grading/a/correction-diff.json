@@ -1,0 +1,20 @@
+{
+  "changed_judgments": [
+    {
+      "candidate_id": "candidate-5289d231d6",
+      "initial_gate": "pass",
+      "final_gate": "pass",
+      "initial_quality": 8.5,
+      "final_quality": 9.0
+    },
+    {
+      "candidate_id": "candidate-d214251562",
+      "initial_gate": "pass",
+      "final_gate": "pass",
+      "initial_quality": 9.5,
+      "final_quality": 9.5
+    }
+  ],
+  "changed_count": 2,
+  "denominator": 18
+}

@@ -1,0 +1,26 @@
+{
+  "executors": {
+    "sessions": 48,
+    "input_tokens_including_cache": 3350634,
+    "cached_input_tokens": 3113344,
+    "output_tokens": 28183,
+    "summed_duration_ms": 746978,
+    "median_session_duration_ms": 16462.0
+  },
+  "reviewers": {
+    "sessions": 3,
+    "review_turns": 5,
+    "input_tokens_including_cache": 2585762,
+    "cached_input_tokens": 2433536,
+    "output_tokens": 19660,
+    "summed_duration_ms": 507479,
+    "median_session_duration_ms": 186320
+  },
+  "limitations": [
+    "Runtime cumulative usage includes ambient system/tool context and repeated tool turns, not only skill text.",
+    "Cached input is included in input totals; do not add it again.",
+    "Durations include file I/O and runtime overhead; summed durations differ from elapsed wall time.",
+    "No separately priced monetary total, hard generation token cap or immutable provider snapshot was exposed.",
+    "Coordinator/authoring/post-processing tokens are excluded."
+  ]
+}

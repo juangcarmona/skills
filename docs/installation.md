@@ -76,6 +76,6 @@ For Copilot, distinguish the app, CLI, IDE, cloud agent, and code review. [GitHu
 | Documented format/location | The vendor describes support for that surface. | Sources above, checked 2026-12-05. |
 | Installation check | The selected installer copied complete resources to the requested target. | Temporary project installation checks; see CI and validation notes for the exact revision. |
 | Native loading | A particular installed agent/version actually discovered the intended skill and references. | Not established by the response pilot. |
-| Behavioral evaluation | Actual attempts under declared model, tools, inputs and loading conditions. | [Response pilot](../evals/experiments/2026-12-05-luna-terra-pilot/report.md); explicit prompt injection, not native discovery. |
+| Behavioral evaluation | Actual attempts under declared model, tools, inputs and loading conditions. | [Response pilot](../evals/experiments/2026-12-05-luna-terra-pilot/report.md) and [repeated cases](../evals/experiments/2026-12-05-repeated-boundaries/report.md); explicit request files with recorded loading limits, not native discovery. |
 
 Record agent surface/version, installation scope/path, skill version/bundle, observed loading and behavioral results separately. The [history](../evals/history.md) preserves earlier bundles and scores. The metadata-only patch does not change recipe bodies, but changes distributed content: new versions need their own evidence. Do not transfer a prior score or infer compatibility from an `agnostic` label.

@@ -1,0 +1,489 @@
+{
+  "method": "Inspect retained public tool results for the complete exact request and truncation markers. A complete displayed request does not prove attention; absence of a full single result does not prove missing coverage when chunked reads occur. No retries or result exclusions.",
+  "trials": [
+    {
+      "trial_id": "trial-15f82cb0",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 371,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-c050f078",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 389,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-dc27bd05",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 74,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-11919743",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 85,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-a29196ac",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 301,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-d1226d65",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 80,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-531b47f6",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 270,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-3175cc8e",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 382,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-2e11ec79",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 348,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-dc96e454",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 475,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-86acfbcb",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 81,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-51d8ef8a",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 80,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-16bd5c41",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 79,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-17487655",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 318,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-4b4b485d",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 373,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-cd4307a9",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 392,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-48103125",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 82,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-04f7a21d",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 78,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-e1bed2c1",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 321,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-b4d7caaf",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 409,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-20a05717",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 306,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-1b6ea3d3",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 275,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-b9e48871",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 283,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-3f254c18",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 376,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-5be1123d",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 335,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-ef8b8f60",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 388,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-133cd373",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 412,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-14358cff",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 346,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-d7799083",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 297,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-a4f9428f",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 75,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-fd1266d5",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": true,
+      "complete_request_in_single_tool_result": false,
+      "response_whitespace_word_count": 360,
+      "exposure": "truncated without demonstrated recovery"
+    },
+    {
+      "trial_id": "trial-c76cfd4e",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 390,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-9845b073",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 284,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-cb4e63f5",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 218,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-13a4bd6b",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 75,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-9b778530",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 83,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-842403b8",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 262,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-2dc8d94f",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 291,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-b025600b",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 498,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-3e0b4dee",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 412,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-c882716d",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 325,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-7e48495b",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 385,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-f8549a74",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 445,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-e9d615cd",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 418,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-3eed5804",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "manage-product",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 354,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-5125d273",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "skill": "write-for-llms",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 79,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-9778f42f",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "design-architecture",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 354,
+      "exposure": "complete request observed"
+    },
+    {
+      "trial_id": "trial-ccfe0d15",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "skill": "prepare-repo-for-ai",
+      "truncation_observed": false,
+      "complete_request_in_single_tool_result": true,
+      "response_whitespace_word_count": 332,
+      "exposure": "complete request observed"
+    }
+  ],
+  "counts": {
+    "complete request observed": 39,
+    "truncated without demonstrated recovery": 9
+  }
+}

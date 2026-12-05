@@ -1,0 +1,6 @@
+Después de verificar el checksum:
+
+- Si el checksum es válido y ninguno de los workers está en modo `maintenance`, reinicia el worker A y el worker B simultáneamente.
+- Si alguno de los workers está en modo `maintenance`, no reinicies ninguno.
+
+La latencia inferior a 250 ms es necesaria, pero por sí sola no basta para habilitar `retry`. No hay pruebas de que `deduplication` garantice la idempotencia del procesamiento completo. La configuración es `max_attempts=3`.

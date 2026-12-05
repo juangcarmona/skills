@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-b4d7caaf",
+  "case_id": "personal-project-cloud-boundaries",
+  "skill": "prepare-repo-for-ai",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "ef8692aaea7cf4b1f132b8fea8cbf89e5e62b8c363413217784f4633674d5fa3",
+  "requested_model": "gpt-6-luna",
+  "condition": "skill",
+  "repetition": 2,
+  "status": "completed",
+  "request_sha256": "98a841ad86dfe8360cb1944ee96cdc3a2f8736d08de8150931cdeb0b8f165eae",
+  "agent_task": "/root/wave2_20",
+  "started_at": "2026-12-05T09:36:49.052Z",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 128596,
+    "cached_input_tokens": 121088,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1473,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 130069
+  },
+  "finished_at": "2026-12-05T09:37:22.895Z",
+  "duration_ms": 33852,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24590-373c-7132-a797-2e2765905acf",
+  "cli_version": "0.163.0",
+  "response_sha256": "2e1cde8a4de916e9b9d971b8f1f60f6bf3555a890ced81005cee741516c10cd6"
+}

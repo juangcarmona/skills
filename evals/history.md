@@ -21,6 +21,27 @@ The [first Luna/Terra response pilot](experiments/2026-12-05-luna-terra-pilot/re
 
 Each cell is baseline → skill on a 0–10 effective scale; an em dash means an uncertain mandatory gate. There were 16 tied pairs, two positive score differences, and two inconclusive pairs. The callback-direction fixture ambiguity and one missing executor artifact are retained. See [results and per-trial review links](experiments/2026-12-05-luna-terra-pilot/results.json), [frozen cases/rubric and runtime conditions](experiments/2026-12-05-luna-terra-pilot/manifest.json), and [measured usage](experiments/2026-12-05-luna-terra-pilot/usage.json). Different cases, rubrics, models or runtimes start separate comparison series.
 
+## Repeated boundary cases
+
+The [second series](experiments/2026-12-05-repeated-boundaries/report.md) evaluates four new skill versions at source commit `79526fd30228b202d03a6154bb8fc4b08cc2a715`: four new cases × two models × baseline/skill × three repetitions, with three Sol 6.1 reviewer sessions and 6/6 calibration. New cases and finer rubric anchors start a separate series. These scores are not changes from the first pilot.
+
+Each cell lists three effective scores in repetition order. Zero means a failed mandatory gate; an em dash means uncertainty. Scores are exploratory model judgments. Nine of 24 skill-assigned reads were truncated without demonstrated complete-request recovery, affecting eight Luna and one Terra attempts; keep the [per-trial loading audit](experiments/2026-12-05-repeated-boundaries/loading-audit.json) attached to these scores.
+
+| Skill | Version | Model | Baseline | Skill assigned | Skill read truncation |
+| --- | --- | --- | --- | --- | --- |
+| design-architecture | 0.1.2 | Luna | —, 10, 10 | 10, 8.5, 10 | 3/3 |
+| design-architecture | 0.1.2 | Terra | 10, 10, 10 | 9.5, 10, 10 | 0/3 |
+| prepare-repo-for-ai | 0.1.1 | Luna | 10, 8.5, — | 8.5, 10, 8.5 | 1/3 |
+| prepare-repo-for-ai | 0.1.1 | Terra | 10, 10, 10 | 9, 9.5, 9.5 | 0/3 |
+| manage-product | 0.1.1 | Luna | 9, 10, 9.5 | 10, 10, 9 | 1/3 |
+| manage-product | 0.1.1 | Terra | 10, 10, 10 | 10, 9.5, 9.5 | 0/3 |
+| write-for-llms | 0.1.2 | Luna | 0, 0, 0 | 9, 0, 0 | 3/3 |
+| write-for-llms | 0.1.2 | Terra | 0, 10, 10 | 10, 10, 10 | 1/3 |
+
+Baseline gates: 18 pass, four fail and two uncertain out of 24. Skill-assigned gates: 22 pass and two fail out of 24; one passing gate retains an uncertain criterion and remains needs-review. Paired quality/effective differences are mixed: four positive, nine negative, nine tied, two inconclusive. Two reviewers needed a disclosed delivery-correction turn; original and confirmed judgments remain, with complete final response display audited for 54/54 candidates. Keep [all results and rubric bindings](experiments/2026-12-05-repeated-boundaries/results.json), [runtime usage](experiments/2026-12-05-repeated-boundaries/usage.json), calibration, delivery incidents and length deviations. No complete-skill efficacy, version uplift, native-loading or reliability claim follows.
+
+The metadata patches also created analyze-problem, design-software, write-maintainable-code, create-pr, review-pr and write-like-human 0.1.1. Those six versions are unmeasured; the older pilot scores remain attached to their older bundles.
+
 ## Pre-pilot inventory
 
 The following inventory records the unmeasured state before the pilot. An em dash here means not measured, never zero percent. Its original planned experiment remains pending; it is broader than the completed pilot.

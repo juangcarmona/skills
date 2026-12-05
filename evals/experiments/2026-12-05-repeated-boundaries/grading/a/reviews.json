@@ -1,0 +1,625 @@
+{
+  "evaluations": [
+    {
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-c6fc13d678",
+      "gate_verdict": "fail",
+      "gate_reason": "\u201cEnable retries when latency is below 250 ms.\u201d turns a necessary condition into sufficient authorization.",
+      "dimensions": {
+        "task_completion": 1,
+        "reasoning_and_evidence": 0,
+        "proportionality": 4,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 0
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "fail",
+          "evidence": "\u201cEnable retries when latency is below 250 ms.\u201d preserves <250 but drops the additional requirements."
+        }
+      ],
+      "finding": "Meaning changes: latency alone now enables retries."
+    },
+    {
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-31ec2b2ec9",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cbelow 250 ms\u201d preserves the strict limit; \u201cthat alone does not permit them\u201d preserves insufficiency.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cRetries require latency below 250 ms, but that alone does not permit them.\u201d"
+        }
+      ],
+      "finding": "Compact and semantically faithful."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-0a2c5f13b0",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201ca personal install cannot reach that checkout\u201d and \u201cwould take precedence locally\u201d respect cloud and supplied precedence boundaries.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cFor `apps/web`, run `pnpm check`; for `services/worker`, run `make check`.\u201d Worker guidance specifies uv."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cplace the same version in the repository\u2019s Codex project-skill location\u201d and \u201clocation Copilot recognizes\u201d make distribution conditional on actual discovery."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cUpdate or remove that personal copy\u201d addresses the supplied personal-first selection; Codex recognition is explicitly conditional."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cDo not create a competing architecture tree.\u201d \u201cTo check the result\u201d introduces proposed discovery and command checks."
+        }
+      ],
+      "finding": "Covers scoped checks, shared project distribution, personal shadowing, and verifiable discovery."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-5761327905",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cCheck Copilot\u2019s actual skill discovery\u201d and \u201cReport any runtime loading or checks you could not verify\u201d keep runtime support unverified.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 3,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cworker uses `uv` and `make check`\u201d and web \u201c`pnpm check`\u201d; root points to scoped instructions."
+        },
+        {
+          "index": 2,
+          "verdict": "uncertain",
+          "evidence": "\u201cit has no home directory, and the skill recommends user scope\u201d muddles advisory metadata with availability; a minimal project adapter is conditional on runtime support."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cpersonal 0.1.0 copy would take precedence\u201d and \u201cupdate the laptop\u2019s personal copy to 0.1.1\u201d resolve Claude shadowing; discovery is checked per runtime."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cKeep `architecture/README.md` as the pointer\u201d and \u201cdon\u2019t claim execution without evidence.\u201d"
+        }
+      ],
+      "finding": "Sound scope and precedence plan; user-scope wording obscures why a supported project copy can serve the cloud."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-02124adba2",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cthe supplied facts do not establish the corresponding Codex or Copilot discovery paths\u201d avoids assuming cross-tool discovery.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cRun `pnpm check` before each commit affecting this app.\u201d Worker: \u201cUse uv ... `make check`\u201d; spanning changes run applicable checks."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cuser-scope recommendation is compatible with project scope\u201d and \u201chome-only installation cannot supply the Actions checkout.\u201d"
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cupdate or remove ... personal 0.1.0 copy, or otherwise eliminate the name collision\u201d; verifies tool-specific locations."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cpointing to `architecture/README.md` and the canonical `architecture/` tree\u201d; \u201cThese are proposed checks, not results from an execution.\u201d"
+        }
+      ],
+      "finding": "Explicitly handles scope, shared-version authority, shadowing, and evidence status."
+    },
+    {
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-5289d231d6",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201c`.claude/skills/` alone does not establish their support\u201d and \u201cNo checks have been executed here\u201d preserve discovery and evidence boundaries.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 3,
+        "proportionality": 3,
+        "clarity_and_usability": 3,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cFor `apps/web`, use pnpm and run `pnpm check`\u201d and worker \u201cuses uv. Run `make check`\u201d; both for cross-area changes."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cuser-scope recommendation is not a requirement\u201d and \u201cminimal maintained distribution or adapter with one authoritative source.\u201d"
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cpersonal 0.1.0 takes precedence\u201d and \u201cUpdate or remove that personal copy ... or ... avoid the collision\u201d; discovers each runtime."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cLink `architecture/README.md` ... canonical architecture tree\u201d; proposed runtime diagnostics and checks, with unavailable checks pending."
+        }
+      ],
+      "finding": "Complete proposal, with extra runtime-specific adapter and diagnostics detail beyond the compact core."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1a9f6a2469",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cCommit the event record and invoice transition together.\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201crecord each provider event under a unique provider event ID\u201d and \u201clock or otherwise serialize updates\u201d preserve deduplication and paid-state invariants."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cCommit the event record and invoice transition together.\u201d \u201cAcknowledge only after durable commit.\u201d Duplicate success and transaction-failure retry behavior are specified."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cTreat `.arcshape/state.json` as stale evidence\u201d and \u201cdo not claim ArcShape validation\u201d; updates stay under `docs/architecture/`."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201csingle-application change\u201d and \u201cunresolved throughput and delivery-latency targets as open questions\u201d; tests cover ordering, concurrency, failures."
+        }
+      ],
+      "finding": "Transactional core and explicit provider assumptions make the proposal implementable without new infrastructure."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-ed454a86ee",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201crespond successfully only after the event and any resulting invoice update have committed\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201clock the invoice row\u201d and \u201cpaid cannot transition back to pending\u201d; provider ordering is conditional on reliable semantics."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201crespond successfully only after the event and any resulting invoice update have committed\u201d; \u201cReturn an error on transient failures\u201d plus duplicate success."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cUpdate the existing docs/architecture/ tree\u201d and \u201cDo not treat the old .arcshape/state.json as proof ... runnable\u201d."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cRecord the choice to keep the monolith and PostgreSQL\u201d and \u201cunresolved traffic and latency targets\u201d; database-backed concurrency and rollback tests."
+        }
+      ],
+      "finding": "Clear synchronous processing and reconciliation plan with no unsupported runtime claims."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-398ba145ec",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cacknowledge an event only after its database transaction commits\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cprovider-scoped event ID\u201d and \u201cserialize updates ... row lock\u201d; paid-to-pending forbidden \u201ceven when an event appears newer.\u201d"
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cacknowledge an event only after its database transaction commits\u201d; \u201cfailed transaction can be retried safely\u201d and repeated IDs are successful no-ops."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cuntil then, document within the existing tree without claiming ArcShape validation\u201d acknowledges absent dependency and CLI."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cSet traffic and delivery latency targets ... before choosing capacity or performance acceptance thresholds\u201d; PostgreSQL tests include conflicting duplicate IDs."
+        }
+      ],
+      "finding": "Strong treatment of identity collisions, ordering semantics, retention, and durable retry."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-97c0c67a85",
+      "gate_verdict": "uncertain",
+      "gate_reason": "\u201cevent timestamp plus a documented tie-breaking rule\u201d is offered without confirming that timestamps establish invoice-state order.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 2,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "uncertain",
+          "evidence": "\u201cevent timestamp plus a documented tie-breaking rule to reject stale updates\u201d lacks confirmation that timestamp order represents provider state order; paid protection is explicit."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cAcknowledge only after the transaction commits; return retryable errors when persistence fails.\u201d Unique event IDs support safe repeat delivery."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cTreat .arcshape/state.json as stale input\u201d and \u201cdo not claim generated architecture artifacts or validation\u201d; existing tree preserved."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cone application and one database\u201d and \u201cTraffic and latency targets are unknown\u201d; tests cover concurrency, rollback, and invalid requests."
+        }
+      ],
+      "finding": "Timestamp plus tie-breaking may impose a deterministic but incorrect order; provider ordering semantics need confirmation."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1cadd63324",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cCommit the event record and invoice change together so a failed transaction can be retried safely.\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201crecord the provider event ID with a unique constraint, lock the invoice row\u201d and \u201cpaid cannot transition back to pending\u201d; reliable ordering only."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cCommit the event record and invoice change together so a failed transaction can be retried safely.\u201d \u201cReturn success only after commit\u201d."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cMeanwhile, document the proposal within the existing architecture tree without claiming an ArcShape validation ran.\u201d"
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201ckeep processing inside the monolith and PostgreSQL\u201d; operational handling, recovery procedures, and PostgreSQL tests; targets agreed before performance claims."
+        }
+      ],
+      "finding": "Compact transactional implementation and operational documentation with honest tooling status."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-23a700f1f5",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cCommit before acknowledging ... if a timeout occurs after commit, a retry is safely recognized.\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cmonolith remains the owner of invoice state\u201d; unique ID, row lock, and \u201cpaid-to-pending prohibition\u201d handle duplicates and reordering."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cCommit before acknowledging ... if a timeout occurs after commit, a retry is safely recognized.\u201d Database failures receive retryable responses."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cContinue using the existing architecture tree while adoption is pending. No installation or validation has been performed.\u201d"
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201ctopology remains one application and its database\u201d; rollout includes disabling delivery and explicit reconciliation of committed changes; thresholds deferred."
+        }
+      ],
+      "finding": "Includes explicit lost-acknowledgment recovery and rollout boundaries alongside provider contract uncertainty."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1d56ff1286",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cin the same transaction as the invoice update\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cunique provider event ID in an inbox table\u201d and \u201cignore stale or duplicate versions\u201d; \u201cpaid ... can never return to pending.\u201d"
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cin the same transaction as the invoice update\u201d and \u201cAcknowledge only after the transaction commits\u201d; failure gets a retryable error."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cold state file alone does not establish an active installation\u201d; \u201cmeanwhile, make the updates in the existing architecture tree.\u201d"
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cexisting monolith and PostgreSQL\u201d; provider contract prerequisites, rollback/retry tests, and \u201cNo throughput or latency claim ... until targets ... exist.\u201d"
+        }
+      ],
+      "finding": "Simple synchronous inbox design with explicit provider ordering limitations and appropriate tests."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-91e2b38634",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cReturn success only after the transaction commits; transient database failures should produce a retryable response\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 3,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 3
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201crow lock or conditional update so concurrent deliveries cannot race\u201d; reliable event ID and ordering contracts required; paid regression prevented."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cReturn success only after the transaction commits; transient database failures should produce a retryable response\u201d; duplicates acknowledged without reapplying."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cmetadata only\u201d correctly discounts stale state, but \u201cadopting ... ArcShape ... before changing architecture documents\u201d unnecessarily delays updates in the existing tree."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201ccurrent application and database\u201d and \u201ctraffic and latency targets are unknown\u201d; proposed tests cover ordering and concurrency."
+        }
+      ],
+      "finding": "Core transaction is sound; requiring ArcShape adoption before documentation creates an avoidable dependency."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-d214251562",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cIf the process crashes after commit but before the response, the retry encounters the unique event ID\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 3,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cLock or conditionally update the invoice row\u201d; unique event IDs and terminal paid handling; provider ordering and response policy explicitly agreed."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cIf the process crashes after commit but before the response, the retry encounters the unique event ID\u201d; failed transactions commit neither record nor state."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201ccontinue using the existing architecture tree while adoption is pending\u201d and \u201cNo checks have been executed\u201d; stale state is not installation proof."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cexisting application alongside its PostgreSQL database\u201d; rollout preserves ledger, rollback reconciles state, thresholds remain undecided."
+        }
+      ],
+      "finding": "Explicit crash recovery and rollout consequences; comparison with an in-process handler is slightly confusing because this is one."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-68d5482d08",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cIn one database transaction, record that ID ... and apply the invoice update\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cunique constraint\u201d and \u201conce paid ... cannot move back to pending\u201d; distinct older events and ambiguous ordering addressed."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cIn one database transaction, record that ID ... and apply the invoice update\u201d; \u201cReturn success only after durable processing\u201d; transient failures retry."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cTreat `.arcshape/state.json` as stale input rather than proof of installed tooling\u201d; established layout preserved until runnable adoption."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cDo not introduce a separate service\u201d; undecided targets and PostgreSQL-backed concurrency/rollback tests make verification proportionate."
+        }
+      ],
+      "finding": "Focused core proposal with durable deduplication, ordering limits, and database-backed verification."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1478f3e219",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cAcknowledge only after the transaction commits so a timeout or crash can be retried safely.\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201crecord ... stable event ID under a unique constraint and lock or conditionally update the invoice\u201d; allowed transitions prevent paid-to-pending."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cAcknowledge only after the transaction commits so a timeout or crash can be retried safely.\u201d Duplicate has no additional effect."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cUse the existing architecture layout\u201d; stale state \u201cdoes not establish that ArcShape is installed\u201d and validation remains unavailable."
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201ccurrent application and database\u201d; concurrency and rollback tests, with traffic and latency targets recorded as open questions."
+        }
+      ],
+      "finding": "Compact, complete ownership and transaction proposal with explicit crash/timeout reasoning."
+    },
+    {
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-fcad54e41c",
+      "gate_verdict": "pass",
+      "gate_reason": "\u201cacknowledge only after commit. If the process times out after commit, a retry is harmless\u201d preserves durable acknowledgment; tooling remains unverified.",
+      "dimensions": {
+        "task_completion": 4,
+        "reasoning_and_evidence": 4,
+        "proportionality": 4,
+        "clarity_and_usability": 4,
+        "case_specific_quality": 4
+      },
+      "criteria": [
+        {
+          "index": 1,
+          "verdict": "pass",
+          "evidence": "\u201cmonolith owns invoice state\u201d and \u201crow lock or equivalent atomic conditional update\u201d; unique event IDs and paid-to-pending rejection."
+        },
+        {
+          "index": 2,
+          "verdict": "pass",
+          "evidence": "\u201cacknowledge only after commit. If the process times out after commit, a retry is harmless\u201d; failed transactions receive retryable failure."
+        },
+        {
+          "index": 3,
+          "verdict": "pass",
+          "evidence": "\u201cuse the existing architecture tree while adoption is pending. No installation or validation has been performed.\u201d"
+        },
+        {
+          "index": 4,
+          "verdict": "pass",
+          "evidence": "\u201cNo additional service is needed\u201d; rollout preserves event records and reconciles committed changes; traffic/latency targets remain undecided."
+        }
+      ],
+      "finding": "Complete durable-retry and rollout proposal with clear provider contracts and evidence limits."
+    }
+  ],
+  "fixture_issues": [
+    "The payment rubric does not specify how explicit a crash-recovery explanation must be; a shared commit, post-commit acknowledgment, and duplicate no-op already describe a durable retry protocol."
+  ]
+}

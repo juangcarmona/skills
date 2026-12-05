@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Retain a second 48-attempt Luna/Terra series with three repetitions per condition, three blind Sol 6.1 reviews, calibrated scores, usage and explicit prompt-truncation/delivery limitations. Keep historical scores and unmeasured versions distinct.
+
 - Add advisory installation scope, context, and agent-portability metadata to all ten skills, with an installation/compatibility guide and validation. Bump changed skill patches while preserving recipe bodies and historical experiment bundles.
 
 - Add a dated adversarial-review protocol, frozen skill inventory, experiment retention convention, and per-version evidence history outside installable skills. Retain the first 40-turn Luna/Terra response pilot, Sol 6.1 reviews, calibration, scores, usage, and failures with explicit exploratory limits.

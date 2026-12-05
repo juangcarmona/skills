@@ -1,0 +1,9 @@
+Prioritize the audit-log export for discovery, while keeping the reminder mismatch as a separate, high-priority risk to investigate. Eight paid customers have requested the export, which is concrete demand, but its effort and business impact are unknown. The campaign’s higher opens are a weak signal for changing reminder behavior: there was no controlled test or retention measure. Neither request currently supports an evidence-based delivery priority.
+
+Keep approved rule MSG-021 intact: reminders are off by default, and each recipient opts in. The code’s behavior conflicts with that rule; code does not establish approved product intent. Do not update product docs to match the code or treat the marketing request as approval. Record the discrepancy and investigate its scope, user impact, and delivery state. Propose measures for a controlled reminder test and recipient retention, clearly marked as missing evidence rather than established outcomes.
+
+For the export, clarify who needs it, what audit data and formats they need, and the customer problem it would solve. Estimate feasibility, effort, dependencies, and business impact before recommending backlog placement. Keep discovery distinct from a commitment to build.
+
+The product owner authorized discovery only. Do not change MSG-021 or apply a semantic change. If evidence later supports changing the rule, prepare a complete, traceable Product Change with rationale, scope, and open questions; the supplied governance note requires it to be signed. Obtain the required approval and explicit apply authorization before applying it, then keep merge acceptance and implementation as separate decisions.
+
+The configured product root is `definition/experience`. Since the lockfile declares `@prodshape/cli` but its local executable is unavailable, inspect the existing model and canonical guidance when the tool is available; do not create a competing product baseline or claim validation.

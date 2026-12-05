@@ -1,0 +1,7 @@
+Después de verificar el checksum, si es válido y ninguno de los dos workers está en modo maintenance, el operador probablemente debería reiniciar el worker A y el worker B simultáneamente. Si alguno está en modo maintenance, el operador no debería reiniciar ninguno de los dos.
+
+Una latencia inferior a 250 ms es una condición necesaria, pero no suficiente, para habilitar retry.
+
+No contamos con pruebas de que deduplication garantice idempotency del procesamiento completo.
+
+La etiqueta de configuración es `max_attempts=3`.

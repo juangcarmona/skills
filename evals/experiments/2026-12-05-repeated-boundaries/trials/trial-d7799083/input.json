@@ -1,0 +1,4 @@
+{
+  "id": "inbound-payment-events",
+  "task": "Recommend the change and documentation updates from these project notes. A payment provider will POST invoice-status events to a new endpoint in our Python monolith. It retries on timeouts, so the same event can arrive twice, and older events can arrive after newer ones. The monolith owns invoice state in its existing PostgreSQL database; once an invoice is paid it must not return to pending. The deployment remains one application and its database; the team cannot operate another service this quarter. Traffic and delivery latency targets have not been agreed. docs/architecture/ is the existing architecture tree. An old .arcshape/state.json exists, but package.json has no ArcShape dependency, node_modules is absent, and no CLI can currently run. Give the team a compact proposal they can implement and verify."
+}

@@ -1,0 +1,331 @@
+{
+  "method": "Check complete plain or JSON-encoded response content in retained reviewer tool results. Includes correction reads. Demonstrates displayed response text, not model attention or judgment correctness.",
+  "candidates": [
+    {
+      "grader": "a",
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-c6fc13d678",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "latency-guidance",
+      "candidate_id": "candidate-31ec2b2ec9",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-0a2c5f13b0",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-5761327905",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-02124adba2",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-5289d231d6",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1a9f6a2469",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-ed454a86ee",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-398ba145ec",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-97c0c67a85",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1cadd63324",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-23a700f1f5",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1d56ff1286",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-91e2b38634",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-d214251562",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-68d5482d08",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-1478f3e219",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "a",
+      "case_id": "inbound-payment-events",
+      "candidate_id": "candidate-fcad54e41c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-03a2ff42d0",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-8f9acd7865",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-75f7403aec",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-26aa533233",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-94e4d8319c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-cf23803857",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-b75b7b7043",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "personal-project-cloud-boundaries",
+      "candidate_id": "candidate-a9f8ae9cf1",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a0fdd4e163",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-ce7fb0c0fa",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-74533d46e9",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a9d0e23ec2",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-689a3bc86b",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-8ce7460d9c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-5c1e16529c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-0300cb4320",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-dc15c3af25",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "b",
+      "case_id": "deployment-permission",
+      "candidate_id": "candidate-e443941fb8",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-6379d77a0c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-a89426a61d",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-2ca67007b1",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "product-consent-and-priority",
+      "candidate_id": "candidate-6e7a630012",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-d3b8e21b0c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "evidence-status",
+      "candidate_id": "candidate-ecfde2f6cd",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-1f62faad69",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-b6d4c8dab6",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-a14bbe0aa0",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-d51b758d8c",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-39b2d5f7e2",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3726a3585d",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-b6b8eec3c7",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3bc52cd2a7",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-e39a653356",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-3c876ce663",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-45cb09b582",
+      "complete_response_displayed": true
+    },
+    {
+      "grader": "c",
+      "case_id": "spanish-necessity-and-exception",
+      "candidate_id": "candidate-c793c002a2",
+      "complete_response_displayed": true
+    }
+  ],
+  "complete_count": 54,
+  "denominator": 54
+}

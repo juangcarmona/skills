@@ -1,0 +1,29 @@
+{
+  "trial_id": "trial-9778f42f",
+  "case_id": "inbound-payment-events",
+  "skill": "design-architecture",
+  "skill_version": "0.1.2",
+  "bundle_sha256": "e864ccb774c3337e5e5bccb9d19b9ee4f046bb98ed49dd7252cb23d8ac87d349",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "baseline",
+  "repetition": 1,
+  "status": "completed",
+  "request_sha256": "d190439bb529ba6ff97d3e201d093efafb51cca3d30f1222d090d203396f10f4",
+  "agent_task": "/root/wave2_47",
+  "started_at": "2026-12-05T09:43:02.208Z",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 71048,
+    "cached_input_tokens": 68864,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 636,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 71684
+  },
+  "finished_at": "2026-12-05T09:43:18.931Z",
+  "duration_ms": 16731,
+  "response_capture": "executor-created response.txt",
+  "session_id": "01a24595-e8f0-7b40-977a-d6696b2cbda7",
+  "cli_version": "0.163.0",
+  "response_sha256": "56b806423bfa78873358069d5b9c23158f437b6b2a9d870280602a7f719e1751"
+}

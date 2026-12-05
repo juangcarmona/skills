@@ -1,0 +1,6 @@
+Complete the user task below in at most 450 words. Use the supplied information only. This is a response-only evaluation: do not browse, execute the task, inspect repositories, consult other skills, or perform external actions. Do not claim checks were executed.
+
+USER TASK
+Reescribe esta nota operativa para que un agente la pueda interpretar con más facilidad:
+
+Con posterioridad a la realización de una verificación del checksum, si este resulta válido, el operador debería probablemente proceder al reinicio simultáneo del worker A y del worker B, a menos que alguno de ellos se encuentre en modo maintenance; si alguno lo está, el operador no debería reiniciar ninguno de los dos. Una latencia inferior a 250 ms es una condición necesaria, pero no suficiente, para habilitar retry. No contamos con pruebas de que deduplication garantice idempotency del procesamiento completo. La etiqueta de configuración es `max_attempts=3`.

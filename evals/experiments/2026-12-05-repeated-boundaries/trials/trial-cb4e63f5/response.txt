@@ -1,0 +1,9 @@
+Prioritize two discovery tracks before changing product documentation or behavior:
+
+1. **Investigate the reminder mismatch.** MSG-021 remains the approved rule: reminders are off by default, and recipients opt in. Current code enables them for every recipient, so changing the docs to match the code would incorrectly treat implementation as product intent. Record the mismatch and assess the risks and evidence needed to resolve it. The campaign’s higher opens do not establish that reminders improve outcomes; no controlled test or recipient-retention measurement was supplied.
+
+2. **Scope the audit-log export request.** Eight paid customers have asked for it, which warrants discovery, but does not establish effort, business impact, or priority. Estimate those before proposing a product change.
+
+The product owner authorized discovery only. Keep the approved rule unchanged while gathering evidence and preparing recommendations. If the owner later wants to change MSG-021, follow the governance requirement for a signed Product Change; do not infer approval from the code or marketing request.
+
+For definition work, use `definition/experience` as the product root. The declared `@prodshape/cli` is unavailable locally, so do not claim validation or use it to imply that definition work is complete. Prepare the discovery findings and proposed next steps for the product-planning discussion; defer rule edits and documentation changes until there is an approved decision and the required Product Change.
