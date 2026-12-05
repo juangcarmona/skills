@@ -2,6 +2,8 @@
 
 This suite covers nine skills for product management, engineering, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
 
+Retain actual execution evidence under [experiment records](../experiments/README.md) and link reviewed scores from the [version history](../history.md). This guide remains the scoring contract; the experiment record adds provenance and longitudinal publication without changing the skill distribution.
+
 ## Corpus
 
 [cases.json](cases.json) contains 34 tasks covering every skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.

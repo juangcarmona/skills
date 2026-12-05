@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Add a dated adversarial-review protocol, frozen skill inventory, experiment retention convention, and per-version evidence history outside installable skills. Behavioral scores remain unmeasured until actual reviewed trials exist.
+
 - Add `prepare-repo-for-ai` for scoped AGENTS.md guidance, conditional references, and version-aware agent compatibility, checked on 2026-12-05.
 - Add `write-like-human` for voice, paragraph continuity, and editorial revision with a hard meaning-preservation constraint and original English/Spanish examples.
 

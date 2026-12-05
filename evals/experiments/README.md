@@ -1,0 +1,69 @@
+# Experiment records
+
+Keep the evidence used to refine skills here, outside `skills/`. Installed skills and skill-only release archives do not include experiment records. The repository retains the protocols, public test materials, outputs, reviews, and conclusions; the [history](../history.md) makes results discoverable by skill version.
+
+## Current experiment
+
+| Experiment | Status | Evidence |
+| --- | --- | --- |
+| [2026-12-05 adversarial review](2026-12-05-adversarial-review/plan.md) | Planned; no model executions or behavioral scores | [Frozen inventory and plan metadata](2026-12-05-adversarial-review/manifest.json) |
+
+The existing [writing](../README.md) and [collection](../engineering/README.md) harnesses remain the evaluation tools. This directory adds a publication and retention convention, not a model runner, agent framework, or automatic certification service.
+
+## Record layout
+
+Use a unique dated directory for each experiment. Create trial files only when there is actual evidence to save:
+
+```text
+evals/experiments/<date>-<experiment>/
+  plan.md
+  manifest.json
+  cases.json
+  rubric.json
+  trials/<trial-id>/
+    run.json
+    prompt.json
+    response.txt
+    trace.jsonl
+    artifacts/
+    checks.json
+    review.json
+  results.json
+  report.md
+```
+
+The names describe the records to retain, not a replacement for existing harness formats. Preserve original harness exports, response/review JSONL, and reports under the experiment and reference them from `results.json`; do not transcribe them into a second scoring system. A runtime may emit a different trace format: retain that format and record its filename. Unavailable data stays explicitly unavailable. Empty directories, fabricated traces, and zero-filled placeholder scores are unnecessary.
+
+## Provenance and lifecycle
+
+An experiment progresses from `planned` to `running` to `completed` or `stopped`. Completion describes execution of the declared protocol, not a passing skill. Record partial execution and the stopping reason. The manifest identifies the source commit, collection version, evaluated skills and independent versions, complete skill-file hashes, protocol, dataset/rubric hashes, execution conditions, and resource limits. In a plan, unresolved fields can be null; populate them before running the affected condition.
+
+Each trial records its experiment/case/condition/repetition IDs, timestamps, exact model and runtime versions, settings, available tools, instruction-loading method, permitted effects, and resource limits. Record the actual loaded files when observable. Preserve the submitted prompt, source inputs, response, resulting files or patch, available tool events, checks, review evidence, and measured usage. A supplied identity or hash is provenance metadata, not proof that a model ran or a reviewer was independent.
+
+Use new IDs and files for retries, corrections, or another skill revision. Never replace a failed attempt with a successful retry. If evidence is later invalidated, retain it with the reason and a reference to its replacement. Link each refinement to the finding, reproduction, changed commit and skill version, rerun, and remaining limitations. A documentation-only record update does not change a skill's version.
+
+The current inventory hashes every distributable skill file, excluding Python bytecode and cache directories, as the packager does. Its `bundle_sha256` is SHA-256 of the UTF-8 JSON encoding of the path-to-file-hash map with sorted keys and separators `(',', ':')`. Paths are relative to the skill folder. Record the source commit as well: hashes detect content changes but do not authenticate authorship. Do not silently use two different bundles as the same released skill version.
+
+## Scoring and history
+
+Record a result per skill version, bundle, dataset/rubric, model/runtime configuration, loading condition, and language or task slice. The scored population is all declared attempts; account separately for completed, failed, unreviewed, inconclusive, and infrastructure-invalid attempts. Record exclusions and reasons. A timed-out task is not silently discarded. Never report only the best attempt.
+
+| Dimension | Evidence to publish |
+| --- | --- |
+| Contract | Pass/fail/uncertain counts for meaning, technical and logical correctness, scope, authority, and trust boundaries, as applicable. A material violation rejects the candidate. |
+| Task quality | Case-specific outcomes and grounded review; compare quality only after mandatory gates. Preserve ties, reviewer identity, evidence, and disagreements. |
+| Activation | Expected and observed loading, false activations, missed activations, and a confusion table with all competing skills available. Static overlap is diagnostic, not empirical activation evidence. |
+| Efficiency | Measured input/output tokens, duration, tool calls, errors, and cost when available. Missing usage is null, not zero. Efficiency cannot compensate for a contract failure. |
+| Comparative value | Paired baseline/skill outcomes, raw counts and denominators, differences, and limitations. Separate workflow-preference adherence from improvements in task capability. |
+
+Use fractions such as `8/10` with any percentage. Report uncertainty and small sample limits; an observed `10/10` is not a guarantee of reliability. A blind comparison can produce a tie or remain inconclusive. A model judge's verdict requires calibration and evidence; it does not replace executable verification or human adjudication.
+
+Update [history.md](../history.md) after each reviewed experiment. Keep separate rows when the model, runtime, task population, rubric, tool permissions, or loading method changes. Claim a version improvement only through a matched comparison on common cases under the same conditions. Re-evaluate the earlier version when necessary. New tests start a new comparison series; do not make an easier dataset look like a better skill. A composite score or badge must not hide contract failures, unreviewed outputs, or missing evidence. There is currently no universal skill-quality score.
+
+## Publication
+
+Stage transient work under ignored `evals/runs/`. Before committing an experiment, promote the complete public evidence into its dated directory, check it for secrets and private material, and verify paths and checksums. Use original synthetic fixtures or authorized public inputs. Save visible actions and runtime-provided events; do not invent unavailable internal reasoning. Mark redactions and their effect on reproducibility. Never publish credentials, private corporate data, or confidential repository content.
+
+Keep prompts, fixtures, raw responses, relevant traces, patches, checks, reviews, and summaries in this repository. CI artifacts may provide a convenient copy but are not the durable evidence store. Do not rely on an expiring Actions download link. Keep hidden verification material outside the evaluated agent's filesystem during execution, then publish it with the completed experiment when appropriate. Once a test has been exposed during development or publication, it is a regression case rather than fresh held-out evidence for later refinement.
+
+The first experiment remains planned until its runtime and consumption limits are fixed. Saving this protocol does not start provider calls, install evaluation services, or publish a release.

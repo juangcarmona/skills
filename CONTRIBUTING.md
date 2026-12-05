@@ -8,6 +8,8 @@ Place each independently useful skill at `skills/<name>/SKILL.md`. Use verb-firs
 
 Follow the validation commands in README. Add regression cases for meaningful changes to behavior and negative controls for preservation failures. Explain which results are fixture checks, human judgments, or actual model experiments. Do not claim a cross-model improvement from a curated example or one run. Do not add provider dependencies or agent-specific manifests without a concrete need. Keep execution and model selection outside the skill format.
 
+For model experiments, follow the [recording convention](evals/experiments/README.md): retain inputs, outputs, available traces, reviews, failures, and provenance outside `skills/`, and update the [evaluation history](evals/history.md). Publish only public or authorized materials. Keep results tied to an exact skill bundle and version; disclose changes in datasets, rubrics, runtimes, or models rather than comparing unlike scores.
+
 Submit a focused pull request with behavior, evidence, and limitations. Update the changelog and versions for release changes. See [releases](docs/releases.md).
 
 The collection VERSION identifies a distributable snapshot. Each skill's `metadata.version` is independent and changes when that skill changes; adding another skill does not bump unchanged skills. Initial skills use 0.1.0. Validate both the writing corpus and `python3 evals/engineering.py self-test` when changing the collection. Engineering reviewers must distinguish hard contract gates from quality judgments and bind their evidence to the exact candidate and criteria.

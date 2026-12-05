@@ -12,6 +12,8 @@ Before a release, update VERSION, changed skills' metadata, CHANGELOG, the READM
 .venv/bin/python scripts/package.py
 ```
 
+Update the [evaluation history](../evals/history.md) for changed skill versions and link any completed [experiment records](../evals/experiments/README.md). Retain prior scores and their exact bundles, cases/rubrics, models/runtimes, and loading conditions. If a changed version has no behavioral trial, mark it unmeasured rather than inherit the previous version's score. Static checks do not become behavioral evidence at release time.
+
 The packager writes `dist/skills-v0.2.0.tar.gz` and `dist/SHA256SUMS`. The archive contains `skills/<name>/` with LICENSE and all skill resources, excludes Python bytecode, rejects symlinks, and fixes archive timestamps and permissions. The same inputs produce the same archive with the same Python/zlib implementation. GitHub also supplies source archives containing research, tests, and evaluations.
 
 Check discovery and installation in a temporary project using the pinned Skills CLI. Install all ten skills with `--skill '*' --agent codex --copy --yes` and compare every installed folder with the source, including license and references. Also check that an individual skill installs with its own complete resources. Telemetry-disabled tests do not establish marketplace indexing or audit status.

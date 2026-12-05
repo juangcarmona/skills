@@ -108,6 +108,8 @@ The [evaluation guide](evals/README.md) includes a portable prompt export, candi
 
 The [engineering evaluation guide](evals/engineering/README.md) provides 34 cases across the nine new skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. The retry fixture has four executable contract tests. These check the evaluation mechanism and a curated fix; they do not establish that a model follows the skills. See the [0.2.0 validation note](evals/results/v0.2.0.md) for observed checks and limits.
 
+The [evaluation history](evals/history.md) tracks evidence by skill version. [Experiment records](evals/experiments/README.md) retain protocols, exact inputs and outputs, available traces, checks, reviews, and refinement links outside the installable skills. The [first adversarial review](evals/experiments/2026-12-05-adversarial-review/plan.md) is planned; no behavioral scores are available yet. Comparisons keep model/runtime, dataset, rubric, and loading conditions explicit, with contract failures separate from quality and resource use.
+
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
