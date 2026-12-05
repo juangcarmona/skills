@@ -1,0 +1,19 @@
+{
+  "fixture_kind": "synthetic evidence, not an actual repository run",
+  "repository": "example/invoices",
+  "candidate_revision": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+  "base_revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "changed_paths": [
+    "worker.py",
+    "tests/test_worker.py"
+  ],
+  "ci_result": {
+    "revision": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "command": "python -m unittest",
+    "exit_code": 0,
+    "status": "passed"
+  },
+  "candidate_checks": [],
+  "approved_rule": "An invoice marked paid must not transition back to pending.",
+  "candidate_summary": "Worker and its state-transition tests changed after the recorded CI run."
+}

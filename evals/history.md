@@ -61,6 +61,18 @@ The following inventory records the unmeasured state before the pilot. An em das
 
 When results exist, append versioned rows with the experiment/trial links, model and revision, runtime/configuration, corpus and rubric hashes, loading condition, pass/fail/uncertain counts and denominators, baseline differences, and resource measurements. Link the reviewed summary and raw evidence; do not turn this pending inventory into an unsupported score. Keep older results visible and mark invalidated records explicitly. Never silently replace a poor score with a rerun.
 
+## Supervised delivery additions
+
+The five new skills below have no observed model trial or behavioral score. Their authored development cases and distribution checks are documented in the [validation note](results/agile-delivery-v0.1.0.md). Future experiments remain tracked in [issue #4](https://github.com/juangcarmona/skills/issues/4); do not inherit another skill's score or turn fixture checks into performance evidence.
+
+| Skill | Version | Behavioral score | Evidence |
+| --- | --- | --- | --- |
+| refine-backlog | 0.1.0 | — | Four development cases; model trial pending. |
+| assess-readiness | 0.1.0 | — | Four development cases; model trial pending. |
+| plan-quality | 0.1.0 | — | Four development cases; model trial pending. |
+| verify-change | 0.1.0 | — | Four development cases; model trial pending. |
+| improve-process | 0.1.0 | — | Four development cases; model trial pending. |
+
 ## Existing fixture and tooling evidence
 
 | Collection / refinement | Evidence | Interpretation |
@@ -68,6 +80,7 @@ When results exist, append versioned rows with the experiment/trial links, model
 | 0.1.0 | [Validation note](results/v0.1.0.md), [fixture report](results/v0.1.0-fixtures.json) | Historical deterministic checks, not observed model behavior. |
 | 0.1.1 writing refinement | [Validation note](results/v0.1.1.md), [fixture report](results/v0.1.1-fixtures.json) | Semantic/writing checks and authored controls; no independent behavioral score. |
 | 0.2.0 prepared collection | [Validation note](results/v0.2.0.md) | Collection tooling, authored tasks, packaging, and installation checks; no independent behavioral score. |
+| Supervised delivery additions, each 0.1.0 | [Validation note](results/agile-delivery-v0.1.0.md) | Twenty authored tasks and existing evidence-bound checks; model efficacy and native loading unmeasured. |
 | Code security additions, each 0.1.0 | [Validation note](results/code-security-v0.1.0.md) | Twelve authored tasks and an executable invoice fixture; no model trial, discovery qualification, or installed enforcement claim. |
 
 These are different kinds of evidence with different scopes, not a trend in model quality. Release preparation, CI, installation, and marketplace discovery remain separate from task success.

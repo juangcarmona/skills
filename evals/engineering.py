@@ -16,7 +16,8 @@ CORPUS = ROOT / "evals/engineering/cases.json"
 SKILLS = {"analyze-problem", "design-architecture", "design-software",
           "write-maintainable-code", "create-pr", "review-pr", "manage-product",
           "prepare-repo-for-ai", "write-like-human", "review-code-security",
-          "propose-code-security-guardrails"}
+          "propose-code-security-guardrails", "refine-backlog", "assess-readiness",
+          "plan-quality", "verify-change", "improve-process"}
 
 
 def digest(text):
