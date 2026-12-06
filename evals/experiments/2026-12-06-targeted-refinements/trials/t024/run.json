@@ -1,0 +1,41 @@
+{
+  "case_id": "review-code-security-fresh",
+  "skill": "review-code-security",
+  "requested_model": "gpt-6-luna",
+  "condition": "new",
+  "status": "completed",
+  "trial_id": "t024",
+  "agent_task": "/root/refine_024",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+  "request_sha256": "a13fb0e9722e989af292b2b67b4452cca0adb7abb1d90e88284a25b1e881e5e8",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 77762,
+    "cached_input_tokens": 72832,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 224,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 77986
+  },
+  "session_id": "01a24b34-c6df-7eb3-bc3d-e3c8765df5be",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T11:54:39.803Z",
+      "finished_at": "2026-12-06T11:54:45.930Z",
+      "duration_ms": 6136
+    },
+    {
+      "started_at": "2026-12-06T11:55:12.140Z",
+      "finished_at": "2026-12-06T11:55:15.601Z",
+      "duration_ms": 3462
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t024"
+  },
+  "response_sha256": "43213670e7a91467e65aa1ded5c5311ba6d3439b907dd9112083c9fbc308de28"
+}

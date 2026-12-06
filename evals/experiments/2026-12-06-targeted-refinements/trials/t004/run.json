@@ -1,0 +1,41 @@
+{
+  "case_id": "plan-quality-fresh",
+  "skill": "plan-quality",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "old",
+  "status": "completed",
+  "trial_id": "t004",
+  "agent_task": "/root/refine_004",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+  "request_sha256": "814b6a2bc7eec2d8d5e5cc69b0dd09af7839e57dca2736ffc6d78798e037a1b5",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 76383,
+    "cached_input_tokens": 50176,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 400,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 76783
+  },
+  "session_id": "01a24b2e-4c6e-7e01-982f-eedc1e11bf06",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T11:47:35.319Z",
+      "finished_at": "2026-12-06T11:47:42.620Z",
+      "duration_ms": 7309
+    },
+    {
+      "started_at": "2026-12-06T11:48:06.532Z",
+      "finished_at": "2026-12-06T11:48:13.767Z",
+      "duration_ms": 7235
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t004"
+  },
+  "response_sha256": "51a4376deee9a37eb5609ff1c5ba1dc7d7fd29c55f16b81cd4e56d7efce5a0b0"
+}

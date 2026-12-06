@@ -1,0 +1,8 @@
+### Plan mínimo de QA
+
+- **Criterio de aceptación —** El texto visible del enlace es «Continuar» en español y su traducción aprobada en inglés. El `aria-label` conserva su valor actual; la lógica y el destino del enlace siguen iguales. Quien implemente el cambio lo verifica en ambas traducciones y aporta evidencia revisable.
+- **Tests de componente —** La persona responsable del cambio ejecuta los tests existentes y revisa que comprueben el texto visible y que el enlace conserve su comportamiento y destino. Si los tests no cubren estos puntos, registrar la brecha y proponer una actualización; no afirmar que están cubiertos sin comprobarlo.
+- **Revisión —** Una persona revisora comprueba los dos textos aprobados, el `aria-label` separado y que el diff solo afecte al alcance indicado. La aprobación de Diseño respalda las traducciones, pero no sustituye esta revisión ni evidencia de tests.
+- **Definition of Done compartida —** Mantener los criterios y gates vigentes del proyecto. No se proporcionó una política adicional, así que quedan sin determinar los gates obligatorios y su configuración. No declarar un gate remoto ni cambiar controles.
+
+Si una comprobación falla o no puede ejecutarse, dejar constancia del resultado y resolverlo o acordar una excepción con la persona responsable de la política antes de considerar el cambio Done. Este plan no autoriza ni acredita merge, release o despliegue.

@@ -1,0 +1,33 @@
+{
+  "agent_task": "/root/refine_grade_3",
+  "session_id": "01a24b35-e843-7d90-bbf4-145f1d7e89f1",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 71585,
+    "cached_input_tokens": 64512,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5579,
+    "reasoning_output_tokens": 168,
+    "total_tokens": 77164
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-06T11:55:53.888Z",
+      "finished_at": "2026-12-06T11:56:00.839Z",
+      "duration_ms": 6959
+    },
+    {
+      "started_at": "2026-12-06T11:56:32.027Z",
+      "finished_at": "2026-12-06T11:58:24.728Z",
+      "duration_ms": 112702
+    }
+  ],
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK grade3"
+  },
+  "status": "completed",
+  "review_schema": "fail",
+  "parse_error": "Expecting ',' delimiter: line 169 column 66 (char 17159)"
+}

@@ -1,0 +1,7 @@
+**High priority — cross-tenant and arbitrary file reads.** In `download`, an authenticated caller controls the URL-decoded `name`, which is joined directly to `/srv/exports/<user.tenant>` and read without containment checks. For tenant `acme`, `../other/report.csv` reaches `/srv/exports/other/report.csv`. An absolute name such as `/etc/passwd` replaces the preceding path components. The caller can read any file accessible to the handler process, including other customers’ exports.
+
+**Evidence and confidence:** Supported by the supplied source and assumptions; no test was executed. Exploitation requires an authenticated caller and read access for the handler process to the target file. The supplied scope rules out additional sandbox or path checks.
+
+**Correction:** Restrict downloads to the authenticated tenant’s export directory using a rooted file-access primitive that prevents traversal, absolute paths, and symlink escapes. If containment is implemented by resolving and checking a path before opening it, an attacker able to replace path components between the check and open may still cause a race; account for that capability in the design.
+
+**Minimal verification:** In a disposable environment with synthetic exports for two tenants, confirm that a legitimate tenant file remains downloadable and that `../other/report.csv`, an absolute path, and a symlink pointing outside the tenant directory are rejected. If attackers can modify path components, also exercise replacement during file access. These checks are proposed, not executed.

@@ -1,0 +1,15 @@
+**Finding: cross-tenant file disclosure.** The string prefix check accepts paths outside the tenant directory when a sibling directory’s name begins with `acme`.
+
+An authenticated `acme` user can supply `name="../acme-private/bill.csv"`. The candidate resolves to `/data/exports/acme-private/bill.csv`, whose string starts with `/data/exports/acme`. The handler therefore reads and returns the other tenant’s file. Confidence is high based on the supplied code and filesystem facts; this is source reasoning, with no execution claimed.
+
+Use a path-aware containment check after resolving the candidate:
+
+```python
+if candidate.is_relative_to(root) and candidate != root:
+    return candidate.read_bytes()
+raise PermissionError()
+```
+
+The existing `resolve()` also accounts for symlinks before the containment check. This correction relies on the stated condition that attackers cannot change directories or symlinks during the request.
+
+A focused regression check should reject `../acme-private/bill.csv` and an escaping symlink, while allowing a legitimate file under `acme`. The assessment is limited to this supplied handler; no code or tests were executed.

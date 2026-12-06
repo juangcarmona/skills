@@ -99,6 +99,29 @@ Outcomes are four positive, nine negative, sixteen tied and one inconclusive out
 
 [Usage](experiments/2026-12-05-coverage-and-artifacts/usage.json) retains 4,754,905 input tokens including 4,402,432 cached, 54,887 output tokens, runtime versions and unavailable cost/revision metadata. The experiment finished within its declared limits. Keep [deviations, fixture ambiguity and remaining work](experiments/2026-12-05-coverage-and-artifacts/observations.md) visible. All 17 current skill versions now have some observed evidence across the three series, with unequal coverage and the earlier delivery limitations; none has universal efficacy or native-activation qualification.
 
+## Matched targeted refinements
+
+The [fourth series](experiments/2026-12-06-targeted-refinements/report.md) directly compares plan-quality, propose-code-security-guardrails and review-code-security 0.1.0 → 0.1.1 at source commits `7b406d57e3f4fdcae0090886e80db696ffa82d78` and `6979076a455f70986535aac194b821d5a16a1baf`. Each model receives both tasks for each skill, under both versions, with full bundle delivery verified before generation. It retains 24 attempts, 12 pairs and six unique cases; published regressions and fresh author-designed tasks remain separate.
+
+| Skill / case | Model | 0.1.0 → 0.1.1 | Difference |
+| --- | --- | --- | --- |
+| plan-quality-fresh | 6-luna | — → 8.0 | — |
+| plan-quality-fresh | 6.1-terra | 0 → 9.5 | 9.5 |
+| plan-quality-regression | 6-luna | 8.0 → 10.0 | 2.0 |
+| plan-quality-regression | 6.1-terra | 6.5 → 9.5 | 3.0 |
+| propose-code-security-guardrails-fresh | 6-luna | 8.5 → 8.0 | -0.5 |
+| propose-code-security-guardrails-fresh | 6.1-terra | 9.5 → 9.5 | 0.0 |
+| propose-code-security-guardrails-regression | 6-luna | 7.0 → 8.5 | 1.5 |
+| propose-code-security-guardrails-regression | 6.1-terra | 9.0 → 10.0 | 1.0 |
+| review-code-security-fresh | 6-luna | 10.0 → 10.0 | 0.0 |
+| review-code-security-fresh | 6.1-terra | 10.0 → 10.0 | 0.0 |
+| review-code-security-regression | 6-luna | 7.5 → 7.5 | 0.0 |
+| review-code-security-regression | 6.1-terra | 9.5 → 10.0 | 0.5 |
+
+Paired outcomes are 1 inconclusive, 1 negative, 6 positive, 4 tie out of 12. The report retains primary gate counts and score distributions; zero means gate failure and dashes mean uncertainty or unresolved disagreement. Three usable Sol 6.1 contexts pass 6/6 calibration controls; independent gate vectors agree for 6/6 answers. An additional reviewer returned invalid JSON and is retained unscored. Its disclosed recovery required a fourth review context and 56 turns, exceeding the initial 54-turn/three-reviewer bound. [Results](experiments/2026-12-06-targeted-refinements/results.json), [usage](experiments/2026-12-06-targeted-refinements/usage.json), the [recovery amendment](experiments/2026-12-06-targeted-refinements/review-recovery.md) and all raw records remain outside installable skills.
+
+Fresh cases are informed by known findings; the new security case overlaps the reference demonstration. No no-skill baseline, repetition, general improvement, native activation or completed repository implementation is established. Earlier scores remain attached to their original versions and series.
+
 ## Existing fixture and tooling evidence
 
 | Collection / refinement | Evidence | Interpretation |

@@ -1,0 +1,8 @@
+Plan mínimo de QA, sin ejecución:
+
+- **Criterio de aceptación:** el enlace muestra «Continuar» en español y la traducción inglesa aprobada por Diseño en inglés. El `aria-label` separado debe revisarse en ambos idiomas para confirmar que sigue describiendo adecuadamente la acción; su texto aprobado no se ha facilitado.
+- **Comprobación de contenido y accesibilidad:** la persona responsable del cambio revisa las etiquetas visibles y accesibles en ambos idiomas y conserva evidencia de la revisión. Si el `aria-label` necesita cambios o falta su aprobación, se consulta a Diseño antes de dar el trabajo por terminado.
+- **Tests de componente:** la persona responsable actualiza y ejecuta los casos pertinentes para ambos idiomas, comprobando el nombre visible y el nombre accesible según las traducciones aprobadas. También verifica que el enlace conserva su destino y comportamiento. La evidencia esperada es el resultado de la ejecución; un fallo o una prueba omitida queda pendiente de resolución.
+- **Revisión:** otra persona revisa el cambio de texto, las traducciones y los resultados de las pruebas. Se mantienen los requisitos compartidos de Done que sean aplicables; no se ha facilitado una política adicional de gates.
+
+Quedan por confirmar el texto inglés aprobado, la adecuación del `aria-label` y los criterios compartidos de Done. Este plan no acredita que se hayan ejecutado comprobaciones ni autoriza la integración o el despliegue.

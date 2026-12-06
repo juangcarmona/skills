@@ -1,0 +1,56 @@
+{
+  "status": "completed-with-review-recovery",
+  "repository": "juangcarmona/skills",
+  "repository_id": 1480468681,
+  "old_source_commit": "7b406d57e3f4fdcae0090886e80db696ffa82d78",
+  "candidate_source_commit": "6979076a455f70986535aac194b821d5a16a1baf",
+  "frozen": {
+    "cases.json": "78a7a889587e9393824b8577b75c3968490f0dc77b4e524593c5f8c1fc15781f",
+    "bundles.json": "a9acf06b19ef75b19e6d6f6a2e922458e3be1b9fd39b7279f95e75dc026eca9e",
+    "rubric.json": "563b31e2bcbb7e5e80ad6b3f9be47efa86f9044b62eeb2846a99fe220f238359",
+    "protocol.md": "01876d19e4e29cf5625bc65a0172c0227588b36e3e69b0feb741a64cb8e4413f",
+    "reproduce.py": "346e4860fd47cf895785e1987915e47d1936410890ffa55907e0bf0a4d6ef443"
+  },
+  "limits": {
+    "generator_attempts": 24,
+    "reviewer_sessions": 3,
+    "turns": 54,
+    "active_children": 3,
+    "minutes": 45
+  },
+  "hypotheses": [
+    "Reduced QA ceremony without lost applicable checks",
+    "Explicit remediation and behavior-level regression alongside scanner tests",
+    "Correct path examples and conditional race claims"
+  ],
+  "unavailable": [
+    "exact model revisions",
+    "decoding parameters",
+    "monetary cost/cap"
+  ],
+  "started_at": "2026-12-06T11:46:36.954Z",
+  "grading_frozen": {
+    "grading/2/request.txt": "17609209942864efaf179c6c60ed3a9c425a4d4aa239900cac2a8b0bf7013c32",
+    "grading/1/request.txt": "2709e02d1188d6c33f6b1643a0b087f1f0421c21c9a79ad5a0eb34a9a35e0c49",
+    "grading/3/request.txt": "f19525a17d443ebc2a68438e045aa0222b7e460ab0d695fa911d8483f42deb0e"
+  },
+  "review_recovery": {
+    "original_slot": "3",
+    "replacement_slot": "4",
+    "reason": "Invalid JSON expression; original retained unscored",
+    "additional_contexts": 1,
+    "additional_turns": 2,
+    "amendment_sha256": "c8cfbbb00be30f7f8bc1af9f1e81e5c92d1c690d90474f20b58bfa817c12be09",
+    "packet_sha256": "815fd3af2ed52b9f6c12f2b3e12cdb8df3195484d12598d2903e7281299c23c1"
+  },
+  "effective_limits": {
+    "generator_attempts": 24,
+    "reviewer_sessions": 4,
+    "turns": 56,
+    "active_children": 3,
+    "minutes": 45
+  },
+  "finished_at": "2026-12-06T12:04:29.266Z",
+  "actual_turns": 56,
+  "elapsed_seconds": 1072.312
+}

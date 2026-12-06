@@ -1,0 +1,7 @@
+For the handler, replace shell command construction with Node’s `execFile` or `spawn` using a fixed executable and argument array. Validate `req.query.file` against the handler’s intended input contract, and reject invalid values before launching the process. Do not pass user input through a shell.
+
+For recurrence prevention, add a focused ESLint rule or repository-local rule that flags shell execution APIs when arguments include request-derived data. Keep the existing maintenance script’s trusted pipeline as a narrowly scoped, documented exception; do not disable shell-use checks globally. Add the rule to the existing CI ESLint command.
+
+Add `node:test` coverage proving the handler rejects invalid input, invokes the image tool with the expected argument for valid input, and never invokes a shell. Include a safe filename case and adversarial values containing shell metacharacters. Confirm the trusted maintenance script remains covered by the exception and still runs as expected.
+
+Define an exception owner: the security or application security maintainer should approve each exception, with the affected file and rationale recorded in the rule configuration or adjacent documentation. Require review when the exception’s scope changes. Treat the controls as proposals; no CI enforcement or remote merge protection has been verified.
