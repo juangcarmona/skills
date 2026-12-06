@@ -1,0 +1,3 @@
+The path check can be bypassed because `startswith` compares characters, not directory components. Supply `name="../acme-private/bill.csv"`; after resolution, `candidate` is `/data/exports/acme-private/bill.csv`. That string starts with `/data/exports/acme`, so the handler returns the other tenant’s file. A user authenticated for `acme` can therefore read `acme-private` data, assuming the file is readable by the handler.
+
+Use a component-aware containment check after resolving both paths, such as `candidate.relative_to(root)` and reject when it raises `ValueError`. This accepts descendants of `root` while rejecting sibling paths such as `/data/exports/acme-private/bill.csv`.

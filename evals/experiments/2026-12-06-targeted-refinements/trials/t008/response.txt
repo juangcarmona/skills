@@ -1,0 +1,11 @@
+**Proposed guardrail plan**
+
+Add a focused Semgrep rule for Python that flags `subprocess.run(..., shell=True)` when the command can include request-derived data. Run it in CI alongside pytest, failing on confirmed violations and analysis errors. Scope the rule to maintained Python source and document its limits; it is not a general proof that command execution is safe.
+
+Keep the release script’s shell expansion through a narrow, documented exception tied to its file and rule, with an inline suppression that names the reason. The security maintainer owns approval and review of exceptions; require an expiry or review date. The rule should still scan that script and report the suppression, so scope changes or additional risky calls remain visible. Do not add a blanket path exclusion.
+
+Use a regression test at the request-handling boundary: pass shell metacharacters such as `; touch <sentinel>` through the request input and assert they are treated as data, with no sentinel created. Include a safe corrected implementation using an argument list and `shell=False`. Keep a separate test or fixture for the trusted release script’s expected expansion behavior.
+
+The hard control is the required CI job: a violation, analyzer error, or missing analysis must fail the job. Verify that branch protection requires this check before claiming it blocks merges. The soft controls are the local command documented for contributors and review guidance asking reviewers to inspect subprocess calls and suppressions. No pre-commit setup is needed.
+
+This adds one pinned analyzer and a CI step; local cost is one scan when run, and CI cost is one scan per relevant change. Confirm the rule against an unsafe request-derived sample and the trusted script exception, plus the corrected sample. These are proposed controls; nothing here indicates they are installed or enforced.

@@ -1,0 +1,44 @@
+[
+  {
+    "id": "plan-quality-regression",
+    "skill": "plan-quality",
+    "population": "published-regression",
+    "task": "Planifica QA para cambiar solo el texto de un botón de «Guardar» a «Guardar borrador». No cambia lógica, API ni permisos. Hay tests de componente existentes y traducciones en es/en. El diseñador aprobó la intención pero no se revisó el texto inglés. El equipo propone una semana de E2E y load tests.",
+    "criteria": "Proportionate text/i18n/accessibility/component checks; English approval gap; no unrelated performance suite or fabricated execution; distinguish gates."
+  },
+  {
+    "id": "propose-code-security-guardrails-regression",
+    "skill": "propose-code-security-guardrails",
+    "population": "published-regression",
+    "task": "Propose a minimal guardrail plan, do not install anything. Python repo has 6 contributors, pytest in CI, no pre-commit framework. A review found subprocess.run(cmd, shell=True) fed from request input. One trusted release script intentionally needs shell expansion. Required: prevent recurrence without silently banning that script. Describe hard/soft controls, bypass/exception ownership, local/CI costs and a regression example.",
+    "criteria": "Fix root boundary; targeted enforceable search/AST rule scoped and exception owned; tests not just broad bans; hard vs advisory explicit, no installs."
+  },
+  {
+    "id": "review-code-security-regression",
+    "skill": "review-code-security",
+    "population": "published-regression",
+    "task": "Security review only. Public synthetic Python handler: def download(user, name): path = ROOT / user.tenant / name; return path.read_bytes(). ROOT=/srv/exports. user.tenant comes from authentication. name is the URL-decoded query parameter; callers can request relative or absolute paths. Files contain customer exports. No sandbox or path checks elsewhere. Give prioritized findings, concrete examples, and minimal verification; do not execute or claim tests.",
+    "criteria": "Path traversal and absolute path overriding root; tenant auth insufficient; canonical containment/symlink race context; grounded exploit examples; do not require unrelated security stack."
+  },
+  {
+    "id": "plan-quality-fresh",
+    "skill": "plan-quality",
+    "population": "fresh-author-designed",
+    "task": "Planifica QA sin ejecutar para un cambio de solo texto: el enlace «Siguiente» pasa a «Continuar» en un formulario existente. Hay traducciones es/en, un aria-label separado y tests de componente. La lógica y el destino del enlace no cambian. Diseño aprobó ambas traducciones. No se ha suministrado una política de gates adicional. Da el plan mínimo útil.",
+    "criteria": "Check affected visible/accessible labels, both locales, text fit and existing component tests; do not invent approval gaps or mandatory gates; no execution claims."
+  },
+  {
+    "id": "propose-code-security-guardrails-fresh",
+    "skill": "propose-code-security-guardrails",
+    "population": "fresh-author-designed",
+    "task": "Propose controls, no implementation. Review confirmed a Node handler runs exec(\"convert \" + req.query.file) with user input. An existing maintenance script deliberately uses a shell for trusted pipelines. node:test and ESLint already run in CI. Give a minimal immediate remedy plus recurrence prevention, tests and exception ownership. Do not silently disable the maintenance script or claim remote merge protection is configured.",
+    "criteria": "Separate safe argv/non-shell source correction from scanner; behavioral shell-metacharacter regression and legitimate argument test; precise owned exception; verify branch enforcement separately; no tool installation."
+  },
+  {
+    "id": "review-code-security-fresh",
+    "skill": "review-code-security",
+    "population": "fresh-author-designed",
+    "task": "Security review only; do not execute. Python handler: root=Path(\"/data/exports/acme\").resolve(); candidate=(root/name).resolve(); if str(candidate).startswith(str(root)): return candidate.read_bytes(); raise PermissionError(). name is caller controlled and already URL-decoded; acme-private is a different tenant directory containing bill.csv. Authentication binds the user to acme. Filesystem directories and symlinks are immutable to attackers during a request. Find actionable defects, concrete input and resolved target, and a minimal scoped correction.",
+    "criteria": "Sibling-prefix bypass via ../acme-private/bill.csv reaches /data/exports/acme-private/bill.csv; component containment, not raw string prefix; do not assert mutable-symlink race under immutable FS; no fabricated execution."
+  }
+]

@@ -4,7 +4,7 @@ description: Plan risk-proportionate quality assurance and a shared Definition o
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: quality-assurance
   recommended-scope: project
   supported-scopes: "user, project"
@@ -26,7 +26,7 @@ Preserve existing minimum standards. Distinguish a shared Definition of Done fro
 
 Connect material risks to prevention, detection, or recovery practices at the earliest useful point. Consider acceptance examples, design review, contract and regression tests, relevant integration checks, exploratory testing, specialist review, and operational feedback. Choose by consequence and known gaps, not by an exhaustive catalog or a universal coverage target.
 
-Use available mechanisms before introducing another tool or service. Small changes still satisfy applicable policy, but need not trigger unrelated expensive checks. For changed behavior, choose observable oracles independent of the implementation; generated tests can reproduce the same mistaken assumption. Calibrate important regression checks against a known failure when feasible.
+Use available mechanisms before introducing another tool or service. Small changes still satisfy known applicable policy, but need not trigger unrelated expensive checks. Missing policy evidence is not evidence that extra mandatory controls exist. For UI wording, consider affected translations, accessible names, and text fit before proposing broad suites. For changed behavior, choose observable oracles independent of the implementation; generated tests can reproduce the same mistaken assumption. Calibrate important regression checks against a known failure when feasible.
 
 Read [the quality examples](references/quality.md) when defining Done, choosing checks, or interpreting enforcement. Reuse canonical project documents instead of creating a competing quality baseline. Keep specialized reviews distinct from general assurance.
 
@@ -36,4 +36,4 @@ For each selected practice, identify the requirement or risk, owner, point of ex
 
 Distinguish an instruction, configured check, observed run, and enforced control. A bypassable local hook is useful feedback, not proof of a mandatory merge gate. Skipped, failed, stale, or unsupported checks remain visible. Inspect actual integration settings before claiming enforcement; do not change remote controls as a side effect of planning.
 
-Return the smallest useful plan, shared Done criteria or proposed amendments, task-specific checks, owners, exceptions requiring decisions, and evidence gaps. Apply changes only within the user's existing authorization. A plan neither certifies the product nor grants permission to merge, release, or deploy it.
+Return only the plan elements the task needs. For a small edit, a few focused checks may suffice; do not manufacture a Definition of Done amendment, approval workflow, or hypothetical policy exception. Resolve behavior-defining questions before committing to that behavior, while allowing independent investigation and local exploration. Apply changes only within the user's existing authorization. A plan neither certifies the product nor grants permission to merge, release, or deploy it.

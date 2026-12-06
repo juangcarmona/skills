@@ -1,0 +1,11 @@
+**Finding: callers can read files outside their tenant’s export directory.** The `download` handler joins an authenticated tenant and the URL-decoded `name` directly into a filesystem path, then returns its bytes. There are no path or sandbox checks elsewhere.
+
+An authenticated caller can use `name=../other-tenant/export.csv` to reach another tenant’s export. An absolute name such as `/srv/exports/other-tenant/export.csv` also discards the preceding path components when joined with Python’s `pathlib`. If the process can read other files, an absolute path can expose those too. The impact depends on the filesystem permissions of the process and the names the caller can identify.
+
+**Confidence:** Supported by the supplied source and assumptions; no execution is claimed.
+
+**Correction:** Reject absolute names, resolve the candidate path and the tenant’s export directory, and require the resolved candidate to remain within that directory before reading. Account for symbolic links and concurrent filesystem changes in the chosen file-opening approach.
+
+**Minimal verification:** In a disposable environment with synthetic exports for two tenants, check that a valid tenant file is readable and that traversal, absolute paths, and symlinks pointing outside the tenant directory are rejected. Also check access to an absent file and a legitimate nested file if nested exports are intended. These checks are proposed; none were run.
+
+The review covers only the supplied Python handler and stated absence of other path controls. The exact runtime environment, filesystem permissions, symlink behavior, and error handling were not inspected.

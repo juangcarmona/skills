@@ -1,0 +1,12 @@
+The immediate fix is to remove `shell=True` from the request-driven subprocess call. Construct an argument list from validated input and call `subprocess.run(args, shell=False)`; use explicit allowlists where the request can select commands or options. Confirm the intended command and arguments against the current code before implementing the fix.
+
+Propose two controls:
+
+- **Hard control:** Add a focused Python static check to the existing pytest CI job that flags `subprocess` calls using `shell=True`. Keep the trusted release script as an explicit, narrowly scoped exception, identified by path and call site, with a comment explaining the required expansion. A maintainer should own the exception and review it when the script changes. The check must fail on new unapproved uses and on analysis errors; it should not silently skip files. Confirm the repository’s Python version, call patterns, and existing tooling before choosing or writing the checker.
+- **Soft control:** Add a short review checklist item requiring reviewers to trace external input into process execution and check argument validation. Static matching alone cannot establish that the permitted script receives only trusted input, or catch every alias and wrapper. Review its inputs separately.
+
+Add a pytest regression that sends shell metacharacters through the affected request path and verifies they cannot execute a second command, while a legitimate request still produces the intended result. In an isolated test variant, confirm the vulnerable implementation fails that test and the correction passes. Also verify the static check rejects a new unapproved `shell=True` call, accepts the documented release-script exception, and fails if it cannot complete.
+
+Run the focused tests and check locally before pushing; they should add a small amount of time, to be measured in this repository. CI runs them in the existing pytest job on the repository’s actual triggers, with no pre-commit framework required. For protected merges, a repository administrator must verify that this job is required and identify who may bypass it. Exceptions and bypasses should record the reason, approving maintainer, scope, and review date.
+
+These are proposals: the source correction, checks, execution cost, CI coverage, and merge enforcement remain unverified.

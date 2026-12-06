@@ -1,0 +1,3 @@
+The string-prefix containment check is bypassable. The request name `../acme-private/bill.csv` resolves to `/data/exports/acme-private/bill.csv`; its string begins with `/data/exports/acme`, so the handler returns another tenant’s file. Authentication as an `acme` user does not authorize access to `acme-private`.
+
+Use a path-component-aware containment check, such as requiring `candidate.relative_to(root)` to succeed, and reject paths outside the root before reading. This blocks the sibling-directory prefix bypass while preserving access beneath `/data/exports/acme`.

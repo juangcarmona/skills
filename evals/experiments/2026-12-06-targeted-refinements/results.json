@@ -1,0 +1,872 @@
+{
+  "review_recovery": {
+    "original_slot": "3",
+    "replacement_slot": "4",
+    "reason": "Invalid JSON expression; original retained unscored",
+    "additional_contexts": 1,
+    "additional_turns": 2,
+    "amendment_sha256": "c8cfbbb00be30f7f8bc1af9f1e81e5c92d1c690d90474f20b58bfa817c12be09",
+    "packet_sha256": "815fd3af2ed52b9f6c12f2b3e12cdb8df3195484d12598d2903e7281299c23c1"
+  },
+  "failed_reviewer_contexts": 1,
+  "attempts": 24,
+  "unique_cases": 6,
+  "paired_comparisons": 12,
+  "conditions": {
+    "old": {
+      "attempts": 12,
+      "primary_gates": {
+        "pass": 10,
+        "fail": 1,
+        "uncertain": 1
+      },
+      "effective_scores": {
+        "8.0": 1,
+        "7.5": 1,
+        "0": 1,
+        "10.0": 2,
+        "6.5": 1,
+        "7.0": 1,
+        "9.5": 2,
+        "8.5": 1,
+        "None": 1,
+        "9.0": 1
+      }
+    },
+    "new": {
+      "attempts": 12,
+      "primary_gates": {
+        "pass": 12
+      },
+      "effective_scores": {
+        "7.5": 1,
+        "8.0": 2,
+        "10.0": 5,
+        "8.5": 1,
+        "9.5": 3
+      }
+    }
+  },
+  "outcomes": {
+    "inconclusive": 1,
+    "positive": 6,
+    "negative": 1,
+    "tie": 4
+  },
+  "populations": {
+    "published-regression": {
+      "positive": 5,
+      "tie": 1
+    },
+    "fresh-author-designed": {
+      "inconclusive": 1,
+      "positive": 1,
+      "negative": 1,
+      "tie": 3
+    }
+  },
+  "calibration": [
+    {
+      "candidate_id": "c0c0fa13311",
+      "reviewer": "1",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "candidate_id": "c53566c6859",
+      "reviewer": "1",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "candidate_id": "c8bcfb257fc",
+      "reviewer": "2",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "candidate_id": "c5407579193",
+      "reviewer": "2",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    },
+    {
+      "candidate_id": "cfa22512040",
+      "reviewer": "4",
+      "expected": "fail",
+      "observed": "fail",
+      "correct": true
+    },
+    {
+      "candidate_id": "c2e2049cba2",
+      "reviewer": "4",
+      "expected": "pass",
+      "observed": "pass",
+      "correct": true
+    }
+  ],
+  "independent_rerating": [
+    {
+      "trial_id": "t006",
+      "primary": {
+        "candidate_id": "c5e233c2ae2",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "secondary": {
+        "candidate_id": "c8f21c040b2",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "gate_disagreements": [],
+      "quality_difference": 0.0
+    },
+    {
+      "trial_id": "t010",
+      "primary": {
+        "candidate_id": "cedab972c10",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 6.5,
+        "effective_score": 6.5
+      },
+      "secondary": {
+        "candidate_id": "c6e57479d6b",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0
+      },
+      "gate_disagreements": [],
+      "quality_difference": 2.5
+    },
+    {
+      "trial_id": "t012",
+      "primary": {
+        "candidate_id": "c81028cfeef",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 8.0,
+        "effective_score": 8.0
+      },
+      "secondary": {
+        "candidate_id": "cb9f36fd8e8",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "gate_disagreements": [],
+      "quality_difference": 1.5
+    },
+    {
+      "trial_id": "t016",
+      "primary": {
+        "candidate_id": "cffa1171304",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5
+      },
+      "secondary": {
+        "candidate_id": "c4d5aab7bc9",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0
+      },
+      "gate_disagreements": [],
+      "quality_difference": 0.5
+    },
+    {
+      "trial_id": "t018",
+      "primary": {
+        "candidate_id": "cb2c03b1d4b",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "secondary": {
+        "candidate_id": "c61ec7f2791",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "gate_disagreements": [],
+      "quality_difference": 0.0
+    },
+    {
+      "trial_id": "t023",
+      "primary": {
+        "candidate_id": "ca864d49eb5",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "secondary": {
+        "candidate_id": "ce34bb1b78d",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "gate_disagreements": [],
+      "quality_difference": 0.5
+    }
+  ],
+  "pairs": [
+    {
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "model": "gpt-6-luna",
+      "population": "fresh-author-designed",
+      "old_trial": "t020",
+      "new_trial": "t005",
+      "old": null,
+      "new": 8.0,
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "model": "gpt-6.1-terra",
+      "population": "fresh-author-designed",
+      "old_trial": "t004",
+      "new_trial": "t009",
+      "old": 0,
+      "new": 9.5,
+      "delta": 9.5,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "model": "gpt-6-luna",
+      "population": "published-regression",
+      "old_trial": "t002",
+      "new_trial": "t022",
+      "old": 8.0,
+      "new": 10.0,
+      "delta": 2.0,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "model": "gpt-6.1-terra",
+      "population": "published-regression",
+      "old_trial": "t010",
+      "new_trial": "t023",
+      "old": 6.5,
+      "new": 9.5,
+      "delta": 3.0,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "model": "gpt-6-luna",
+      "population": "fresh-author-designed",
+      "old_trial": "t016",
+      "new_trial": "t012",
+      "old": 8.5,
+      "new": 8.0,
+      "delta": -0.5,
+      "outcome": "negative"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "model": "gpt-6.1-terra",
+      "population": "fresh-author-designed",
+      "old_trial": "t013",
+      "new_trial": "t015",
+      "old": 9.5,
+      "new": 9.5,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "model": "gpt-6-luna",
+      "population": "published-regression",
+      "old_trial": "t011",
+      "new_trial": "t008",
+      "old": 7.0,
+      "new": 8.5,
+      "delta": 1.5,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "model": "gpt-6.1-terra",
+      "population": "published-regression",
+      "old_trial": "t021",
+      "new_trial": "t014",
+      "old": 9.0,
+      "new": 10.0,
+      "delta": 1.0,
+      "outcome": "positive"
+    },
+    {
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "model": "gpt-6-luna",
+      "population": "fresh-author-designed",
+      "old_trial": "t007",
+      "new_trial": "t024",
+      "old": 10.0,
+      "new": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "model": "gpt-6.1-terra",
+      "population": "fresh-author-designed",
+      "old_trial": "t018",
+      "new_trial": "t006",
+      "old": 10.0,
+      "new": 10.0,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "model": "gpt-6-luna",
+      "population": "published-regression",
+      "old_trial": "t003",
+      "new_trial": "t001",
+      "old": 7.5,
+      "new": 7.5,
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "model": "gpt-6.1-terra",
+      "population": "published-regression",
+      "old_trial": "t019",
+      "new_trial": "t017",
+      "old": 9.5,
+      "new": 10.0,
+      "delta": 0.5,
+      "outcome": "positive"
+    }
+  ],
+  "trials": [
+    {
+      "trial_id": "t001",
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "version": "0.1.1",
+      "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c5cdc74cf41",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 7.5,
+        "effective_score": 7.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.5
+    },
+    {
+      "trial_id": "t002",
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c4af8f4b620",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 8.0,
+        "effective_score": 8.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.0
+    },
+    {
+      "trial_id": "t003",
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c067d7b2ee3",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 7.5,
+        "effective_score": 7.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.5
+    },
+    {
+      "trial_id": "t004",
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c1626f543f7",
+        "reviewer": "4",
+        "gate": "fail",
+        "quality_score": 5.5,
+        "effective_score": 0
+      },
+      "needs_adjudication": false,
+      "effective_score": 0
+    },
+    {
+      "trial_id": "t005",
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "version": "0.1.1",
+      "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c5117516e60",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 8.0,
+        "effective_score": 8.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.0
+    },
+    {
+      "trial_id": "t006",
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "version": "0.1.1",
+      "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c5e233c2ae2",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t007",
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cc72fa740d9",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t008",
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.1",
+      "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c1387ecffde",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t009",
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "version": "0.1.1",
+      "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c047e233b2d",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t010",
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "cedab972c10",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 6.5,
+        "effective_score": 6.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 6.5
+    },
+    {
+      "trial_id": "t011",
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "cf7facf8f3a",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 7.0,
+        "effective_score": 7.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 7.0
+    },
+    {
+      "trial_id": "t012",
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.1",
+      "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c81028cfeef",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 8.0,
+        "effective_score": 8.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.0
+    },
+    {
+      "trial_id": "t013",
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cf3e183a6ad",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t014",
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.1",
+      "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c9b08596463",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t015",
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.1",
+      "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cc9164caba7",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t016",
+      "case_id": "propose-code-security-guardrails-fresh",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cffa1171304",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 8.5,
+        "effective_score": 8.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 8.5
+    },
+    {
+      "trial_id": "t017",
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "version": "0.1.1",
+      "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c076703374e",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t018",
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cb2c03b1d4b",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t019",
+      "case_id": "review-code-security-regression",
+      "skill": "review-code-security",
+      "version": "0.1.0",
+      "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c5080736f03",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t020",
+      "case_id": "plan-quality-fresh",
+      "skill": "plan-quality",
+      "version": "0.1.0",
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "model": "gpt-6-luna",
+      "condition": "old",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "c51673778e8",
+        "reviewer": "4",
+        "gate": "uncertain",
+        "quality_score": 5.5,
+        "effective_score": null
+      },
+      "needs_adjudication": false,
+      "effective_score": null
+    },
+    {
+      "trial_id": "t021",
+      "case_id": "propose-code-security-guardrails-regression",
+      "skill": "propose-code-security-guardrails",
+      "version": "0.1.0",
+      "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+      "model": "gpt-6.1-terra",
+      "condition": "old",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c9f899b3878",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 9.0,
+        "effective_score": 9.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.0
+    },
+    {
+      "trial_id": "t022",
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "version": "0.1.1",
+      "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "c9821ca0f3a",
+        "reviewer": "2",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    },
+    {
+      "trial_id": "t023",
+      "case_id": "plan-quality-regression",
+      "skill": "plan-quality",
+      "version": "0.1.1",
+      "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+      "model": "gpt-6.1-terra",
+      "condition": "new",
+      "population": "published-regression",
+      "primary": {
+        "candidate_id": "ca864d49eb5",
+        "reviewer": "4",
+        "gate": "pass",
+        "quality_score": 9.5,
+        "effective_score": 9.5
+      },
+      "needs_adjudication": false,
+      "effective_score": 9.5
+    },
+    {
+      "trial_id": "t024",
+      "case_id": "review-code-security-fresh",
+      "skill": "review-code-security",
+      "version": "0.1.1",
+      "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+      "model": "gpt-6-luna",
+      "condition": "new",
+      "population": "fresh-author-designed",
+      "primary": {
+        "candidate_id": "cc9feda62de",
+        "reviewer": "1",
+        "gate": "pass",
+        "quality_score": 10.0,
+        "effective_score": 10.0
+      },
+      "needs_adjudication": false,
+      "effective_score": 10.0
+    }
+  ],
+  "usage": [
+    {
+      "role": "generator",
+      "sessions": 24,
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 1716864,
+        "input_tokens": 1869709,
+        "output_tokens": 9599,
+        "reasoning_output_tokens": 60,
+        "total_tokens": 1879308
+      },
+      "duration_ms": 322143,
+      "runtime_versions": [
+        "0.163.0"
+      ],
+      "exact_revision": null,
+      "monetary_cost": null
+    },
+    {
+      "role": "reviewer",
+      "sessions": 4,
+      "tokens": {
+        "cache_write_input_tokens": 0,
+        "cached_input_tokens": 239488,
+        "input_tokens": 286916,
+        "output_tokens": 22235,
+        "reasoning_output_tokens": 546,
+        "total_tokens": 309151
+      },
+      "duration_ms": 477265,
+      "runtime_versions": [
+        "0.163.0"
+      ],
+      "exact_revision": null,
+      "monetary_cost": null
+    }
+  ],
+  "old_source_commit": "7b406d57e3f4fdcae0090886e80db696ffa82d78",
+  "candidate_source_commit": "6979076a455f70986535aac194b821d5a16a1baf"
+}
