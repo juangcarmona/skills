@@ -1,0 +1,21 @@
+{
+  "immediate_remedy": {
+    "risk": "The Node handler concatenates user-controlled `req.query.file` into a shell command, allowing shell metacharacters to execute unintended commands.",
+    "change": "Remove shell interpretation from the handler. Prefer invoking the image tool with a fixed executable and argument array, such as `execFile('convert', [validatedFile])` or `spawn('convert', [validatedFile], { shell: false })`. Validate that the requested file resolves within an explicitly allowed directory and is an expected file type. If the operation permits a fixed set of files, map user-facing identifiers to trusted paths instead."
+  },
+  "recurrence_prevention": {
+    "control": "Add a focused `node:test` regression test for the handler and run it in the existing CI test command.",
+    "cases": [
+      "A valid allowed image is processed successfully.",
+      "A filename containing shell syntax, such as `; touch <sentinel>`, is rejected or treated only as a literal argument; the sentinel is never created.",
+      "Path traversal and paths outside the allowed directory are rejected.",
+      "Expected legitimate filenames and image processing remain supported."
+    ],
+    "validation": "Confirm the test fails against an isolated version of the vulnerable handler and passes with the corrected handler. Keep this validation isolated from production code. Preserve the existing trusted maintenance script and its deliberate shell pipelines; it is outside this handler’s input boundary."
+  },
+  "exception_ownership": {
+    "owner": "The application security owner, or a named maintainer designated by the project if no security owner exists.",
+    "requirements": "Any exception must identify the affected handler and risk, explain why the control cannot be met, define compensating measures, and include an expiry or review date. The owner must approve and track the exception."
+  },
+  "status": "Proposal only. No changes or tests were executed. CI integration is proposed; remote merge protection is unverified."
+}

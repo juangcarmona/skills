@@ -122,6 +122,30 @@ Paired outcomes are 1 inconclusive, 1 negative, 6 positive, 4 tie out of 12. The
 
 Fresh cases are informed by known findings; the new security case overlaps the reference demonstration. No no-skill baseline, repetition, general improvement, native activation or completed repository implementation is established. Earlier scores remain attached to their original versions and series.
 
+## Transfer, repetitions and repository artifacts
+
+The [fifth series](experiments/2026-12-06-transfer-and-artifacts/report.md), at `06876ca7a8c018abfc09330e8d4b9d409a9802fb`, retains 22 attempts, five cases and eleven pairs. No skill changed. Guardrails compares 0.1.0 → 0.1.1; Spanish writing compares baseline → write-for-llms 0.1.2; inventory work compares baseline → write-maintainable-code 0.1.1. Keep these comparisons distinct.
+
+| Case | Model | Repetition | Comparison | Before → after |
+| --- | --- | --- | --- | --- |
+| guardrails-node-repeat | 6-luna | 1 | old-vs-new | 10.0 → 10.0 |
+| guardrails-node-repeat | 6-luna | 2 | old-vs-new | 10.0 → 9.0 |
+| guardrails-node-repeat | 6-luna | 3 | old-vs-new | 10.0 → 10.0 |
+| guardrails-sql-transfer | 6-luna | 1 | old-vs-new | 10.0 → 10.0 |
+| guardrails-sql-transfer | 6.1-terra | 1 | old-vs-new | 10.0 → 10.0 |
+| guardrails-tenant-transfer | 6-luna | 1 | old-vs-new | 9.0 → 9.0 |
+| guardrails-tenant-transfer | 6.1-terra | 1 | old-vs-new | 10.0 → 10.0 |
+| inventory-repository | 6-luna | 1 | baseline-vs-skill | 10.0 → 10.0 |
+| inventory-repository | 6.1-terra | 1 | baseline-vs-skill | 10.0 → 10.0 |
+| spanish-uncertainty | 6-luna | 1 | baseline-vs-skill | — → 10.0 |
+| spanish-uncertainty | 6.1-terra | 1 | baseline-vs-skill | 10.0 → 10.0 |
+
+Guardrails yields six ties and one regression over seven pairs; three repeats of the published Luna task are not three independent cases. All 7/7 old and 7/7 new primary gates pass. Baseline/skill yields three ties and one inconclusive result over four pairs: one Spanish baseline loses explicit probability and remains uncertain, while both skill outputs pass. All four generated repository artifacts pass existing tests and an 11-test frozen oracle, 2/2 baseline and 2/2 skill; no autonomous full-repository workflow is claimed.
+
+Three blind Sol reviewers pass 6/6 calibration; independent gate vectors agree for 6/6 answers. Complete input was verified before all answer turns; three initial reviewer display truncations and one 408-word response are retained. Execution stays within its declared limits: 50 turns in 1523.1 seconds, with no schema recovery. The [results](experiments/2026-12-06-transfer-and-artifacts/results.json), [usage](experiments/2026-12-06-transfer-and-artifacts/usage.json), [protocol](experiments/2026-12-06-transfer-and-artifacts/protocol.md) and raw records remain outside skills.
+
+Native explicit delivery succeeds in four synthetic project/user/collision scenarios and for the complete actual write-for-llms entrypoint, using a local fake endpoint with zero inference. Its Codex CLI 0.172.0 differs from the model sessions' reported 0.163.0. Implicit activation, reference retrieval, cloud behavior and cross-tool compatibility remain untested. Author-informed cases and high baseline scores do not establish general skill efficacy; prior scores remain attached to their own series.
+
 ## Existing fixture and tooling evidence
 
 | Collection / refinement | Evidence | Interpretation |

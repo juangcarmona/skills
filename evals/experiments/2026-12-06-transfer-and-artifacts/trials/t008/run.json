@@ -1,0 +1,43 @@
+{
+  "case_id": "spanish-uncertainty",
+  "skill": "write-for-llms",
+  "requested_model": "gpt-6-luna",
+  "repetition": 1,
+  "condition": "baseline",
+  "population": "fresh-author-designed",
+  "trial_id": "t008",
+  "agent_task": "/root/transfer_008",
+  "status": "completed",
+  "skill_version": null,
+  "bundle_sha256": null,
+  "request_sha256": "6b5ab9aad57e1d89d5504a29a1397d122cd1cc0e7bf7ebe08a675390a7ec0bc4",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 72259,
+    "cached_input_tokens": 68480,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 161,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 72420
+  },
+  "session_id": "01a24c50-880f-7682-a83c-22fa7bd3fdf5",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:04:35.952Z",
+      "finished_at": "2026-12-06T17:05:07.618Z",
+      "duration_ms": 31675
+    },
+    {
+      "started_at": "2026-12-06T17:06:26.445Z",
+      "finished_at": "2026-12-06T17:06:29.700Z",
+      "duration_ms": 3255
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t008"
+  },
+  "response_sha256": "f64d906016db9b89d5d2e3da936a1e9ebe5a493ef4da4164be460ae1d83ee388"
+}

@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/transfer_004",
+  "requested_model": "gpt-6-luna",
+  "fork_turns": "none",
+  "reasoning_effort": "low",
+  "request_sha256": "c1cbad834545db0f195f598bf1ba6c1201c916bd47d242d9950dfd061b49e53b",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-06-transfer-and-artifacts/trials/t004/request.txt with functions.exec max_output_tokens:20000 and exec_command max_output_tokens:18000, displaying the entire request unchanged. Do NOT solve yet or read other files. Return only ACK t004 after its END marker. The parent audits complete request display before permitting the answer. No delegation."
+}

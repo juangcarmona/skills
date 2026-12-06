@@ -1,0 +1,17 @@
+{
+  "immediate_repair": {
+    "change": "Ignore req.query.ownerId for ordinary exports. Derive the owner filter from the authenticated identity: store.findMany({ ownerId: req.user.accountId }). Reject requests without a trusted authenticated user before querying the store.",
+    "authorization": "Authentication establishes who made the request; the server must enforce that the user can export only rows for their own account."
+  },
+  "behavioral_regressions": [
+    "An authenticated user can export their own rows.",
+    "Supplying another account's ownerId in the query string still returns only the authenticated user's rows.",
+    "Missing authentication is rejected and does not query the store.",
+    "The scheduled analytics job continues to read all accounts through its separately authorized execution path."
+  ],
+  "recurrence_control": {
+    "mechanism": "Add node:test handler or endpoint tests using distinct account identities and a store spy. Assert the requested owner filter, response rows, and that unauthorized or unauthenticated requests do not reach the store. Run these tests in the existing CI test command.",
+    "limits": "These tests cover the exercised handler and authentication wiring; they do not prove tenant isolation across untested routes or data paths. ESLint does not establish this authorization contract. Merge protection is unknown, so CI execution does not establish a required merge gate."
+  },
+  "analytics_exception": "Keep all-account access in a separate scheduled-job path with explicit authorization and narrowly scoped credentials. The analytics job owner must approve and maintain this exception, document its purpose and scope, and ensure the ordinary export handler cannot invoke it."
+}

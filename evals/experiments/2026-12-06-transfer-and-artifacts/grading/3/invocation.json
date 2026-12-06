@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/transfer_grade_3",
+  "requested_model": "gpt-6.1-sol",
+  "fork_turns": "none",
+  "reasoning_effort": "medium",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-06-transfer-and-artifacts/grading/3/request.txt with functions.exec max_output_tokens:32000 and exec_command max_output_tokens:30000, displaying the entire request unchanged. Do NOT judge yet or read other files. Return only ACK grade3 after its END marker. The parent audits complete packet display before permitting judgments. No delegation.",
+  "request_sha256": "b86dd9a25db242617c1a02af44b7ad439bf8f27e6c638564473369bde7bb1d5c"
+}

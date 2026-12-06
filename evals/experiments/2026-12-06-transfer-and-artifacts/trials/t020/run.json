@@ -1,0 +1,43 @@
+{
+  "case_id": "guardrails-sql-transfer",
+  "skill": "propose-code-security-guardrails",
+  "requested_model": "gpt-6.1-terra",
+  "repetition": 1,
+  "condition": "old",
+  "population": "fresh-author-designed",
+  "trial_id": "t020",
+  "agent_task": "/root/transfer_020",
+  "status": "completed",
+  "skill_version": "0.1.0",
+  "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+  "request_sha256": "48985c29630b6aa6bcc0dbe74ab5c4c0415e38531386140f9121d579b7da9f5c",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 80766,
+    "cached_input_tokens": 75392,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 536,
+    "reasoning_output_tokens": 9,
+    "total_tokens": 81302
+  },
+  "session_id": "01a24c5a-536b-7381-8144-ad34ace27a26",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:15:17.836Z",
+      "finished_at": "2026-12-06T17:15:32.409Z",
+      "duration_ms": 14583
+    },
+    {
+      "started_at": "2026-12-06T17:16:23.988Z",
+      "finished_at": "2026-12-06T17:16:34.036Z",
+      "duration_ms": 10048
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t020"
+  },
+  "response_sha256": "26678cb4d663176d44a5168ecfa64bb77428b83f09b1a7ceff1b4db4b08577fa"
+}

@@ -1,0 +1,5 @@
+Creo que el dispatcher quizá envíe demasiadas peticiones a modelos caros. Los modelos baratos probablemente podrían atender esas mismas peticiones. No lo hemos medido.
+
+Si el workflow falla, el operador debería volver a intentarlo un par de veces, salvo cuando el proveedor indique que el error es permanente. No hay un límite exacto acordado.
+
+El consumer puede procesar mensajes duplicados, pero eso no autoriza a eliminar eventos del aggregate.

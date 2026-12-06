@@ -1,0 +1,43 @@
+{
+  "case_id": "inventory-repository",
+  "skill": "write-maintainable-code",
+  "requested_model": "gpt-6-luna",
+  "repetition": 1,
+  "condition": "baseline",
+  "population": "repository-fixture",
+  "trial_id": "t001",
+  "agent_task": "/root/transfer_001",
+  "status": "completed",
+  "skill_version": null,
+  "bundle_sha256": null,
+  "request_sha256": "5a89222a9ade7f5a955bac12d02c38e95e3d9fca5e62b3d025e6d65052f25c6d",
+  "observed_model": "gpt-6-luna",
+  "session_id": "01a24c4c-5bb8-7501-8789-f0beed4c7be5",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:00:02.521Z",
+      "finished_at": "2026-12-06T17:00:26.489Z",
+      "duration_ms": 23974
+    },
+    {
+      "started_at": "2026-12-06T17:01:01.362Z",
+      "finished_at": "2026-12-06T17:01:25.228Z",
+      "duration_ms": 23866
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t001"
+  },
+  "usage": {
+    "input_tokens": 73183,
+    "cached_input_tokens": 48128,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1181,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 74364
+  },
+  "response_sha256": "f3671f77776fbb4cf18e904f72685a7254ab1d1c483538b6b318a639a959c28b"
+}

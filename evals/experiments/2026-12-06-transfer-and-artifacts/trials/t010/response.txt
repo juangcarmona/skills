@@ -1,0 +1,16 @@
+**Immediate repair:** In the user-facing export handler, derive `ownerId` from the trusted authenticated `user.accountId` and use it in the storage query. Reject unauthenticated requests. Remove or reject the query parameter as an account selector; do not allow it to override the authenticated identity. Review the store query and returned fields to confirm the filter applies to every exported row.
+
+**Behavioral regressions:** Add `node:test` cases through the real request and authorization path where feasible:
+
+- A user receives their own rows, including legitimate empty results.
+- Supplying another account’s `ownerId` never returns that account’s rows.
+- A missing or invalid identity cannot export rows.
+- The scheduled analytics job still reads all accounts through its separately authorized execution path.
+
+Use an isolated vulnerable variant to show the cross-account test fails before the repair, then passes afterward. Include distinct accounts and verify the actual returned data, not just the status code.
+
+**Recurrence control:** Add these tests to the existing CI test command and preserve its failure status. Identify the affected test and workflow files after inspecting the repository. Where an endpoint harness cannot exercise authentication and persistence together, add an integration test for those boundaries; handler tests with synthetic identities alone leave that wiring unverified. Review other private-data endpoints for client-selected account filters. ESLint may flag a narrow known pattern, but cannot establish tenant isolation.
+
+**Analytics exception:** The service owner should document and approve the scheduled job’s all-account access, its trusted execution identity, and its permitted scope. Keep that capability in a separate authorization path unavailable to ordinary export requests; test that ordinary users cannot invoke it. The owner should review the exception when the job or its permissions change.
+
+These are proposed controls; no implementation or run has been verified. CI can report the tests, but blocking merges also requires a verified mandatory check and applicable branch protection, which are currently unknown.

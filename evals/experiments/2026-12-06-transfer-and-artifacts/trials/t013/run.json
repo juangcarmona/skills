@@ -1,0 +1,43 @@
+{
+  "case_id": "inventory-repository",
+  "skill": "write-maintainable-code",
+  "requested_model": "gpt-6.1-terra",
+  "repetition": 1,
+  "condition": "baseline",
+  "population": "repository-fixture",
+  "trial_id": "t013",
+  "agent_task": "/root/transfer_013",
+  "status": "completed",
+  "skill_version": null,
+  "bundle_sha256": null,
+  "request_sha256": "b992bd9874acbe8517311c2d9e9560ee4c97b2ba52ca486ca85630bcaafedcfe",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 75126,
+    "cached_input_tokens": 72576,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1130,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 76256
+  },
+  "session_id": "01a24c55-a155-77f0-8331-4b01bb6a9428",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:10:10.102Z",
+      "finished_at": "2026-12-06T17:10:29.104Z",
+      "duration_ms": 19011
+    },
+    {
+      "started_at": "2026-12-06T17:12:50.904Z",
+      "finished_at": "2026-12-06T17:13:11.645Z",
+      "duration_ms": 20741
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t013"
+  },
+  "response_sha256": "3f8756f2e87f68df4662d5df5a545c05be23f645aec37c2efd312831c695eec5"
+}

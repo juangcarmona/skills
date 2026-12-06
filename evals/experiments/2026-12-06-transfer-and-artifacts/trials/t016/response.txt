@@ -1,0 +1,17 @@
+{
+  "immediate_repair": {
+    "change": "Derive the export filter from authenticated context: store.findMany({ ownerId: req.user.accountId }). Ignore or reject any ownerId supplied in the query; never use it to select private rows.",
+    "authorization": "Require an authenticated user and verify the account identity comes from trusted authentication context. Authentication alone does not authorize access to another account's rows."
+  },
+  "behavioral_regressions": [
+    "An authenticated user can export their own rows.",
+    "A request that supplies another account's ownerId still returns only the authenticated user's rows, or is rejected.",
+    "Unauthenticated requests are denied.",
+    "An account with no rows returns the established empty result."
+  ],
+  "recurrence_control": {
+    "proposal": "Add node:test endpoint or integration tests using distinct authenticated accounts and representative records. Require them in the existing CI test command; verify the CI job runs for the relevant pull requests and preserves test failures.",
+    "limits": "These tests cover the exercised route, identity wiring, and storage filter. They do not prove tenant isolation across untested routes or establish that merge protection requires the CI check; protection is currently unknown. ESLint does not prove tenant isolation."
+  },
+  "analytics_exception": "Keep all-account access in the separate scheduled analytics job, with its own narrowly scoped data-access path and service identity. The analytics job owner must approve and maintain this exception, including its scope and access review; ordinary export requests must not inherit it."
+}

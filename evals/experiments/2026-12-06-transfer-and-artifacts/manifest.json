@@ -1,0 +1,49 @@
+{
+  "status": "completed",
+  "repository": "juangcarmona/skills",
+  "repository_id": 1480468681,
+  "source_commit": "06876ca7a8c018abfc09330e8d4b9d409a9802fb",
+  "old_source_commit": "7b406d57e3f4fdcae0090886e80db696ffa82d78",
+  "limits": {
+    "generators": 22,
+    "initial_reviewers": 3,
+    "reserved_schema_recovery": 1,
+    "normal_turns": 50,
+    "max_turns": 52,
+    "minutes": 45,
+    "active_children": 3
+  },
+  "frozen": {
+    "bundles.json": "dd549b6efed2e871b040cd70dfa53a196ac3851a020c17c784774974adb5660f",
+    "cases.json": "9204f14a0d1c496dfa5ffca0a8cf832182c7306293ff9158be18edc4ea91d7cb",
+    "protocol.md": "d4f079e73719457c151a903b951977d8aafde0ace6ac30a48fc8e0c3539d82d3",
+    "rubric.json": "563b31e2bcbb7e5e80ad6b3f9be47efa86f9044b62eeb2846a99fe220f238359",
+    "oracle.py": "970f05915966f3b0d721e91bbbcb9842d4e6bc8f0804eebdc717395eaa206287",
+    "artifacts.py": "2bbe55fab160cf7eba2bdc4bb417827bc6f86a065f4a1c9f83b691ff212db174",
+    "curated-core.txt": "a42ea233cf007856fde1451c8e2713d26a5b2e82a6572dd62d7f9b7ec6722f35",
+    "fixture/README.md": "dd23280fbb7d5b198aa17e1a424fa7bef60843394dac6553ce69e4ea21d6cd6a",
+    "fixture/inventory/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fixture/inventory/cli.py": "76e15f8d186c5db750daace1a3e735977f71b65c239dfb99734acfb21b7ab03e",
+    "fixture/inventory/core.py": "cbb005bf50586478bdea764e8466892c55b47b0b24e079705a1caff8c830d50b",
+    "fixture/tests/test_existing.py": "154dd6782e2064491042fbfb7cdcde93c47c2b1f6e7cef8b7adac8a989cb7e8c"
+  },
+  "unavailable": [
+    "exact model revisions",
+    "monetary cost/cap",
+    "decoding parameters"
+  ],
+  "started_at": "2026-12-06T17:00:02.521Z",
+  "native_provenance": {
+    "native-inner.py": "c2e7329a23db6bed38ee30f3f4eea38f7434f6f6d36f78006fa7049620a8c7ca",
+    "native-probe.py": "ab204b511900201f1b8b44111f5735cfe99575482477a02e1c5b2f9951767d7e"
+  },
+  "grading_assignment_sha256": "deb75a5cc16c83221eca769ca0a7c88dd81582d64c61354bc2bb69969d5d9bf1",
+  "grading_frozen": {
+    "grading/1/request.txt": "6e25fcc0db2fb462cdc507a36da76e167763ec975a4e3e51f544d09a57386448",
+    "grading/2/request.txt": "3be3a492b9b5a0aa8a96e9b8d1b1e4c2377d9c6b49619fec6186b5e2e57c5623",
+    "grading/3/request.txt": "b86dd9a25db242617c1a02af44b7ad439bf8f27e6c638564473369bde7bb1d5c"
+  },
+  "finished_at": "2026-12-06T17:25:25.616Z",
+  "actual_turns": 50,
+  "elapsed_seconds": 1523.095
+}

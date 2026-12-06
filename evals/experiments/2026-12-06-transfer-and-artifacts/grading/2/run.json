@@ -1,0 +1,32 @@
+{
+  "agent_task": "/root/transfer_grade_2",
+  "session_id": "01a24c5e-7beb-79a0-85ee-6a1e6c3b7770",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 363072,
+    "cached_input_tokens": 321920,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5651,
+    "reasoning_output_tokens": 174,
+    "total_tokens": 368723
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:19:50.348Z",
+      "finished_at": "2026-12-06T17:21:10.974Z",
+      "duration_ms": 80641
+    },
+    {
+      "started_at": "2026-12-06T17:23:38.056Z",
+      "finished_at": "2026-12-06T17:25:25.442Z",
+      "duration_ms": 107386
+    }
+  ],
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK grade2"
+  },
+  "status": "completed",
+  "review_schema": "pass"
+}
