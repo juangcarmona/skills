@@ -16,6 +16,11 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 | --- | --- | --- | --- | --- |
 | [prepare-repo-for-ai](skills/prepare-repo-for-ai/SKILL.md) | Organize scoped AGENTS.md guidance, references, agent adapters, and verified setup/check entrypoints. | 0.1.1 | User | Repository |
 | [manage-product](skills/manage-product/SKILL.md) | Manage product outcomes, priorities, and traceable ProductShape definition changes. | 0.1.1 | Project | Repository |
+| [refine-backlog](skills/refine-backlog/SKILL.md) | Refine coherent work, dependencies, and acceptance examples without inventing priorities. | 0.1.0 | Project | Text / repository |
+| [assess-readiness](skills/assess-readiness/SKILL.md) | Assess preparation for investigation, design, or implementation with proportionate prerequisites. | 0.1.0 | Project | Text / repository |
+| [plan-quality](skills/plan-quality/SKILL.md) | Plan risk-proportionate assurance, shared Done criteria, and verifiable controls. | 0.1.0 | Project | Text / repository |
+| [verify-change](skills/verify-change/SKILL.md) | Verify actual behavior and quality against revision-bound evidence and requirements. | 0.1.0 | Project | Repository |
+| [improve-process](skills/improve-process/SKILL.md) | Learn from completed work through a brief retrospective and a bounded improvement. | 0.1.0 | Project | Text / repository |
 | [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.1 | User | Text / repository |
 | [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.2 | Project | Repository |
 | [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.1 | User | Repository |
@@ -36,6 +41,11 @@ Examples:
 - “Use prepare-repo-for-ai to audit instruction scope and setup commands. Check support for the agents we actually use.”
 - “Use write-like-human to revise this explanation in my voice. Preserve the facts, uncertainty, citations, and code.”
 - “Use manage-product to assess these requests, prioritize by evidence, and propose the corresponding ProductShape changes.”
+- “Use refine-backlog to reconcile these requests and propose the next useful slices. Preserve product authority and unresolved decisions.”
+- “Use assess-readiness to decide what we can investigate or implement with this context and authorization.”
+- “Use plan-quality to connect this change's risks and shared Done criteria to proportionate checks and evidence.”
+- “Use verify-change to check this exact candidate against its requirements. Separate failed and unavailable checks.”
+- “Use improve-process to review this closed issue and suggest a small useful improvement, or explain why none is needed.”
 - “Use analyze-problem to challenge this proposal. Inspect available evidence before asking me to decide tradeoffs.”
 - “Use design-architecture to assess this integration, including runtime failures, deployment, and migration. Follow the existing architecture layout.”
 - “Use design-software to choose responsibility owners and contracts. Keep the solution concrete.”
@@ -52,6 +62,8 @@ Architecture covers more than ADRs. The architecture skill selects useful struct
 `prepare-repo-for-ai` audits existing guidance before changing it, keeps root instructions concise, and adds local scope only when needed. Its compatibility reference was checked on 2026-12-05 for Codex, Claude Code, and GitHub-hosted Copilot; the target's actual version and settings decide what loads. `write-like-human` improves voice, continuity, and rhythm while preserving claims and protected content. It complements `write-for-llms` without imposing procedural sentence targets on expressive prose. Neither skill requires another skill to be installed.
 
 `review-code-security` investigates source weaknesses within a declared scope. `propose-code-security-guardrails` independently turns risks and coverage gaps into concrete control proposals. Both load .NET or JavaScript/TypeScript profiles only when relevant; other stacks use the core method and authoritative documentation with explicit coverage limits. Proposals distinguish configured, executed, and enforced controls. These skills do not provide a scanner runtime, certify security, or activate services. See the [security research and design decisions](docs/code-security-research.md).
+
+The [supervised delivery guide](docs/supervised-agentic-delivery.md) connects backlog refinement, readiness, quality planning, verification, and microretrospectives. These five independent skills adapt Agile principles to local human-agent collaboration without imposing ceremonies or a mandatory pipeline. A task may be ready for investigation before implementation; Done criteria and verification do not imply deployment or business success. See the [research and decisions](docs/agile-delivery-research.md).
 
 ## Install
 
@@ -114,7 +126,7 @@ npx --yes markdownlint-cli2@0.24.2
 
 The [evaluation guide](evals/README.md) includes a portable prompt export, candidate scoring, negative controls, and separate fidelity and writing-improvement reviews. An unchanged complex source fails its writing objective; unchanged precise text can pass. A semantic failure always rejects a candidate regardless of readability. The [0.1.1 results](evals/results/v0.1.1.md) are reproducible fixture checks, **not** evidence of improved model performance. The [0.1.0 results](evals/results/v0.1.0.md) remain available as historical evidence.
 
-The [engineering evaluation guide](evals/engineering/README.md) provides 46 cases across eleven skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. Node.js 22 is required for the security fixture self-test. The retry fixture has four executable contract tests; the invoice fixture has five. These check the evaluation mechanism and curated fixes; they do not establish that a model follows the skills. See the [original 0.2.0 validation note](evals/results/v0.2.0.md) and [security addition checks](evals/results/code-security-v0.1.0.md) for their separate scopes.
+The [engineering evaluation guide](evals/engineering/README.md) provides 66 cases across sixteen skills, paired baseline/skill prompt export, adversarial calibration examples, and evidence-backed review scoring. Node.js 22 is required for the security fixture self-test. The retry fixture has four executable contract tests; the invoice fixture has five. These check the evaluation mechanism and curated fixes; they do not establish that a model follows the skills. See the [original 0.2.0 validation note](evals/results/v0.2.0.md), [security addition checks](evals/results/code-security-v0.1.0.md), and [supervised delivery checks](evals/results/agile-delivery-v0.1.0.md) for their separate scopes.
 
 The [evaluation history](evals/history.md) tracks evidence by skill version. [Experiment records](evals/experiments/README.md) retain protocols, exact inputs and outputs, available traces, checks, reviews, and refinement links outside the installable skills. The [first Luna/Terra response pilot](evals/experiments/2026-12-05-luna-terra-pilot/report.md) records 40 executor turns, two Sol 6.1 blind reviewers, scores, failures, and explicit limits. The [second series](evals/experiments/2026-12-05-repeated-boundaries/report.md) retains 48 repeated attempts across four selected skills, three Sol 6.1 reviews, mixed scores and incomplete prompt-exposure incidents. Broader task coverage and native-runtime review remain planned. Comparisons keep model/runtime, dataset, rubric, and loading conditions explicit, with contract failures separate from quality and resource use.
 
@@ -123,6 +135,7 @@ The [evaluation history](evals/history.md) tracks evidence by skill version. [Ex
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
 - [Repository preparation and editorial research](docs/repo-and-writing-research.md): dated compatibility, public writing references, and evaluation scope.
 - [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.
+- [Agile delivery research](docs/agile-delivery-research.md): principles, independent capability boundaries, and evidence limits.
 - [Code security research](docs/code-security-research.md): independent review and control-proposal skills, stack routing, and evidence limits.
 - [0.1.1 review](docs/review-v0.1.1.md): verified findings and public-listing inspection limits.
 - [Contributing](CONTRIBUTING.md): skill structure, checks, and evaluation requirements.

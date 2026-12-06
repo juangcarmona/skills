@@ -2,6 +2,9 @@
 
 ## 0.2.0 — Unreleased
 
+- Add independent refine-backlog, assess-readiness, plan-quality, verify-change, and improve-process skills for supervised agentic delivery, each at 0.1.0 with conditional examples and advisory installation metadata.
+- Add Agile delivery research and a usage guide, twenty development cases with author-labeled adversarial controls, and a synthetic revision receipt using the existing evaluation mechanism. Keep model trials pending and prior scores unchanged.
+
 - Retain a second 48-attempt Luna/Terra series with three repetitions per condition, three blind Sol 6.1 reviews, calibrated scores, usage and explicit prompt-truncation/delivery limitations. Keep historical scores and unmeasured versions distinct.
 
 - Add independently installable `review-code-security` and `propose-code-security-guardrails` 0.1.0 with conditional .NET and JavaScript/TypeScript profiles, source-evidence guidance, and verifiable control contracts. Add 12 authored security tasks and a five-test invoice authorization fixture; export nested references and bind them to instruction hashes. No model-performance or installed-enforcement claim is made.

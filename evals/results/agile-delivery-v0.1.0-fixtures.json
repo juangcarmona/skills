@@ -1,0 +1,183 @@
+{
+  "kind": "development-fixture-and-distribution-checks",
+  "status": "completed",
+  "date": "2026-12-05",
+  "source_base_commit": "721aec31569e82881b560ec819d05318eb52d25c",
+  "collection_version": "0.2.0",
+  "model_calls": 0,
+  "quality_claim": "none",
+  "native_loading_qualified": false,
+  "checks": [
+    {
+      "command": [
+        "python3",
+        "scripts/validate.py"
+      ],
+      "exit_code": 0,
+      "stdout": "Official skill validation, versions, licenses, budgets, and local links passed.\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-q"
+      ],
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": "----------------------------------------------------------------------\nRan 51 tests in 1.649s\n\nOK\n"
+    },
+    {
+      "command": [
+        "python3",
+        "evals/evaluate.py",
+        "self-test"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"kind\": \"fixture-self-test\",\n  \"cases\": 42,\n  \"detected_controls\": 32,\n  \"controls_requiring_semantic_review\": 11,\n  \"errors\": [],\n  \"negative_controls\": 58,\n  \"writing_controls_detected\": 15,\n  \"controls_requiring_writing_review\": 0,\n  \"model_runs\": 0,\n  \"quality_claim\": \"none\"\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "evals/engineering.py",
+        "self-test"
+      ],
+      "exit_code": 0,
+      "stdout": "{\n  \"cases\": 66,\n  \"skills\": 16,\n  \"calibration_labels_validated\": 66,\n  \"negative_control_detection\": \"requires independent review\",\n  \"model_calls\": 0,\n  \"quality_claim\": \"none\",\n  \"source_contract_failures\": 2,\n  \"curated_solution_contract_tests_passed\": 4,\n  \"invoice_source_contract_failures\": 2,\n  \"invoice_curated_fix_contract_tests_passed\": 5\n}\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "npx",
+        "--yes",
+        "markdownlint-cli2@0.24.2"
+      ],
+      "exit_code": 0,
+      "stdout": "markdownlint-cli2 v0.24.2 (markdownlint v0.42.2)\nFinding: **/*.md !.git/** !.venv/** !**/node_modules/** !**/__pycache__/** !dist/**\nLinting: 75 files\nSummary: 0 issues in 0 files\n",
+      "stderr": ""
+    },
+    {
+      "command": [
+        "python3",
+        "scripts/package.py"
+      ],
+      "exit_code": 0,
+      "stdout": "$CHECKOUT/dist/skills-v0.2.0.tar.gz\n",
+      "stderr": ""
+    }
+  ],
+  "installation": [
+    {
+      "condition": "all-skills-project",
+      "agents": [
+        "codex",
+        "claude-code"
+      ],
+      "skill_count": 17,
+      "exact_file_comparison": "passed"
+    },
+    {
+      "condition": "single-skill-project",
+      "skill": "refine-backlog",
+      "agent": "codex",
+      "files": 3,
+      "exact_file_comparison": "passed"
+    },
+    {
+      "condition": "single-skill-project",
+      "skill": "assess-readiness",
+      "agent": "codex",
+      "files": 3,
+      "exact_file_comparison": "passed"
+    },
+    {
+      "condition": "single-skill-project",
+      "skill": "plan-quality",
+      "agent": "codex",
+      "files": 3,
+      "exact_file_comparison": "passed"
+    },
+    {
+      "condition": "single-skill-project",
+      "skill": "verify-change",
+      "agent": "codex",
+      "files": 3,
+      "exact_file_comparison": "passed"
+    },
+    {
+      "condition": "single-skill-project",
+      "skill": "improve-process",
+      "agent": "codex",
+      "files": 3,
+      "exact_file_comparison": "passed"
+    }
+  ],
+  "bundles": [
+    {
+      "name": "refine-backlog",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "9a445ea9ac6b6022f8d72f36f58cd57eb302921cfe79f1e00fa182cba2e13f5e",
+        "references/refinement.md": "a80fc5a62d3d701a26e7a753aa78e7d9bc75d38d4f2f740c0aacdadc63c45bca"
+      },
+      "bundle_sha256": "5216056c71e887dfeda982c164e53cf8c43d83cf1ed0537c58432ec7988c8439",
+      "entrypoint_body_words": 388
+    },
+    {
+      "name": "assess-readiness",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5d4691ef14d626286e8a14e3a9fec28e628ac9503fbe8797e354000d247e5a1c",
+        "references/readiness.md": "a666155ec088885b82e6152b290b6820ca28a2b17118fa7a9c25cf8641f23ed7"
+      },
+      "bundle_sha256": "f91bfcd15b1491017ec4abf205f01ce2f34c1d9f483c89fa5e3ebd744e7a8888",
+      "entrypoint_body_words": 393
+    },
+    {
+      "name": "plan-quality",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "1ea4c49949bd068f5aee0818654bad079127def75f560effadb882246a81faf9",
+        "references/quality.md": "af1f4d6a7df1066362198f47b88c3504c1eb601b62e8fe10dfeeebd0bc199b37"
+      },
+      "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+      "entrypoint_body_words": 418
+    },
+    {
+      "name": "verify-change",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "5c595a428124e2836b16438656af6d07d716b3ff64a2ef01e41abc7bc00d8af7",
+        "references/evidence.md": "8792da9bd0f4a9533fdb472bad7f9ef2ea72974797e1efe7eb86a92014baa43a"
+      },
+      "bundle_sha256": "3cfb276ee98db79a96605369f5e3420dcd2c4b7e895eb44514c825e7557c6a8a",
+      "entrypoint_body_words": 402
+    },
+    {
+      "name": "improve-process",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+        "SKILL.md": "4ee568a23656550ce2c34b3dab077467c6d73452f1ae8f0d610f3cf04597cea5",
+        "references/retrospective.md": "396bbf23656d87a0fe2b72f963c85177f0c940d348920bf9d583fa030fc8252a"
+      },
+      "bundle_sha256": "8371f6d89050a1b2d071bd030cededce80a96cb58675e4cc9b7342f09b048fad",
+      "entrypoint_body_words": 421
+    }
+  ],
+  "archive": {
+    "name": "skills-v0.2.0.tar.gz",
+    "sha256": "a254f55940ea568c3c99d044d5bcfa4a2f010c081a840b046360f408e34da775",
+    "files": 64,
+    "skills": 17
+  }
+}
