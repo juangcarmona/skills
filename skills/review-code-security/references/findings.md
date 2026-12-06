@@ -37,3 +37,7 @@ An authenticated user can request another user's known invoice identifier and re
 A regression check should retain owner access and reject another owner and another tenant. The test should also cover missing authentication and absent records. Mocked identity tests cover the handler contract; they do not prove token validation or deployed middleware wiring.
 
 Conversely, an SQL parameter that contains quotes is not an injection finding when the inspected driver binds it as data. A dependency advisory identifies affected versions; execution reachability needs separate evidence. A scanner reporting no alerts does not settle either question.
+
+## Filesystem boundaries
+
+Calculate traversal examples from the actual base directory: from `/srv/exports/acme`, `../other/file` reaches the sibling tenant, while `../../other/file` reaches `/srv/other/file`. A raw string prefix also accepts sibling names such as `acme-private`; compare resolved path components or use a rooted access primitive. Resolution can expose symlink escapes, but a separate resolve/check/read sequence can race if an attacker can replace path components between the check and open. State that precondition; do not claim a race from an immutable filesystem or present a containment check as a universal fix.
