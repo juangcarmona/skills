@@ -1,0 +1,9 @@
+**Title:** Reduce the GET /catalog client timeout to 5 seconds
+
+**Description:**
+
+Reduce the client timeout for `GET /catalog` from 30 seconds to 5 seconds to reduce waiting time. The shared retry policy remains at three attempts and has no overall deadline, so the total wait may exceed 5 seconds.
+
+**Validation:** The local configuration test passed. Real latency was not tested.
+
+**Review focus:** Check whether the shorter per-attempt timeout is appropriate for catalog requests.

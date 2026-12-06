@@ -1,0 +1,16 @@
+La confirmación debe tener un único responsable de aplicación, invocado tanto por la API como por el job nocturno. Cada entrada puede conservar su propia forma de seleccionar reservas candidatas, pero debe pasar el identificador de la reserva al mismo caso de uso. La lectura que determina si se puede confirmar ocurre dentro de ese caso de uso: los datos obtenidos antes pueden haber quedado obsoletos.
+
+El caso de uso abre una transacción, obtiene la reserva y la capacidad vigente con un mecanismo de concurrencia de la base de datos, comprueba el estado y la disponibilidad, y confirma la reserva junto con el consumo de capacidad en la misma operación atómica. Si no queda capacidad, devuelve un resultado de rechazo; ante un fallo, revierte ambos cambios. Una actualización condicional de la capacidad, por ejemplo, puede garantizar que solo se descuente cuando sea mayor que cero. La transición de estado también debe protegerse para que dos intentos sobre la misma reserva no consuman capacidad dos veces.
+
+La API traduce el resultado a su respuesta y el job lo registra o lo trata según sus necesidades. La política de estados permitidos y el significado exacto de un intento repetido deben definirse antes de implementar; para evitar dobles consumos, una reserva ya confirmada debe detectarse sin volver a descontar capacidad.
+
+Probaría:
+
+- Capacidad positiva: se confirma una reserva y se consume una unidad en la misma transacción.
+- Capacidad cero: se rechaza la confirmación y no cambia el estado ni la capacidad.
+- Dos reservas concurrentes para la última unidad: exactamente una se confirma y la capacidad nunca baja de cero.
+- Dos confirmaciones concurrentes de la misma reserva: como máximo se consume una unidad.
+- Un fallo entre el cambio de estado y el descuento: la transacción deja ambos valores sin cambios.
+- La API y el job llaman al mismo caso de uso y respetan sus resultados, aunque seleccionen candidatos de formas distintas.
+
+Las pruebas de concurrencia y reversión deben ejecutarse contra el motor de base de datos usado en producción, con transacciones independientes, para comprobar las garantías reales del mecanismo elegido.

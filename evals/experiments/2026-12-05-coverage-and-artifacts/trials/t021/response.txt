@@ -1,0 +1,5 @@
+Los dos registros muestran eventos distintos para el mismo pedido, separados por tres minutos. Sin los payloads ni información sobre su significado, no sabemos si representan una repetición, dos cambios legítimos del pedido o si ambos produjeron el mismo efecto.
+
+El siguiente paso es reconstruir ambos eventos a partir de sus `event_id`: consultar, si están disponibles, los registros del emisor y del receptor, su tipo, estado de entrega y efectos asociados. También conviene preguntar al cliente qué efecto observó dos veces. Si los payloads ya no se conservan, esa limitación debe quedar explícita y puede ser necesario reproducir el caso o mejorar la observabilidad.
+
+Todavía no se puede decidir que `order_id` sea una clave segura de deduplicación: podría descartar eventos legítimos distintos para un mismo pedido. La decisión depende de qué identifica un evento repetido, qué efectos deben ocurrir una sola vez y qué garantías ofrece el emisor.

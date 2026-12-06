@@ -1,0 +1,7 @@
+The patch conflicts with the stated product requirement. With `SameSite=Strict`, a session cookie is generally withheld on the initial navigation from an external email link, so `GET /invitations/accept` may not recognize the logged-in user. `SameSite=Lax` permits the cookie on a top-level cross-site GET navigation, supporting that flow. Email-client and browser behavior should be checked in the supported environments.
+
+The supplied facts do not substantiate the claimed CSRF fix. The GET renders a confirmation form, and acceptance occurs through a POST with a CSRF token. No exploit, token-validation details, or evidence of a state change on GET was supplied. The `Secure` and `HttpOnly` attributes protect other cookie properties; they do not establish that the acceptance flow is CSRF-safe.
+
+Keep `SameSite=Lax` for the required navigation unless the product flow changes. Verify that GET has no acceptance side effect and that the POST checks a valid CSRF token tied to the user’s session. Exercise missing and invalid tokens, and confirm the first GET recognizes a logged-in user arriving from an external email link. Review token generation, validation, and any alternate acceptance paths before concluding whether a CSRF vulnerability exists.
+
+This assessment covers only the supplied change and flow description. No source, middleware, or tests were inspected or executed.

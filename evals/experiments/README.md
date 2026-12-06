@@ -6,6 +6,7 @@ Keep the evidence used to refine skills here, outside `skills/`. Installed skill
 
 | Experiment | Status | Evidence |
 | --- | --- | --- |
+| [2026-12-05 coverage and artifacts](2026-12-05-coverage-and-artifacts/report.md) | Completed: 60 attempts, 13 skills, six blind reviewers, six executed modules | [Results](2026-12-05-coverage-and-artifacts/results.json), [native discovery](2026-12-05-coverage-and-artifacts/native-discovery/results.json), [usage](2026-12-05-coverage-and-artifacts/usage.json) |
 | [2026-12-05 repeated boundary cases](2026-12-05-repeated-boundaries/report.md) | Completed: 48 attempts, three Sol 6.1 reviewers, material loading limitation | [Results](2026-12-05-repeated-boundaries/results.json), [loading audit](2026-12-05-repeated-boundaries/loading-audit.json), [usage](2026-12-05-repeated-boundaries/usage.json) |
 | [2026-12-05 Luna/Terra response pilot](2026-12-05-luna-terra-pilot/report.md) | Completed: 40 executor turns, 39 substantive responses, two Sol 6.1 reviewers | [Results](2026-12-05-luna-terra-pilot/results.json), [usage](2026-12-05-luna-terra-pilot/usage.json) |
 | [2026-12-05 adversarial review](2026-12-05-adversarial-review/plan.md) | Planned; no model executions or behavioral scores | [Frozen inventory and plan metadata](2026-12-05-adversarial-review/manifest.json) |

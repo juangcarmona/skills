@@ -1,0 +1,16 @@
+**Responsabilidades.** La API y el job nocturno conservan sus formas de obtener los datos y adaptan sus solicitudes a una operación común de confirmación. Esa operación coordina la transacción; la regla de dominio, compartida por ambos, decide si la reserva puede confirmarse a partir de su estado y capacidad. El mecanismo de persistencia protege esa decisión frente a concurrencia.
+
+**Contrato y transacción.** La operación recibe la identidad de la reserva y devuelve el resultado de la confirmación. Dentro de una única transacción debe leer o comprobar de forma protegida el estado y la capacidad vigentes, validar la transición, consumir la capacidad correspondiente y guardar el nuevo estado de manera atómica. Si la capacidad es cero, rechaza la confirmación sin cambios. Si hay un error de persistencia, revierte todos los cambios.
+
+Para impedir la sobreventa, la comprobación y la actualización deben competir por el mismo control de concurrencia: por ejemplo, un bloqueo de fila o una actualización condicional atómica, según las garantías del almacenamiento. Con dos solicitudes para la última plaza, solo una puede confirmar; la otra debe recibir un resultado de capacidad agotada o un conflicto que pueda resolverse volviendo a evaluar el estado vigente. Una lectura previa de la API o del job no sustituye esa comprobación dentro de la transacción.
+
+Extraer únicamente la condición duplicada evita dos copias, pero deja abierta una carrera entre comprobar y guardar. Compartir la operación completa mantiene juntas la regla y su garantía de concurrencia, sin introducir una plataforma ni una abstracción especulativa.
+
+**Pruebas observables.**
+
+- Confirmar desde cada entrada con capacidad disponible y comprobar el estado y la capacidad persistidos.
+- Intentar confirmar con capacidad cero desde ambas entradas y comprobar que no hay cambios.
+- Ejecutar solicitudes concurrentes para la última plaza y comprobar que solo una confirma y no se supera la capacidad.
+- Provocar un fallo al guardar y comprobar que estado y capacidad se revierten juntos.
+
+Quedan por definir la relación exacta entre `Booking.capacity` y las plazas consumidas, las transiciones válidas de `status` y el resultado de confirmar una reserva ya confirmada. Esos contratos no deben suponerse; la implementación debe acordarlos antes de completar la operación.

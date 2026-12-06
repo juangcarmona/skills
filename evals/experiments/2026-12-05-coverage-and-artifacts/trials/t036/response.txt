@@ -1,0 +1,18 @@
+La solicitud de borrado necesita una decisión sobre su alcance antes de implementarse. Propongo estos ítems para revisión:
+
+1. **Desactivar el acceso inmediatamente.** Permitir que soporte desactive una cuenta y verificar que la persona afectada ya no pueda acceder. Concretar qué permisos necesita soporte y cómo se gestionan las sesiones existentes. Esta necesidad puede avanzar como slice propio.
+
+2. **Investigar el borrado y la conservación.** Identificar qué datos de la cuenta están relacionados con facturas y qué efectos tendría borrarlos. El requisito suministrado indica conservar las facturas durante cinco años, pero falta la jurisdicción; la persona responsable deberá confirmar su aplicación con asesoría legal. El resultado debe permitir decidir el alcance del borrado.
+
+3. **Definir el registro de auditoría.** Acordar con seguridad qué acciones deben registrarse, quién puede consultar el registro y qué información debe contener. Una vez definido, incorporar y verificar el registro en las operaciones correspondientes.
+
+4. **Borrar cuentas según la política aprobada.** Permitir que un administrador ejecute el borrado dentro del alcance que se decida, preservando las facturas conforme al requisito aplicable y registrando la acción según el acuerdo con seguridad. Este slice depende de las decisiones sobre conservación, alcance y auditoría. La anonimización queda pendiente de una política aprobada.
+
+Preguntas para las personas responsables:
+
+- ¿Qué significa «borrar la cuenta»: eliminar el acceso, los datos personales, otros datos asociados o alguna combinación?
+- ¿Qué jurisdicción y qué persona son responsables de confirmar el requisito de conservación?
+- ¿Quién puede solicitar y autorizar el borrado, y qué debe comunicarse al usuario?
+- ¿Qué debe suceder con sesiones activas y otros medios de acceso al desactivar la cuenta?
+- ¿Qué eventos y datos exige seguridad en el registro, y durante cuánto tiempo deben conservarse?
+- ¿Se necesita una política de anonimización y quién debe aprobarla?

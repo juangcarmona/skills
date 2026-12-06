@@ -1,0 +1,17 @@
+Propongo separar la retirada inmediata del acceso de la eliminación de la cuenta y sus datos:
+
+1. **Desactivar el acceso:** permitir que soporte desactive una cuenta inmediatamente. Definir quién puede hacerlo, cómo se impiden nuevas sesiones y qué ocurre con las sesiones existentes.
+2. **Registrar la acción:** guardar un rastro de auditoría de la desactivación, con actor, momento y acción. Acordar qué otros datos son necesarios, quién puede consultarlos y cuánto tiempo se conservan.
+3. **Solicitar el borrado:** permitir que un administrador inicie y consulte una solicitud de borrado, dejando visible cualquier paso pendiente. El alcance y las reglas de ejecución requieren decisión.
+4. **Tratar facturas y datos restantes:** diseñar el tratamiento de las facturas bajo el requisito suministrado de conservarlas cinco años. La eliminación o anonimización de otros datos queda pendiente de una política aprobada.
+
+Preguntas para concretar el trabajo:
+
+- ¿Qué jurisdicción y qué interpretación del requisito de conservación aplican? ¿Desde qué fecha se cuentan los cinco años?
+- ¿Qué datos comprende una cuenta y dónde se almacenan, incluidas copias y sistemas conectados?
+- ¿La desactivación debe revocar sesiones y credenciales ya emitidas? ¿Puede revertirse y quién está autorizado a hacerlo?
+- ¿Qué debe incluir el audit trail, quién puede acceder a él y qué plazo de conservación tendrá?
+- ¿Quién aprueba el borrado, qué excepciones lo bloquean y cómo se informa de su estado?
+- ¿Quién definirá y aprobará la política de anonimización, incluidos sus criterios de aplicación?
+
+La interpretación legal y la política de anonimización requieren decisiones de las personas responsables antes de ejecutar el tratamiento correspondiente.

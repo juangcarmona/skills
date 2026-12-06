@@ -1,0 +1,3 @@
+Yes, coding can start. The endpoint contract is sufficiently defined: it requires an authenticated user, limits access to orders in the user’s tenant, returns 404 for absent or foreign orders, and uses the existing Order DTO. The existing unit and integration test framework is enough to implement and verify those behaviors.
+
+The helper name is a local implementation choice; the lead can decide it during coding. This is readiness to implement, not release readiness.

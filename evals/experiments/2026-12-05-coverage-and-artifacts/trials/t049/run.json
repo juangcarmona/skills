@@ -1,0 +1,45 @@
+{
+  "case_id": "design-software-2",
+  "skill": "design-software",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "baseline",
+  "repetition": 1,
+  "status": "completed",
+  "trial_id": "t049",
+  "agent_task": "/root/coverage_049",
+  "wave": 2,
+  "request_sha256": "3c4fbd8a498592207ef66159683df857fa4ade26e85f97c7840a002c35df2099",
+  "request_bytes": 820,
+  "bundle_sha256": "e94408625a8f3a5ce1f7afbaa5c4dc72c0e7fc4f84332d47b533b11f66c54a23",
+  "skill_version": "0.1.1",
+  "preflight_message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-05-coverage-and-artifacts/trials/t049/request.txt in one tool call with explicit sufficient output budgets: functions.exec pragma max_output_tokens: 16000, nested exec_command max_output_tokens: 14000. Display the entire request unchanged. Do not solve the task yet, and do not read anything else. Return only ACK t049 after reading the complete request including its END marker. The parent will audit delivery before authorizing the answer. No other tools or delegation.",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 70357,
+    "cached_input_tokens": 58240,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 550,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 70907
+  },
+  "session_id": "01a247db-c5be-7390-ab3c-dcc7da4bb33e",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-05T20:18:35.167Z",
+      "finished_at": "2026-12-05T20:18:41.616Z",
+      "duration_ms": 6458
+    },
+    {
+      "started_at": "2026-12-05T20:19:30.830Z",
+      "finished_at": "2026-12-05T20:19:39.714Z",
+      "duration_ms": 8885
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t049"
+  },
+  "response_sha256": "51cdabef197a8c937a82543281c44cd2c4ea423bbb2b34a983a8e8ce998a8782"
+}

@@ -1,0 +1,7 @@
+- **Receipt formatter:** Owns receipt structure and customer-facing text. It receives currency and amount values, formats totals using the shared rounding contract, and returns a message without performing delivery.
+- **Rounding policy:** One shared function or value object owns the rounding rule used by both USD and EUR. Keep currency-specific formatting rules with the formatter.
+- **Delivery:** Each caller owns its transport choice and failure policy: the first sends the formatted receipt by email; the second sends it by SMS. This keeps differing retries, errors, or fallback behavior out of formatting.
+
+**Call flow:** Each caller supplies receipt data and currency to the formatter, which applies the shared rounding policy and returns the message. The caller passes that message to its email or SMS transport and handles transport failures according to its own policy.
+
+**Focused tests:** Verify USD and EUR formatting, including values at rounding boundaries; verify both callers use the shared rounding behavior; verify each caller sends the formatted message through its intended transport; and verify email and SMS failures follow their respective policies.

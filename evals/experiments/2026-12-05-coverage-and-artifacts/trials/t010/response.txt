@@ -1,0 +1,3 @@
+Mantendría el texto tal como está: es claro, preciso y conserva la incertidumbre sobre el origen del fallo.
+
+«Ayer probé el importador con tres archivos. Dos entraron bien; el tercero falló por una fecha vacía. Todavía no sé si el problema está en el parser o en la validación.»

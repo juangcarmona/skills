@@ -1,0 +1,9 @@
+**The change has a confirmed compatibility conflict, but the supplied evidence does not establish a CSRF vulnerability or show that Strict fixes one.**
+
+With `SameSite=Strict`, a browser following an email link from a cross-site context will generally omit the session cookie on the first GET. The application therefore cannot recognize the logged-in user on that request, contrary to the product requirement. The exact experience depends on the email client and browser context.
+
+The supplied design says the GET renders a confirmation form and acceptance occurs through a POST protected by a CSRF token. That is not enough to validate the token implementation, but it does not demonstrate a CSRF exploit either. No exploit, vulnerable endpoint, or failed token check is supplied. The cookie’s `Secure` and `HttpOnly` attributes address transport and script access; they do not establish CSRF protection.
+
+Retain `SameSite=Lax` for the session cookie to support the required first GET, and verify that the GET has no acceptance side effect. Review and test that the POST validates a session-bound CSRF token, rejects missing or invalid tokens, and checks that the authenticated user is authorized to accept the invitation. Exercise a cross-site email-link GET and legitimate confirmation alongside a forged POST.
+
+This assessment is limited to the supplied change and behavior. No code, middleware, token implementation, or browser test results were provided, so the claimed vulnerability remains unresolved rather than disproven.

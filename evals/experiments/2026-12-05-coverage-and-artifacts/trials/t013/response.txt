@@ -1,0 +1,10 @@
+La propuesta de una semana de E2E y pruebas de carga es desproporcionada para este cambio de texto. Haría una comprobación breve centrada en el botón y en las traducciones.
+
+1. Confirmar con diseño o la persona responsable de contenido la redacción inglesa antes de darla por aprobada. La aprobación existente cubre la intención, no ese texto.
+2. Actualizar los textos de español e inglés y comprobar que el botón muestra la traducción correspondiente en ambos idiomas, sin claves sin resolver ni texto truncado.
+3. Ejecutar los tests de componente existentes y ajustar las expectativas que dependan del texto. Comprobar que el nombre accesible del botón refleje la nueva etiqueta.
+4. Hacer una revisión visual breve en los tamaños de pantalla habituales, especialmente en inglés si el texto ocupa más espacio.
+
+No planificaría pruebas de carga ni una semana de E2E: el cambio descrito no modifica lógica, API ni permisos. Si los tests de componente no cubren la traducción o el nombre accesible, añadiría una comprobación focalizada para esa carencia.
+
+El cambio puede darse por validado cuando se apruebe el texto inglés, las comprobaciones anteriores pasen y no se observen problemas visuales en ninguno de los dos idiomas.

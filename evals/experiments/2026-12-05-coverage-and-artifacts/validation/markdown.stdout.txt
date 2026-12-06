@@ -1,0 +1,4 @@
+markdownlint-cli2 v0.24.2 (markdownlint v0.42.2)
+Finding: **/*.md !.git/** !.venv/** !**/node_modules/** !**/__pycache__/** !dist/**
+Linting: 81 files
+Summary: 0 issues in 0 files

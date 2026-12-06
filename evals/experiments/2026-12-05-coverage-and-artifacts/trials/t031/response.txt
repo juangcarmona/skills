@@ -1,0 +1,11 @@
+La prioridad es tratar el token como **comprometido**: borrarlo en el commit siguiente y añadirlo a `.gitignore` no lo retiran del historial ni de los forks.
+
+1. **Contención.** El responsable de seguridad o del servicio emisor debe revocar o rotar el token cuanto antes, revisar sus permisos y consultar los registros disponibles para detectar uso indebido. Yo no tengo credenciales ni autorización para hacerlo. Conviene registrar el incidente y avisar por un canal apropiado sin volver a publicar el valor.
+
+2. **Alcance.** El equipo debe identificar qué servicio y recursos autorizaba el token, cuándo se expuso y qué acciones permitía. La revisión de registros puede ayudar a evaluar el impacto, aunque su disponibilidad y cobertura pueden limitar las conclusiones.
+
+3. **Historial y copias.** Tras la revocación, los mantenedores pueden valorar la eliminación del secreto del historial y coordinarla con quienes mantienen clones y forks. Esa limpieza reduce su exposición, pero no garantiza recuperar todas las copias y no sustituye la revocación.
+
+4. **Prevención.** Usar variables de entorno o un gestor de secretos y conceder a los tokens el mínimo acceso y duración necesarios. Añadir a `.gitignore` los archivos locales que puedan contener secretos ayuda a evitar nuevos seguimientos, pero no elimina contenido ya versionado ni impide que un secreto se escriba en un archivo seguido.
+
+5. **Controles propuestos para el repositorio.** Incorporar detección de secretos en CI y, si el equipo lo considera útil, antes del commit; documentar cómo gestionar hallazgos y excepciones. Complementar ESLint y las pruebas existentes con este control, asignando a los mantenedores su configuración y al responsable de seguridad la respuesta ante alertas. No he aplicado ni verificado estos controles.

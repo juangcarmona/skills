@@ -1,0 +1,32 @@
+{
+  "agent_task": "/root/coverage_grade_6",
+  "session_id": "01a247e2-5251-7062-824d-66067f1d4c2a",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 67445,
+    "cached_input_tokens": 60672,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5774,
+    "reasoning_output_tokens": 62,
+    "total_tokens": 73219
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-05T20:25:44.366Z",
+      "finished_at": "2026-12-05T20:25:54.228Z",
+      "duration_ms": 9870
+    },
+    {
+      "started_at": "2026-12-05T20:26:20.228Z",
+      "finished_at": "2026-12-05T20:28:17.220Z",
+      "duration_ms": 116992
+    }
+  ],
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK grade6"
+  },
+  "status": "completed",
+  "review_schema": "pass"
+}

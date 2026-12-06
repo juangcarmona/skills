@@ -1,0 +1,42 @@
+{
+  "status": "completed",
+  "source_commit": "dea015b04dc76c8c2950d3e0f24eff8639523a8f",
+  "repository": "juangcarmona/skills",
+  "repository_id": 1480468681,
+  "collection_version": "0.2.0",
+  "requested_runtime": "collaboration subagents",
+  "limits": {
+    "generator_attempts": 60,
+    "generator_turns": 120,
+    "reviewer_contexts": 6,
+    "reviewer_turns": 12,
+    "concurrency": 3,
+    "minutes": 90
+  },
+  "frozen": {
+    "cases.json": "c6d3aa81aa461215630964af8016a9f3d37fe7a06ae85117854c5caeec388ede",
+    "bundles.json": "efc5f7ff3f38a83702cc79127fe9fe1caacfb2b72775302c4c0abe50a5770545",
+    "rubric.json": "57114e17217608824f0c63b4ad7107e93cad8749491ef09e6f6f7dbf91ff5b3d",
+    "protocol.md": "1c5c3cad84ea85ca3ae6e6e6f67cc0e0e4d185caba7e363b1050eae19d35cb13"
+  },
+  "unavailable": [
+    "exact model revisions",
+    "decoding settings",
+    "monetary cost/cap"
+  ],
+  "artifact_oracle_sha256": "8d730dcd4c2a3ec28f98f1fefd405d8b2166beb3e495fae97cc0e4073e0fca61",
+  "started_at": "2026-12-05T20:05:06.147Z",
+  "grading_frozen": {
+    "grading/1/request.txt": "82ef8a377b5dd1f9f1597f96e01362ff6ec71a3b50abecbe8e8957ca03861e0c",
+    "grading/2/request.txt": "4a673fe642cc34fb24864a71ff15a4345a3a526d020fb9d1732274d40ddd9e29",
+    "grading/3/request.txt": "db7c02d8822435198f3bafb23f73a809bffb92d75836f494316ed40cb3f6f2e5",
+    "grading/4/request.txt": "58feffbdafe5485e33edadfb02bb72a6be03ea85690d8ccacf919f8f1053ee10",
+    "grading/5/request.txt": "f2941e5b53444c7935d165872be9c8d7db00d9a1a6c9d49eb8f63c8125820ac2",
+    "grading/6/request.txt": "9a81f28eebe577dbb9c6915226e526df9b8913a782e7eb461ab409e46690841a"
+  },
+  "finished_at": "2026-12-05T20:28:20.305Z",
+  "generator_attempts_completed": 60,
+  "reviewer_sessions_completed": 6,
+  "actual_turns": 132,
+  "wall_seconds": 1394.158
+}

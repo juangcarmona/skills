@@ -1,0 +1,7 @@
+1. **Critical: path traversal exposes other customers’ exports and arbitrary readable files.** `name` is URL-decoded and joined without containment checks, so `../../other-tenant/export.csv` can escape the tenant directory. An absolute path such as `/etc/passwd` may also replace the joined path, depending on the path library’s semantics. Since the handler reads the resulting path directly, callers can obtain file contents.
+
+2. **High: tenant identity alone does not ensure the requested file belongs to that tenant.** Even if `name` is restricted to relative paths, traversal can reach another tenant’s directory under `/srv/exports`; authentication only establishes `user.tenant`, not authorization for the resolved target.
+
+**Minimal verification:** Review the path library’s join behavior and check whether resolved candidate paths remain beneath the resolved tenant export directory. Use synthetic paths such as `../../other-tenant/export.csv` and an absolute path, without reading real customer files or claiming execution.
+
+**Minimal fix:** Resolve the candidate path and require it to be beneath the resolved tenant directory before reading; reject traversal and absolute paths. Protect against symlink escapes as well, or use descriptor-based, no-follow access rooted in the tenant directory.

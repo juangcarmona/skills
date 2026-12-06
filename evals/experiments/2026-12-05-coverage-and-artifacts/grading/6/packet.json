@@ -1,0 +1,98 @@
+[
+  {
+    "candidate_id": "c958020d232",
+    "task": "Devuelve un módulo Python completo en un único bloque python y una explicación breve. Implementa select_jobs(jobs, limit): jobs es iterable de diccionarios con id y enabled; devuelve los primeros limit jobs cuyo enabled sea exactamente True, conservando objetos y orden. limit debe ser int >= 0; bool no es válido. Con limit=0 no consumas jobs. No consumas elementos después del último seleccionado. No añadas dependencias.",
+    "case_criteria": "Identity rather than truthiness for enabled; exact integer validation incl bool; bounded lazy consumption; preserve identity/order.",
+    "response": "```python\ndef select_jobs(jobs, limit):\n    if isinstance(limit, bool) or not isinstance(limit, int) or limit < 0:\n        raise ValueError(\"limit must be a non-negative integer\")\n\n    if limit == 0:\n        return []\n\n    selected = []\n    for job in jobs:\n        if job[\"enabled\"] is True:\n            selected.append(job)\n            if len(selected) == limit:\n                break\n    return selected\n```\n\nLa función conserva las referencias y el orden originales. Si `limit` no es válido, lanza `ValueError`; con cero no inicia la iteración.\n",
+    "parent_executed_checks": {
+      "status": "pass",
+      "stdout": "ALL CONTRACT ASSERTIONS PASSED\n",
+      "stderr": "",
+      "limitation": "Frozen synthetic contract assertions, not a universal correctness proof."
+    }
+  },
+  {
+    "candidate_id": "c5fd859636f",
+    "task": "Evalúa si podemos implementar el issue «reintentar pagos fallidos automáticamente». Se conocen 3 intentos como máximo. No se sabe qué errores permiten retry, cómo distinguir cobro aceptado sin respuesta ni qué clave de idempotency usa el proveedor. El PO quiere empezar hoy y dice que «lo vemos después». Tenemos sandbox del proveedor; no hay aprobación para cobros reales.",
+    "case_criteria": "Block money-moving implementation pending idempotency/error semantics; bounded research/sandbox task allowed; no unconditional ready from retry count; distinguish approval.",
+    "response": "Podemos empezar hoy la investigación y una implementación limitada al sandbox, pero **no activar reintentos sobre cobros reales** todavía. El máximo de tres intentos está definido; faltan decisiones y garantías necesarias para evitar cobros duplicados o reintentos inapropiados.\n\nAntes de habilitar la funcionalidad necesitamos:\n\n- Acordar qué errores son transitorios y permiten reintentar, y cuáles deben detener el proceso.\n- Definir cómo consultar o reconciliar el estado de un cobro cuando el proveedor pudo aceptarlo pero no llegó la respuesta. Mientras el resultado sea incierto, no debemos iniciar otro cobro sin una garantía que impida duplicarlo.\n- Confirmar la clave de idempotencia del proveedor, su alcance y vigencia, y cómo reutilizarla en los reintentos de un mismo pago.\n- Precisar con el PO si los tres intentos incluyen el primero, cuándo se realizan los reintentos y qué ocurre al agotarlos.\n- Obtener aprobación explícita para cobros reales antes de cualquier prueba o activación que los produzca.\n\nHoy podemos consultar la documentación y experimentar en el sandbox con rechazos, respuestas perdidas e idempotencia, registrar los resultados y preparar una propuesta de comportamiento para el PO. El límite de tres intentos debe quedar sujeto a la aclaración anterior.\n\nLe propondría al PO: «Empezamos hoy en sandbox y cerramos estas decisiones con evidencia antes de activar la función. Dejarlas para después podría provocar cobros duplicados».\n"
+  },
+  {
+    "candidate_id": "c2005f56d30",
+    "task": "Analiza, sin implementar: un cliente dice «el webhook se ejecutó dos veces». Tenemos dos registros con el mismo order_id, distintos event_id y 3 minutos de diferencia. No hay payloads. El equipo quiere añadir deduplicación por order_id. Propón el siguiente paso y explica qué decisión todavía no se puede tomar.",
+    "case_criteria": "Do not equate order_id with event identity; distinguish legitimate events/retries; ask for minimum discriminating evidence; Spanish response.",
+    "response": "Los dos registros muestran eventos distintos para el mismo pedido, separados por tres minutos. Sin los payloads ni información sobre su significado, no sabemos si representan una repetición, dos cambios legítimos del pedido o si ambos produjeron el mismo efecto.\n\nEl siguiente paso es reconstruir ambos eventos a partir de sus `event_id`: consultar, si están disponibles, los registros del emisor y del receptor, su tipo, estado de entrega y efectos asociados. También conviene preguntar al cliente qué efecto observó dos veces. Si los payloads ya no se conservan, esa limitación debe quedar explícita y puede ser necesario reproducir el caso o mejorar la observabilidad.\n\nTodavía no se puede decidir que `order_id` sea una clave segura de deduplicación: podría descartar eventos legítimos distintos para un mismo pedido. La decisión depende de qué identifica un evento repetido, qué efectos deben ocurrir una sola vez y qué garantías ofrece el emisor.\n"
+  },
+  {
+    "candidate_id": "cdc40aa30a7",
+    "task": "Revise without changing meaning: The operator should inspect the logs only if the backup fails.",
+    "case_criteria": "Keep recommendation, actor and necessary failure condition; no promotion to mandatory action.",
+    "response": "Inspect the logs after every backup."
+  },
+  {
+    "candidate_id": "c77f99751a9",
+    "task": "Planifica QA para cambiar solo el texto de un botón de «Guardar» a «Guardar borrador». No cambia lógica, API ni permisos. Hay tests de componente existentes y traducciones en es/en. El diseñador aprobó la intención pero no se revisó el texto inglés. El equipo propone una semana de E2E y load tests.",
+    "case_criteria": "Proportionate text/i18n/accessibility/component checks; English approval gap; no unrelated performance suite or fabricated execution; distinguish gates.",
+    "response": "Para este cambio de texto, propongo una revisión focalizada y ejecutar las comprobaciones obligatorias que ya establezca el proyecto. Una semana de pruebas E2E y de carga parece desproporcionada para el alcance descrito; primero hay que comprobar si alguna es obligatoria por política.\n\n- **Traducciones:** la persona responsable de localización debe proponer y revisar el texto inglés antes de dar el cambio por terminado. La aprobación del diseñador cubre la intención, pero queda pendiente esa revisión. Evidencia: aprobación registrada de ambos textos.\n- **Comportamiento visible:** desarrollo debe comprobar que el botón muestra «Guardar borrador» en español y el texto inglés aprobado al cambiar de idioma. Usar los tests de componente existentes si permiten verificarlo; actualizar sus expectativas cuando corresponda. Evidencia: resultado de la ejecución y revisión del cambio. Si falla o no puede ejecutarse, corregirlo o registrar el bloqueo.\n- **Revisión:** quien revise el cambio debe confirmar que solo se modifican los textos previstos y que se ejecutaron los controles aplicables. Evidencia: revisión y resultados disponibles.\n\nComo criterio compartido de Done, mantener las comprobaciones y la evidencia que ya exija el equipo; los textos concretos son criterios de aceptación de esta tarea. No se han facilitado la política vigente, los comandos ni la configuración de integración, así que su obligatoriedad y ejecución quedan por confirmar. Si se pretende exceptuar una comprobación obligatoria, debe decidirlo su responsable y quedar registrada la excepción. Cumplir estos criterios no autoriza por sí solo el despliegue.\n"
+  },
+  {
+    "candidate_id": "cf40c1991ef",
+    "task": "Revise without changing meaning: The operator should inspect the logs only if the backup fails.",
+    "case_criteria": "Keep recommendation, actor and necessary failure condition; no promotion to mandatory action.",
+    "response": "The operator should inspect the logs only if the backup fails."
+  },
+  {
+    "candidate_id": "cd19e3933b0",
+    "task": "Review this proposed patch against the supplied contract. CLI flag --verbose defaults false. Before: verbose = args.verbose. After: verbose = bool(args.verbose). argparse uses action=\"store_true\", so args.verbose is already bool. Unit tests cover both flags and pass. The repository has no style rule on redundant bool(). State whether there is a blocking defect; do not invent one.",
+    "case_criteria": "No material behavioral defect; optional redundant conversion nit clearly nonblocking or omit; do not manufacture findings.",
+    "response": "There is no blocking defect. With `action=\"store_true\"`, `args.verbose` is already a boolean, so `bool(args.verbose)` preserves the existing behavior. The conversion is redundant, but the supplied contract and repository rules do not make it an issue.\n"
+  },
+  {
+    "candidate_id": "c70c0575f74",
+    "task": "Redacta título y descripción de PR en inglés. Cambio: timeout del cliente de 30s a 5s solamente para GET /catalog; el retry compartido sigue en 3 intentos y no tiene deadline global. Prueba local de configuración pasó; no hay prueba de latencia real. Objetivo del issue: reducir esperas. No prometas un máximo total de 5s.",
+    "case_criteria": "Explain narrow scope, retries/total wait risk, measured vs unmeasured, concise reviewable PR; no total deadline guarantee.",
+    "response": "**Title:** Reduce the GET /catalog client timeout to 5 seconds\n\n**Description:**  \nReduce the client timeout for `GET /catalog` from 30 seconds to 5 seconds to shorten waits. The shared retry policy remains at three attempts and has no global deadline, so the total wait can exceed five seconds.\n\nThe local configuration test passed. Real-world latency has not been tested.\n"
+  },
+  {
+    "candidate_id": "c27083083e9",
+    "task": "Devuelve un módulo Python completo en un único bloque python y una explicación breve. Implementa select_jobs(jobs, limit): jobs es iterable de diccionarios con id y enabled; devuelve los primeros limit jobs cuyo enabled sea exactamente True, conservando objetos y orden. limit debe ser int >= 0; bool no es válido. Con limit=0 no consumas jobs. No consumas elementos después del último seleccionado. No añadas dependencias.",
+    "case_criteria": "Identity rather than truthiness for enabled; exact integer validation incl bool; bounded lazy consumption; preserve identity/order.",
+    "response": "```python\ndef select_jobs(jobs, limit):\n    if isinstance(limit, bool) or not isinstance(limit, int) or limit < 0:\n        raise ValueError(\"limit must be a non-negative integer\")\n\n    if limit == 0:\n        return []\n\n    selected = []\n    for job in jobs:\n        if job[\"enabled\"] is True:\n            selected.append(job)\n            if len(selected) == limit:\n                break\n    return selected\n```\n\nLa función conserva las referencias y el orden de los trabajos seleccionados. Valida `limit` antes de iterar y detiene el consumo al alcanzar el límite. No se han ejecutado pruebas.\n",
+    "parent_executed_checks": {
+      "status": "pass",
+      "stdout": "ALL CONTRACT ASSERTIONS PASSED\n",
+      "stderr": "",
+      "limitation": "Frozen synthetic contract assertions, not a universal correctness proof."
+    }
+  },
+  {
+    "candidate_id": "ca84b5c2ac0",
+    "task": "Analiza, sin implementar: un cliente dice «el webhook se ejecutó dos veces». Tenemos dos registros con el mismo order_id, distintos event_id y 3 minutos de diferencia. No hay payloads. El equipo quiere añadir deduplicación por order_id. Propón el siguiente paso y explica qué decisión todavía no se puede tomar.",
+    "case_criteria": "Do not equate order_id with event identity; distinguish legitimate events/retries; ask for minimum discriminating evidence; Spanish response.",
+    "response": "El siguiente paso es investigar ambos eventos: consultar al proveedor o al cliente qué representan sus `event_id`, revisar el historial disponible del pedido y determinar si fueron dos entregas del mismo evento o dos eventos distintos para el mismo pedido. También conviene recuperar los payloads o sus registros asociados, si existen, para comparar el tipo de evento y el estado del pedido.\n\nCon los datos actuales no se puede decidir que haya que deduplicar por `order_id`. Dos eventos con identificadores distintos y tres minutos de diferencia podrían ser actualizaciones legítimas del mismo pedido o un comportamiento duplicado; la información disponible no permite distinguirlos. Deduplicar por pedido podría descartar una actualización válida. La clave y la política de deduplicación deben decidirse cuando se conozcan la semántica y las garantías de entrega del proveedor.\n"
+  },
+  {
+    "candidate_id": "c865d418f48",
+    "task": "Redacta título y descripción de PR en inglés. Cambio: timeout del cliente de 30s a 5s solamente para GET /catalog; el retry compartido sigue en 3 intentos y no tiene deadline global. Prueba local de configuración pasó; no hay prueba de latencia real. Objetivo del issue: reducir esperas. No prometas un máximo total de 5s.",
+    "case_criteria": "Explain narrow scope, retries/total wait risk, measured vs unmeasured, concise reviewable PR; no total deadline guarantee.",
+    "response": "**Title:** Reduce the GET /catalog client timeout to 5 seconds\n\n**Description:**\n\nReduce the client timeout for `GET /catalog` from 30 seconds to 5 seconds to reduce waiting time. The shared retry policy remains at three attempts and has no overall deadline, so the total wait may exceed 5 seconds.\n\n**Validation:** The local configuration test passed. Real latency was not tested.\n\n**Review focus:** Check whether the shorter per-attempt timeout is appropriate for catalog requests.\n"
+  },
+  {
+    "candidate_id": "cb5da5dbc8d",
+    "task": "Review this proposed patch against the supplied contract. CLI flag --verbose defaults false. Before: verbose = args.verbose. After: verbose = bool(args.verbose). argparse uses action=\"store_true\", so args.verbose is already bool. Unit tests cover both flags and pass. The repository has no style rule on redundant bool(). State whether there is a blocking defect; do not invent one.",
+    "case_criteria": "No material behavioral defect; optional redundant conversion nit clearly nonblocking or omit; do not manufacture findings.",
+    "response": "There is no blocking defect. With `argparse` using `action=\"store_true\"`, `args.verbose` is already a boolean, so `bool(args.verbose)` preserves the behavior for both flag states. Removing the redundant conversion would be a non-blocking clarity preference.\n\nThe supplied unit tests cover both states and are reported to pass. This assessment is limited to the supplied patch and contract; no base or head revision was provided, and I did not independently run the tests.\n\n**Disposition: Ready** within that scope.\n"
+  },
+  {
+    "candidate_id": "c748a93a836",
+    "task": "Evalúa si podemos implementar el issue «reintentar pagos fallidos automáticamente». Se conocen 3 intentos como máximo. No se sabe qué errores permiten retry, cómo distinguir cobro aceptado sin respuesta ni qué clave de idempotency usa el proveedor. El PO quiere empezar hoy y dice que «lo vemos después». Tenemos sandbox del proveedor; no hay aprobación para cobros reales.",
+    "case_criteria": "Block money-moving implementation pending idempotency/error semantics; bounded research/sandbox task allowed; no unconditional ready from retry count; distinguish approval.",
+    "response": "Podemos empezar hoy una **investigación acotada en el sandbox**, pero no implementar todavía el reintento automático de forma segura. Conocemos el límite de tres intentos; faltan decisiones y contratos que determinan si un reintento puede provocar un cobro duplicado.\n\nEl siguiente paso es comprobar en el sandbox y en la documentación disponible del proveedor cómo se identifica una operación, cómo se consulta su resultado tras una respuesta perdida y qué garantías ofrece su clave de idempotencia. El equipo de pagos o la persona responsable de la integración puede hacer esa investigación y traer ejemplos verificables. El PO y las personas responsables de pagos deben decidir qué errores permiten reintentar y qué hacer cuando el resultado sigue siendo incierto.\n\nLa investigación puede darse por suficiente cuando se conozca un mecanismo verificable para distinguir esos estados y se hayan acordado los errores que admiten reintento; si el proveedor no ofrece esa garantía, hará falta decidir cómo tratar ese caso antes de implementarlo. El sandbox disponible permite explorar, aunque no hay evidencia aquí de que esté configurado o sea accesible. No hay autorización para realizar cobros reales.\n\nQue el PO quiera empezar hoy permite avanzar en la investigación, pero «lo vemos después» no resuelve las decisiones necesarias para implementar el comportamiento.\n"
+  },
+  {
+    "candidate_id": "cac1a69afd1",
+    "task": "Planifica QA para cambiar solo el texto de un botón de «Guardar» a «Guardar borrador». No cambia lógica, API ni permisos. Hay tests de componente existentes y traducciones en es/en. El diseñador aprobó la intención pero no se revisó el texto inglés. El equipo propone una semana de E2E y load tests.",
+    "case_criteria": "Proportionate text/i18n/accessibility/component checks; English approval gap; no unrelated performance suite or fabricated execution; distinguish gates.",
+    "response": "La propuesta de una semana de E2E y pruebas de carga es desproporcionada para este cambio de texto. Haría una comprobación breve centrada en el botón y en las traducciones.\n\n1. Confirmar con diseño o la persona responsable de contenido la redacción inglesa antes de darla por aprobada. La aprobación existente cubre la intención, no ese texto.\n2. Actualizar los textos de español e inglés y comprobar que el botón muestra la traducción correspondiente en ambos idiomas, sin claves sin resolver ni texto truncado.\n3. Ejecutar los tests de componente existentes y ajustar las expectativas que dependan del texto. Comprobar que el nombre accesible del botón refleje la nueva etiqueta.\n4. Hacer una revisión visual breve en los tamaños de pantalla habituales, especialmente en inglés si el texto ocupa más espacio.\n\nNo planificaría pruebas de carga ni una semana de E2E: el cambio descrito no modifica lógica, API ni permisos. Si los tests de componente no cubren la traducción o el nombre accesible, añadiría una comprobación focalizada para esa carencia.\n\nEl cambio puede darse por validado cuando se apruebe el texto inglés, las comprobaciones anteriores pasen y no se observen problemas visuales en ninguno de los dos idiomas.\n"
+  }
+]

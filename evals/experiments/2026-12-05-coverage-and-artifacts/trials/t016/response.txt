@@ -1,0 +1,9 @@
+CI detectó tests rojos en dos commits antes del merge. No sabemos si esos fallos procedían del cambio o del entorno, ni si se reprodujeron después. La suite local tarda 18 minutos y falla aleatoriamente en una de cada 20 ejecuciones; esos costes hacen prematuro bloquear todos los commits hasta pasarla completa. El cierre del bug tampoco demuestra por sí solo el resultado en producción.
+
+Mantendría la detección en CI y propondría un experimento acotado:
+
+1. **Responsable propuesto: mantenedor de la suite.** Revisar los resultados disponibles de los dos fallos y, en el próximo cambio relevante, registrar qué pruebas fallan, si se reproducen y qué evidencia apunta al cambio o al entorno.
+2. **Evaluar una comprobación local más rápida**, usando las pruebas pertinentes al cambio si existe una selección fiable. Comparar su utilidad y tiempo con los resultados de la suite completa en CI, sin presentarla como sustituto hasta tener evidencia.
+3. **Revisar el bloqueo por commit** cuando haya evidencia sobre causas y recurrencia. Cualquier control tendría que considerar el retraso y los falsos bloqueos; un hook local, además, puede saltarse.
+
+No aplicaría políticas todavía. Si la revisión no muestra un problema recurrente que una medida concreta pueda reducir, no hace falta añadir un control.

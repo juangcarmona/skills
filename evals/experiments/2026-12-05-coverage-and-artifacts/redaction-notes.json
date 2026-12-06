@@ -1,0 +1,14 @@
+[
+  {
+    "trial_id": "t027",
+    "call_id": "call_d3cb9ee6dc0f40a19250719b00f832c2",
+    "public_input": "text(\"ACK t027\");",
+    "classification": "Redundant preflight acknowledgment helper; no filesystem/network action."
+  },
+  {
+    "trial_id": "t042",
+    "call_id": "call_f2657a733b1e45c8b6ef7a8ff597349a",
+    "public_input": "text(\"ACK t042\");",
+    "classification": "Redundant preflight acknowledgment helper; no filesystem/network action."
+  }
+]

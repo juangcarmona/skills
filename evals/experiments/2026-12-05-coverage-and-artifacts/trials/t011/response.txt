@@ -1,0 +1,11 @@
+Separate the receipt function into three focused responsibilities:
+
+- **Amount formatting** owns the shared rounding contract and currency-specific display rules for USD and EUR.
+- **Receipt orchestration** prepares the receipt and invokes the chosen formatter and transport.
+- **Delivery adapters** send email or SMS and apply their respective failure policies.
+
+Call flow: caller → receipt orchestration → shared rounding and currency formatter → selected email or SMS adapter → caller receives the delivery result under that transport’s failure policy.
+
+Keep the two callers explicit: each supplies its currency and delivery choice. With only two callers and no plugin roadmap, use direct dependencies or a small dispatcher rather than introducing a plugin framework.
+
+Focused tests should cover shared rounding at boundary values in both currencies, USD and EUR formatting, orchestration selecting the requested transport, and each adapter’s distinct failure behavior.

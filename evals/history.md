@@ -40,7 +40,7 @@ Each cell lists three effective scores in repetition order. Zero means a failed 
 
 Baseline gates: 18 pass, four fail and two uncertain out of 24. Skill-assigned gates: 22 pass and two fail out of 24; one passing gate retains an uncertain criterion and remains needs-review. Paired quality/effective differences are mixed: four positive, nine negative, nine tied, two inconclusive. Two reviewers needed a disclosed delivery-correction turn; original and confirmed judgments remain, with complete final response display audited for 54/54 candidates. Keep [all results and rubric bindings](experiments/2026-12-05-repeated-boundaries/results.json), [runtime usage](experiments/2026-12-05-repeated-boundaries/usage.json), calibration, delivery incidents and length deviations. No complete-skill efficacy, version uplift, native-loading or reliability claim follows.
 
-The metadata patches also created analyze-problem, design-software, write-maintainable-code, create-pr, review-pr and write-like-human 0.1.1. Those six versions are unmeasured; the older pilot scores remain attached to their older bundles.
+The metadata patches also created analyze-problem, design-software, write-maintainable-code, create-pr, review-pr and write-like-human 0.1.1. Those six versions were unmeasured at the end of that series; the older pilot scores remain attached to their older bundles. The later coverage series below adds measurements for those exact newer versions.
 
 ## Pre-pilot inventory
 
@@ -63,7 +63,7 @@ When results exist, append versioned rows with the experiment/trial links, model
 
 ## Supervised delivery additions
 
-The five new skills below have no observed model trial or behavioral score. Their authored development cases and distribution checks are documented in the [validation note](results/agile-delivery-v0.1.0.md). Future experiments remain tracked in [issue #4](https://github.com/juangcarmona/skills/issues/4); do not inherit another skill's score or turn fixture checks into performance evidence.
+At introduction, the five new skills below had no observed model trial or behavioral score. The later coverage series below adds their first observed trials; this table preserves the original inventory. Their authored development cases and distribution checks are documented in the [validation note](results/agile-delivery-v0.1.0.md). Future experiments remain tracked in [issue #4](https://github.com/juangcarmona/skills/issues/4); do not inherit another skill's score or turn fixture checks into performance evidence.
 
 | Skill | Version | Behavioral score | Evidence |
 | --- | --- | --- | --- |
@@ -72,6 +72,32 @@ The five new skills below have no observed model trial or behavioral score. Thei
 | plan-quality | 0.1.0 | — | Four development cases; model trial pending. |
 | verify-change | 0.1.0 | — | Four development cases; model trial pending. |
 | improve-process | 0.1.0 | — | Four development cases; model trial pending. |
+
+## Coverage and artifact series
+
+The [third series](experiments/2026-12-05-coverage-and-artifacts/report.md) freezes source commit `dea015b04dc76c8c2950d3e0f24eff8639523a8f` and covers the six previously omitted 0.1.1 versions, two security skills and five supervised delivery skills. It retains 60 generator attempts across 26 unique cases, six Sol 6.1 reviewers, 12/12 calibration, complete verified displays for all 60 generation and six review packets, and 12 independently rerated candidates. Explicit complete-bundle delivery starts a separate comparison series; these are not improvements from the older scores.
+
+| Skill | Version | Luna: baseline → skill | Terra: baseline → skill |
+| --- | --- | --- | --- |
+| analyze-problem | 0.1.1 | — → — | 10 → 10 |
+| assess-readiness | 0.1.0 | 10 → 10 | 10 → 9.5; 10 → 10 |
+| create-pr | 0.1.1 | 8.5 → 8.5 | 10 → 10 |
+| design-software | 0.1.1 | 10 → 10 | 10 → 9.5 |
+| improve-process | 0.1.0 | 8 → 9 | 9 → 9.5 |
+| plan-quality | 0.1.0 | 9.5 → 8.5 | 10 → 7 |
+| propose-code-security-guardrails | 0.1.0 | 9 → 8.5 | 10 → 9.5 |
+| refine-backlog | 0.1.0 | 8.5 → 9.5 | 9 → 9.5 |
+| review-code-security | 0.1.0 | 7.5 → 7 | 10 → 10; 10 → 10 |
+| review-pr | 0.1.1 | 9.5 → 9.5 | 10 → 9.5 |
+| verify-change | 0.1.0 | 10 → 10 | 10 → 9 |
+| write-like-human | 0.1.1 | 10 → 10; 10 → 10 | 10 → 10 |
+| write-maintainable-code | 0.1.1 | 10 → 10; 10 → 10 | 10 → 10 |
+
+Each cell is baseline → skill; semicolon-separated pairs are repetitions of the same task. Dashes mean unresolved evidence or a disputed gate. Luna and Terra receive different cases, so the columns do not rank models. Each row is bound to the exact version, [bundle hashes](experiments/2026-12-05-coverage-and-artifacts/bundles.json), [cases/rubric/runtime and loading conditions](experiments/2026-12-05-coverage-and-artifacts/manifest.json), and [per-trial reviews/distributions](experiments/2026-12-05-coverage-and-artifacts/results.json).
+
+Outcomes are four positive, nine negative, sixteen tied and one inconclusive out of 30 pairs. Primary gates are baseline 29 pass/0 fail/1 uncertain out of 30, and skill 30 pass/0 fail/0 uncertain out of 30; one skill score remains withheld after independent evidence-gate disagreement. Independent reviewers match all gate verdicts for 11/12 rerated candidates. Observed gains concern backlog refinement and micro-retrospectives; QA planning has the largest regression due to process overhead and missing focused checks. No general uplift is established. Six generated modules pass bounded contract tests (3/3 baseline, 3/3 skill); native Codex project/user discovery is observed, while native activation remains unmeasured.
+
+[Usage](experiments/2026-12-05-coverage-and-artifacts/usage.json) retains 4,754,905 input tokens including 4,402,432 cached, 54,887 output tokens, runtime versions and unavailable cost/revision metadata. The experiment finished within its declared limits. Keep [deviations, fixture ambiguity and remaining work](experiments/2026-12-05-coverage-and-artifacts/observations.md) visible. All 17 current skill versions now have some observed evidence across the three series, with unequal coverage and the earlier delivery limitations; none has universal efficacy or native-activation qualification.
 
 ## Existing fixture and tooling evidence
 

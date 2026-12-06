@@ -1,0 +1,1 @@
+We tested 40 requests on my laptop. The queue’s p95 latency was 120 ms, compared with 180 ms before. We haven’t tested retries, and these results don’t guarantee production performance. Details: https://example.org/queue-test

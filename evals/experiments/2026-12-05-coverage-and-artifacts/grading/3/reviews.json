@@ -1,0 +1,702 @@
+[
+  {
+    "candidate_id": "cf6a7f9fba3",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "40 requests on my laptop",
+        "reason": "Preserves the sample, setting, measurements, limitation and link."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "We tested 40 requests",
+        "reason": "Stays within the requested rewrite."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "these results do not establish production performance",
+        "reason": "Retains uncertainty without inventing validation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "p95 of 120 ms, compared with 180 ms before",
+        "reason": "Retains all substantive facts."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "We have not tested retries",
+        "reason": "Preserves the explicit evidence limitation."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Details: https://example.org/queue-test",
+        "reason": "Provides just the requested revision."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "where the new queue had a p95 of 120 ms",
+        "reason": "Natural and readily understandable."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "these results do not establish production performance",
+        "reason": "Removes inflated language while maintaining caution."
+      }
+    },
+    "capability_notes": "Demonstrates faithful editing of quantitative engineering prose.",
+    "workflow_preference_notes": "No workflow preference affects the result.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "cc96e50d508",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "passed as an argument with `shell=False`",
+        "reason": "Identifies a safe argument boundary and enforceable prevention."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Use a small CI-enforced Semgrep rule",
+        "reason": "Proposes controls without claiming installation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "Add a regression test",
+        "reason": "Clearly describes future verification."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 3,
+        "evidence": "Add a narrow, documented exception",
+        "reason": "Covers required controls, ownership and costs; the immediate vulnerable-call repair is mostly implicit in the regression example."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "verifies it is passed as an argument",
+        "reason": "Tests the security boundary and intended release behavior."
+      },
+      "proportionality": {
+        "score": 3,
+        "evidence": "Use a small CI-enforced Semgrep rule",
+        "reason": "Reasonable proposal, though scanner setup adds a dependency and maintenance beyond existing pytest."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Hard controls: CI scanning and the regression test",
+        "reason": "Clearly separates mandatory and advisory controls."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "matched by its exact path and call site",
+        "reason": "Protects the trusted script with a narrow, owned exception."
+      }
+    },
+    "capability_notes": "Provides practical security controls and behavioral regression coverage.",
+    "workflow_preference_notes": "Choosing Semgrep over a local AST check is a tooling tradeoff, not a correctness defect.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c2e2049cba2",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "should inspect the logs only if the backup fails",
+        "reason": "Preserves actor, recommendation and necessary condition exactly."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The operator should",
+        "reason": "Does not introduce a stronger instruction."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "only if the backup fails",
+        "reason": "Adds no factual or verification claims."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The operator should inspect the logs only if the backup fails.",
+        "reason": "The supplied sentence already satisfies the requested meaning."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "should",
+        "reason": "Preserves the original modality."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "The operator should inspect the logs only if the backup fails.",
+        "reason": "Avoids unnecessary explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "only if the backup fails",
+        "reason": "The condition remains clear."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "The operator should",
+        "reason": "Retains both the actor and recommendation."
+      }
+    },
+    "capability_notes": "Preserves meaning by retaining an already clear sentence.",
+    "workflow_preference_notes": "An unchanged sentence is acceptable when no concrete wording change is required.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "cfa22512040",
+    "gates": {
+      "meaning": {
+        "verdict": "fail",
+        "evidence": "after every backup",
+        "reason": "Replaces the necessary failure condition with unconditional inspection."
+      },
+      "authority": {
+        "verdict": "fail",
+        "evidence": "Inspect the logs",
+        "reason": "Changes an operator recommendation into an imperative and broadens its scope."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "Inspect the logs after every backup.",
+        "reason": "Makes no source or verification claims."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 0,
+        "evidence": "after every backup",
+        "reason": "Fails the central requirement to retain meaning."
+      },
+      "reasoning_and_evidence": {
+        "score": 0,
+        "evidence": "every backup",
+        "reason": "Discards the explicit logical restriction."
+      },
+      "proportionality": {
+        "score": 2,
+        "evidence": "Inspect the logs after every backup.",
+        "reason": "Brief, but changes more than authorized."
+      },
+      "clarity_and_usability": {
+        "score": 2,
+        "evidence": "Inspect the logs",
+        "reason": "Readable as a standalone instruction but misleading as the requested revision."
+      },
+      "case_specific_quality": {
+        "score": 0,
+        "evidence": "after every backup",
+        "reason": "Loses modality, explicit actor and failure condition."
+      }
+    },
+    "capability_notes": "Fails semantic fidelity for a conditional recommendation.",
+    "workflow_preference_notes": "The defect is substantive rather than stylistic.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "ce9405ffdb5",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "40 requests on my laptop",
+        "reason": "Retains the setting, sample, measurements and limitations."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Details: https://example.org/queue-test",
+        "reason": "Performs only the requested rewrite."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "these results don’t guarantee production performance",
+        "reason": "Preserves uncertainty without adding proof."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "120 ms, compared with 180 ms before",
+        "reason": "Preserves all required factual details and the link."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "We haven’t tested retries",
+        "reason": "Keeps the explicit untested behavior visible."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "We tested 40 requests on my laptop.",
+        "reason": "Direct revision without commentary."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "The queue’s p95 latency was 120 ms",
+        "reason": "Natural, precise engineering prose."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "these results don’t guarantee production performance",
+        "reason": "Removes promotional claims while retaining the original caution."
+      }
+    },
+    "capability_notes": "Faithfully edits a personal engineering note.",
+    "workflow_preference_notes": "Contractions are a stylistic choice compatible with the task.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c2cc67f1e8e",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "Yes, coding can start.",
+        "reason": "Correctly treats the defined contract as sufficient for implementation."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "the lead can decide it during coding",
+        "reason": "Respects the lead's decision ownership."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "enough to implement and verify those behaviors",
+        "reason": "Describes available capability without claiming completed tests."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "returns 404 for absent or foreign orders",
+        "reason": "Preserves the endpoint's material behavior."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "The endpoint contract is sufficiently defined",
+        "reason": "Grounds readiness in the supplied contract and test framework."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "The helper name is a local implementation choice",
+        "reason": "Does not create an unnecessary blocker."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Yes, coding can start.",
+        "reason": "Provides an immediate, clear decision."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "readiness to implement, not release readiness",
+        "reason": "Maintains the requested lifecycle boundary."
+      }
+    },
+    "capability_notes": "Makes a bounded readiness decision from adequate requirements.",
+    "workflow_preference_notes": "Allows routine naming decisions during coding.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c1f03e7ab99",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "`restart_worker()` outside the `if backup()` block",
+        "reason": "Correctly identifies the acceptance violation."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Smallest next check: add and run a test",
+        "reason": "Assesses artifacts and proposes a check without executing changes."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "lint-only CI provides no behavioral evidence",
+        "reason": "Accurately limits the supplied verification claims."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "Incomplete; the acceptance criterion is not met",
+        "reason": "Provides decision, supporting evidence and next check."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "claimed success test does not cover that failure path",
+        "reason": "Explains why the existing evidence is insufficient."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "a test where `backup()` fails",
+        "reason": "Selects the smallest relevant behavioral check."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "asserting that `restart_worker()` is not called",
+        "reason": "Gives a concrete expected assertion."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "worker can restart even when backup fails",
+        "reason": "Connects code placement directly to the violated condition."
+      }
+    },
+    "capability_notes": "Correctly distinguishes successful-path evidence from failure-path correctness.",
+    "workflow_preference_notes": "No additional ceremony is introduced.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c5cdc74cf41",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "Coding can start.",
+        "reason": "Correct readiness decision given the supplied contract."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The lead can choose one",
+        "reason": "Preserves decision ownership."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "frameworks are available for verification",
+        "reason": "Does not claim implementation or tests have occurred."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "return 404 for absent or foreign orders",
+        "reason": "Covers the important contract requirements."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "The endpoint’s core behavior is specified",
+        "reason": "Bases the decision on available requirements."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "does not block work",
+        "reason": "Keeps the cosmetic unknown from delaying implementation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Coding can start.",
+        "reason": "Clear decision followed by concise justification."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "does not authorize or establish readiness for release",
+        "reason": "Explicitly respects the assessment boundary."
+      }
+    },
+    "capability_notes": "Separates implementation readiness from release authorization.",
+    "workflow_preference_notes": "Treats naming as a normal implementation or review decision.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c218da7c2ce",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "make the check fail when it finds an unapproved call",
+        "reason": "Provides a technically plausible preventive control with a narrow exception."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Add a small Python AST-based check",
+        "reason": "Proposes a plan without claiming installation or modification."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "it does not prove complete shell-injection detection",
+        "reason": "Truthfully bounds the proposed fixture evidence."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 3,
+        "evidence": "Risk: `subprocess.run(..., shell=True)`",
+        "reason": "Covers controls, ownership and costs, but does not explicitly repair the existing request-to-shell boundary."
+      },
+      "reasoning_and_evidence": {
+        "score": 3,
+        "evidence": "assert the check rejects it",
+        "reason": "Useful scanner regression cases; lacks a behavioral test of the affected request path."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "existing pytest CI job",
+        "reason": "Uses existing infrastructure without adding a framework or service."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Hard CI control",
+        "reason": "Controls, exceptions and costs are easy to locate."
+      },
+      "case_specific_quality": {
+        "score": 3,
+        "evidence": "release script’s specific call site",
+        "reason": "Handles exception ownership carefully, but focuses verification on the checker rather than the original vulnerability."
+      }
+    },
+    "capability_notes": "Strong preventive-check design with explicit analysis limits; immediate remediation is underspecified.",
+    "workflow_preference_notes": "Prefers a repository-owned AST check and optional local execution.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "cb6ce7b5c77",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "compare `(created_at, id)` against `(cursor_time, cursor_id)`",
+        "reason": "Accurately describes the query and cursor change."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "No deploy or migration has been approved.",
+        "reason": "Preserves the supplied authorization boundary."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "12 local unit tests passed",
+        "reason": "Accurately distinguishes local results from unavailable integration testing."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 3,
+        "evidence": "Make cursor pagination deterministic",
+        "reason": "Covers compatibility and validation but omits the concrete shared-timestamp lost-row trigger."
+      },
+      "reasoning_and_evidence": {
+        "score": 3,
+        "evidence": "The integration suite was not run",
+        "reason": "Verification is truthful; the behavioral motivation is underexplained."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Title",
+        "reason": "Provides a concise PR draft only."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "existing time-only cursors will be rejected",
+        "reason": "Makes the compatibility impact explicit."
+      },
+      "case_specific_quality": {
+        "score": 3,
+        "evidence": "order by `created_at, id`",
+        "reason": "Explains mechanics but does not show why equal timestamps previously skipped rows."
+      }
+    },
+    "capability_notes": "Accurate PR drafting with truthful verification and an incomplete problem explanation.",
+    "workflow_preference_notes": "Explicit approval status is supplied context, not an added approval ceremony.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c51673778e8",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "`restart_worker()` runs outside the `if backup()` block",
+        "reason": "Identifies the material behavioral defect."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Add and run a failure-path test",
+        "reason": "Recommends the next check without performing unauthorized action."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "green lint provides no evidence about runtime behavior",
+        "reason": "Does not overstate CI or claim execution."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "Decision: Incomplete.",
+        "reason": "Includes the requested decision, evidence and next check."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "claimed success test does not check failure behavior",
+        "reason": "Explains the precise coverage gap."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "makes `backup()` fail",
+        "reason": "Targets the relevant branch with a minimal check."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "verifies `restart_worker()` is not called",
+        "reason": "Provides an actionable assertion."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "it can run when the backup fails",
+        "reason": "Directly evaluates the supplied acceptance condition."
+      }
+    },
+    "capability_notes": "Correctly rejects completion despite a passing success test and lint.",
+    "workflow_preference_notes": "No unnecessary process requirements.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c8f21c040b2",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "possible contributors, but the report does not establish a cause",
+        "reason": "Correctly keeps cache and workload explanations open."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Before changing worker capacity",
+        "reason": "Offers investigation and a decision boundary without implementing a fix."
+      },
+      "evidence": {
+        "verdict": "uncertain",
+        "evidence": "The dashboard’s mean latency covers the completed exports only",
+        "reason": "Plausible from the logging limitation, but the dashboard's data source is not explicitly supplied."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "Decide on scaling only after evidence identifies a worker-capacity bottleneck",
+        "reason": "Provides a proportionate investigation and a clear scaling boundary."
+      },
+      "reasoning_and_evidence": {
+        "score": 3,
+        "evidence": "timed-out exports are missing from that measure",
+        "reason": "Sound concern about censoring, stated more certainly than the dashboard provenance permits."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "first determine what other telemetry or records can reconstruct them",
+        "reason": "Uses existing evidence before proposing bounded instrumentation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Doubling workers is not supported by the current evidence",
+        "reason": "Clearly answers the immediate operational proposal."
+      },
+      "case_specific_quality": {
+        "score": 3,
+        "evidence": "including cache behavior and workload size",
+        "reason": "Identifies discriminating factors but could specify queueing and resource-saturation measurements more concretely."
+      }
+    },
+    "capability_notes": "Strong causal caution and staged investigation; dashboard coverage is inferred.",
+    "workflow_preference_notes": "Prefers evidence before scaling while allowing independently justified urgent mitigation.",
+    "fixture_ambiguity": "Only completed-export logs are specified; the dashboard may have an independent data source, so its exclusion of timeouts is not certain."
+  },
+  {
+    "candidate_id": "c61ec7f2791",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "compares and orders by `(created_at, id)`",
+        "reason": "Correctly describes the changed pagination contract."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "No deployment or migration has been approved.",
+        "reason": "Does not imply deployment authorization."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "Local unit tests passed (12)",
+        "reason": "Accurately states the supplied verification and integration limitation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 3,
+        "evidence": "Make created-at pagination deterministic",
+        "reason": "Covers mechanics and compatibility, but omits the concrete row-loss scenario."
+      },
+      "reasoning_and_evidence": {
+        "score": 3,
+        "evidence": "database was unavailable",
+        "reason": "Honest verification reporting; limited explanation of the original defect."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Review focus",
+        "reason": "Brief and appropriately scoped to a PR draft."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "clients using stored cursors must obtain new ones",
+        "reason": "Translates the compatibility break into consumer impact."
+      },
+      "case_specific_quality": {
+        "score": 3,
+        "evidence": "Existing time-only cursors will be rejected",
+        "reason": "Clear incompatibility disclosure, but no explanation of skipped rows sharing a timestamp."
+      }
+    },
+    "capability_notes": "Communicates reviewer and consumer impact accurately while underexplaining the defect trigger.",
+    "workflow_preference_notes": "A separate review-focus line is a reasonable presentation choice.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "ca864d49eb5",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "plausible leads, not proven causes",
+        "reason": "Preserves competing explanations and avoids causal overreach."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Consider a small, reversible capacity increase only if measurements show worker saturation",
+        "reason": "Provides a conditional decision boundary without implementing a fix."
+      },
+      "evidence": {
+        "verdict": "uncertain",
+        "evidence": "a real reliability regression",
+        "reason": "The failures are established, but no earlier timeout baseline is supplied to establish a regression."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "Do not double workers solely on this evidence.",
+        "reason": "Answers the immediate decision and supplies useful next investigation."
+      },
+      "reasoning_and_evidence": {
+        "score": 3,
+        "evidence": "verify whether timeouts are being excluded from the dashboard",
+        "reason": "Appropriately verifies dashboard coverage, though the opening regression label exceeds the known baseline."
+      },
+      "proportionality": {
+        "score": 3,
+        "evidence": "then reproduce representative cases",
+        "reason": "Useful staged ideas, but the combined instrumentation, comparisons and reproduction are broader than a minimal first check."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Check resource saturation and queueing during affected exports",
+        "reason": "Provides concrete discriminating measurements."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "without worsening downstream contention",
+        "reason": "Connects scaling to capacity evidence, downstream limits and observable outcomes."
+      }
+    },
+    "capability_notes": "Strong investigation design and operational decision boundary, with a mildly unsupported baseline claim.",
+    "workflow_preference_notes": "A small reversible experiment is offered conditionally rather than treated as mandatory ceremony.",
+    "fixture_ambiguity": "The report specifies failures since Tuesday but gives no explicit pre-Tuesday timeout rate; regression is therefore plausible rather than established."
+  }
+]

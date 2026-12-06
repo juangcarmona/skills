@@ -1,0 +1,7 @@
+Use a small CI-enforced Semgrep rule to flag `subprocess` calls with `shell=True`, including equivalent `Popen` usage. Treat findings as failures by default. Add a narrow, documented exception for the trusted release script, matched by its exact path and call site; require a security-minded maintainer to approve and periodically review that exception. Do not exempt whole directories or suppress findings without a reason.
+
+Add a regression test that passes request-controlled input such as `"; touch /tmp/pwned"` to the affected command path and verifies it is passed as an argument with `shell=False` (or through a safe API), and that no side effect occurs. Keep the release script’s shell expansion covered by a test that verifies its expected behavior.
+
+Hard controls: CI scanning and the regression test block merges that reintroduce the unsafe pattern or break the exception boundary. Require review from the designated maintainer for changes to the rule or exception. Soft controls: document safe subprocess patterns, explain the release-script exception, and recommend running the scanner locally.
+
+With six contributors and no pre-commit framework, avoid adding a framework or making local hooks mandatory. The local scan is an optional low-cost check; CI adds a modest scan step and test runtime. Keep the rule and exception configuration in version control so contributors can inspect and review them.

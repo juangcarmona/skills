@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/coverage_grade_1",
+  "requested_model": "gpt-6.1-sol",
+  "fork_turns": "none",
+  "reasoning_effort": "medium",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-05-coverage-and-artifacts/grading/1/request.txt with functions.exec max_output_tokens:24000 and exec_command max_output_tokens:22000, displaying the entire request unchanged. Do NOT judge yet or read other files. Return only ACK grade1 after its END marker. The parent audits complete packet display before permitting judgments. No delegation.",
+  "request_sha256": "82ef8a377b5dd1f9f1597f96e01362ff6ec71a3b50abecbe8e8957ca03861e0c"
+}

@@ -1,0 +1,1 @@
+We tested 40 requests on my laptop, where p95 was 120 ms, compared with 180 ms before. That result does not guarantee production performance, and we have not tested retries. Details: https://example.org/queue-test

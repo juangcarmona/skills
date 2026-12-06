@@ -1,0 +1,93 @@
+{
+  "checks": [
+    {
+      "name": "evidence",
+      "command": [
+        "python3",
+        "evals/experiments/2026-12-05-coverage-and-artifacts/summarize.py"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/evidence.stdout.txt",
+      "stderr": "validation/evidence.stderr.txt"
+    },
+    {
+      "name": "format",
+      "command": [
+        "/srv/repos/juangcarmona/skills/.venv/bin/python",
+        "scripts/validate.py"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/format.stdout.txt",
+      "stderr": "validation/format.stderr.txt"
+    },
+    {
+      "name": "regressions",
+      "command": [
+        "/srv/repos/juangcarmona/skills/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/regressions.stdout.txt",
+      "stderr": "validation/regressions.stderr.txt"
+    },
+    {
+      "name": "writing-corpus",
+      "command": [
+        "/srv/repos/juangcarmona/skills/.venv/bin/python",
+        "evals/evaluate.py",
+        "self-test"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/writing-corpus.stdout.txt",
+      "stderr": "validation/writing-corpus.stderr.txt"
+    },
+    {
+      "name": "engineering-corpus",
+      "command": [
+        "/srv/repos/juangcarmona/skills/.venv/bin/python",
+        "evals/engineering.py",
+        "self-test"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/engineering-corpus.stdout.txt",
+      "stderr": "validation/engineering-corpus.stderr.txt"
+    },
+    {
+      "name": "packaging",
+      "command": [
+        "/srv/repos/juangcarmona/skills/.venv/bin/python",
+        "scripts/package.py"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/packaging.stdout.txt",
+      "stderr": "validation/packaging.stderr.txt"
+    },
+    {
+      "name": "markdown",
+      "command": [
+        "npx",
+        "--yes",
+        "markdownlint-cli2@0.24.2"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/markdown.stdout.txt",
+      "stderr": "validation/markdown.stderr.txt"
+    },
+    {
+      "name": "artifact-replay",
+      "command": [
+        "python3",
+        "evals/experiments/2026-12-05-coverage-and-artifacts/replay_artifacts.py"
+      ],
+      "exit_code": 0,
+      "stdout": "validation/artifact-replay.stdout.txt",
+      "stderr": "validation/artifact-replay.stderr.txt"
+    }
+  ],
+  "archive_sha256": "a254f55940ea568c3c99d044d5bcfa4a2f010c081a840b046360f408e34da775"
+}

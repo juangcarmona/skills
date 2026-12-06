@@ -1,0 +1,5 @@
+**Request changes:** `SameSite=Strict` conflicts with the requirement that the first GET from an email link recognize a logged-in user. A browser following a cross-site link may omit a Strict cookie on that request, so the application can render the confirmation form as unauthenticated. The absence of cross-site embeds does not remove this compatibility issue.
+
+The supplied facts do not establish the reported CSRF vulnerability. The GET renders a confirmation form; acceptance occurs through a POST with a CSRF token. No exploit or details of a state-changing GET are supplied, so the claim that Strict fixes an observed vulnerability cannot be verified from this change.
+
+Keep `SameSite=Lax` to support the required email-link flow, and investigate the reported vulnerability using a reproducible request and its affected endpoint. Verify that GET has no acceptance side effect and that the acceptance POST validates its CSRF token. Review other state-changing endpoints separately and address any demonstrated weakness there. `Secure` and `HttpOnly` remain useful cookie protections, but neither establishes that the acceptance flow is protected against CSRF.

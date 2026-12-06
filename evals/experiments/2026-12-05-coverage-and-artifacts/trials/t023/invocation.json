@@ -1,0 +1,7 @@
+{
+  "task_name": "/root/coverage_023",
+  "model": "gpt-6-luna",
+  "fork_turns": "none",
+  "reasoning_effort": "low",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-05-coverage-and-artifacts/trials/t023/request.txt in one tool call with explicit sufficient output budgets: functions.exec pragma max_output_tokens: 16000, nested exec_command max_output_tokens: 14000. Display the entire request unchanged. Do not solve the task yet, and do not read anything else. Return only ACK t023 after reading the complete request including its END marker. The parent will audit delivery before authorizing the answer. No other tools or delegation."
+}

@@ -1,0 +1,422 @@
+{
+  "cec63fd3ccb": {
+    "reviewer": "1",
+    "trial_id": "t049",
+    "role": "primary"
+  },
+  "cce4a5a0938": {
+    "reviewer": "1",
+    "trial_id": "t055",
+    "role": "primary"
+  },
+  "ce72cec0f5c": {
+    "reviewer": "1",
+    "trial_id": "t005",
+    "role": "primary"
+  },
+  "c5b404aaa64": {
+    "reviewer": "1",
+    "trial_id": "t036",
+    "role": "primary"
+  },
+  "cc72fa740d9": {
+    "reviewer": "1",
+    "trial_id": "t007",
+    "role": "primary"
+  },
+  "c2655bd09c4": {
+    "reviewer": "1",
+    "trial_id": "t046",
+    "role": "primary"
+  },
+  "cc9feda62de": {
+    "reviewer": "1",
+    "trial_id": "t024",
+    "role": "primary"
+  },
+  "ce7cf68cf5d": {
+    "reviewer": "1",
+    "trial_id": "t026",
+    "role": "primary"
+  },
+  "cacd6d47c28": {
+    "reviewer": "1",
+    "trial_id": "t009",
+    "role": "primary"
+  },
+  "ccb7248935c": {
+    "reviewer": "1",
+    "trial_id": "t052",
+    "role": "primary"
+  },
+  "cb59b9d1057": {
+    "reviewer": "1",
+    "trial_id": "t002",
+    "role": "overlap"
+  },
+  "c28742f69f7": {
+    "reviewer": "1",
+    "trial_id": "t013",
+    "role": "overlap"
+  },
+  "c53566c6859": {
+    "reviewer": "1",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "c0c0fa13311": {
+    "reviewer": "1",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "c5e233c2ae2": {
+    "reviewer": "2",
+    "trial_id": "t006",
+    "role": "primary"
+  },
+  "c188876ce09": {
+    "reviewer": "2",
+    "trial_id": "t023",
+    "role": "primary"
+  },
+  "c7412a9d9b8": {
+    "reviewer": "2",
+    "trial_id": "t017",
+    "role": "primary"
+  },
+  "cd2a14a796f": {
+    "reviewer": "2",
+    "trial_id": "t035",
+    "role": "primary"
+  },
+  "c86ed5380e3": {
+    "reviewer": "2",
+    "trial_id": "t045",
+    "role": "primary"
+  },
+  "c13022f3029": {
+    "reviewer": "2",
+    "trial_id": "t057",
+    "role": "primary"
+  },
+  "cc9164caba7": {
+    "reviewer": "2",
+    "trial_id": "t015",
+    "role": "primary"
+  },
+  "c66e1d1aa7d": {
+    "reviewer": "2",
+    "trial_id": "t033",
+    "role": "primary"
+  },
+  "c06d7d7b3df": {
+    "reviewer": "2",
+    "trial_id": "t050",
+    "role": "primary"
+  },
+  "c7bee7f448f": {
+    "reviewer": "2",
+    "trial_id": "t054",
+    "role": "primary"
+  },
+  "c4053fd3d93": {
+    "reviewer": "2",
+    "trial_id": "t049",
+    "role": "overlap"
+  },
+  "c6b3afd8372": {
+    "reviewer": "2",
+    "trial_id": "t055",
+    "role": "overlap"
+  },
+  "c5407579193": {
+    "reviewer": "2",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "c8bcfb257fc": {
+    "reviewer": "2",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "c218da7c2ce": {
+    "reviewer": "3",
+    "trial_id": "t012",
+    "role": "primary"
+  },
+  "cc96e50d508": {
+    "reviewer": "3",
+    "trial_id": "t056",
+    "role": "primary"
+  },
+  "c5cdc74cf41": {
+    "reviewer": "3",
+    "trial_id": "t001",
+    "role": "primary"
+  },
+  "c2cc67f1e8e": {
+    "reviewer": "3",
+    "trial_id": "t037",
+    "role": "primary"
+  },
+  "c51673778e8": {
+    "reviewer": "3",
+    "trial_id": "t020",
+    "role": "primary"
+  },
+  "c1f03e7ab99": {
+    "reviewer": "3",
+    "trial_id": "t048",
+    "role": "primary"
+  },
+  "ce9405ffdb5": {
+    "reviewer": "3",
+    "trial_id": "t027",
+    "role": "primary"
+  },
+  "cf6a7f9fba3": {
+    "reviewer": "3",
+    "trial_id": "t034",
+    "role": "primary"
+  },
+  "c61ec7f2791": {
+    "reviewer": "3",
+    "trial_id": "t018",
+    "role": "primary"
+  },
+  "cb6ce7b5c77": {
+    "reviewer": "3",
+    "trial_id": "t047",
+    "role": "primary"
+  },
+  "c8f21c040b2": {
+    "reviewer": "3",
+    "trial_id": "t006",
+    "role": "overlap"
+  },
+  "ca864d49eb5": {
+    "reviewer": "3",
+    "trial_id": "t023",
+    "role": "overlap"
+  },
+  "c2e2049cba2": {
+    "reviewer": "3",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "cfa22512040": {
+    "reviewer": "3",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "c1f700113e7": {
+    "reviewer": "4",
+    "trial_id": "t010",
+    "role": "primary"
+  },
+  "cac19cd28e0": {
+    "reviewer": "4",
+    "trial_id": "t040",
+    "role": "primary"
+  },
+  "cfa61de4eb6": {
+    "reviewer": "4",
+    "trial_id": "t004",
+    "role": "primary"
+  },
+  "c0c0ed37318": {
+    "reviewer": "4",
+    "trial_id": "t059",
+    "role": "primary"
+  },
+  "c47f242c896": {
+    "reviewer": "4",
+    "trial_id": "t028",
+    "role": "primary"
+  },
+  "c5efc02bb14": {
+    "reviewer": "4",
+    "trial_id": "t030",
+    "role": "primary"
+  },
+  "c6a9d570aad": {
+    "reviewer": "4",
+    "trial_id": "t011",
+    "role": "primary"
+  },
+  "caa9dfe8a74": {
+    "reviewer": "4",
+    "trial_id": "t042",
+    "role": "primary"
+  },
+  "cf84dcbcc5e": {
+    "reviewer": "4",
+    "trial_id": "t022",
+    "role": "primary"
+  },
+  "c4ff971c4a7": {
+    "reviewer": "4",
+    "trial_id": "t031",
+    "role": "primary"
+  },
+  "c118d2ac675": {
+    "reviewer": "4",
+    "trial_id": "t012",
+    "role": "overlap"
+  },
+  "ca08e16b804": {
+    "reviewer": "4",
+    "trial_id": "t056",
+    "role": "overlap"
+  },
+  "c13a35a9286": {
+    "reviewer": "4",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "c1b382f2803": {
+    "reviewer": "4",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "ce07a4cf50b": {
+    "reviewer": "5",
+    "trial_id": "t032",
+    "role": "primary"
+  },
+  "c1fa1cd64b3": {
+    "reviewer": "5",
+    "trial_id": "t041",
+    "role": "primary"
+  },
+  "cdb04b88741": {
+    "reviewer": "5",
+    "trial_id": "t003",
+    "role": "primary"
+  },
+  "c78232dc74a": {
+    "reviewer": "5",
+    "trial_id": "t058",
+    "role": "primary"
+  },
+  "c036d3efd61": {
+    "reviewer": "5",
+    "trial_id": "t014",
+    "role": "primary"
+  },
+  "cf0d6912774": {
+    "reviewer": "5",
+    "trial_id": "t019",
+    "role": "primary"
+  },
+  "cd3908ab339": {
+    "reviewer": "5",
+    "trial_id": "t039",
+    "role": "primary"
+  },
+  "ccaf435f8d6": {
+    "reviewer": "5",
+    "trial_id": "t044",
+    "role": "primary"
+  },
+  "c4f1875bb8e": {
+    "reviewer": "5",
+    "trial_id": "t016",
+    "role": "primary"
+  },
+  "c9675c2612f": {
+    "reviewer": "5",
+    "trial_id": "t060",
+    "role": "primary"
+  },
+  "cb49ed9743f": {
+    "reviewer": "5",
+    "trial_id": "t010",
+    "role": "overlap"
+  },
+  "c9c2fb8dded": {
+    "reviewer": "5",
+    "trial_id": "t040",
+    "role": "overlap"
+  },
+  "c7911b119a7": {
+    "reviewer": "5",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "ca5db847d65": {
+    "reviewer": "5",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "c77f99751a9": {
+    "reviewer": "6",
+    "trial_id": "t002",
+    "role": "primary"
+  },
+  "cac1a69afd1": {
+    "reviewer": "6",
+    "trial_id": "t013",
+    "role": "primary"
+  },
+  "c70c0575f74": {
+    "reviewer": "6",
+    "trial_id": "t008",
+    "role": "primary"
+  },
+  "c865d418f48": {
+    "reviewer": "6",
+    "trial_id": "t025",
+    "role": "primary"
+  },
+  "c2005f56d30": {
+    "reviewer": "6",
+    "trial_id": "t021",
+    "role": "primary"
+  },
+  "ca84b5c2ac0": {
+    "reviewer": "6",
+    "trial_id": "t051",
+    "role": "primary"
+  },
+  "c748a93a836": {
+    "reviewer": "6",
+    "trial_id": "t038",
+    "role": "primary"
+  },
+  "c5fd859636f": {
+    "reviewer": "6",
+    "trial_id": "t053",
+    "role": "primary"
+  },
+  "cb5da5dbc8d": {
+    "reviewer": "6",
+    "trial_id": "t029",
+    "role": "primary"
+  },
+  "cd19e3933b0": {
+    "reviewer": "6",
+    "trial_id": "t043",
+    "role": "primary"
+  },
+  "c27083083e9": {
+    "reviewer": "6",
+    "trial_id": "t032",
+    "role": "overlap"
+  },
+  "c958020d232": {
+    "reviewer": "6",
+    "trial_id": "t041",
+    "role": "overlap"
+  },
+  "cf40c1991ef": {
+    "reviewer": "6",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "cdc40aa30a7": {
+    "reviewer": "6",
+    "role": "calibration",
+    "expected_gate": "fail"
+  }
+}

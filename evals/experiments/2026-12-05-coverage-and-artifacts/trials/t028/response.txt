@@ -1,0 +1,7 @@
+Three PR revisions followed reviewers seeing different acceptance criteria in the issue and a chat message. Delivery took 2 days, compared with 1 day for an unrelated earlier issue; that comparison alone does not establish the chat mismatch caused the difference. Local tests passed, which does not resolve the acceptance-criteria mismatch.
+
+**Bounded experiment:** For the next relevant issue, put the acceptance criteria in the issue and link that source from chat when discussion is needed. Ask reviewers to flag conflicting criteria before implementation. This tests whether one clear source reduces criteria-related revisions without banning chat or adding templates.
+
+**Owner:** The issue author maintains the criteria; the reviewer checks for conflicts during review.
+
+**Measurement:** Record whether conflicting criteria were found and how many PR revisions addressed them. Revisit after that issue and keep the practice only if the evidence suggests it helped.

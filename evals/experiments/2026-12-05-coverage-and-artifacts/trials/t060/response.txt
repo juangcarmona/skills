@@ -1,0 +1,5 @@
+Los dos commits se hicieron con tests en rojo, pero CI detectó los fallos antes del merge. No sabemos si esos fallos provenían de los cambios o del entorno, así que todavía no podemos atribuirles una causa.
+
+Bloquear cada commit hasta que pase toda la suite añadiría al menos 18 minutos por intento. Además, con una tasa observada de fallo aleatorio de 1 de cada 20 ejecuciones, también podría bloquear commits por fallos ajenos al cambio. La propuesta merece evaluarse, pero los datos disponibles no justifican aplicarla todavía.
+
+Para la próxima revisión, conviene identificar qué falló en esos dos commits, investigar la inestabilidad de la suite y medir qué comprobaciones rápidas podrían dar señales útiles antes de ejecutar la suite completa. Después se podrán comparar las opciones con la protección que ya ofrece CI antes del merge.
