@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/worker_recovery_2",
+  "requested_model": "gpt-6.1-sol",
+  "fork_turns": "none",
+  "reasoning_effort": "medium",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-07-worker-review-recovery/2/request.txt in its own functions.exec cell with max_output_tokens:10000 and exec_command max_output_tokens:9000, then follow its chunk-reading instructions in this same preflight turn. Do not judge or read any other files. No delegation. Return the specified receipt only after every chunk was fully visible.",
+  "request_sha256": "4f8d7c1162e9eb20e13f253d7534a3bf721f64b0186015c16f04cb32655d1655"
+}

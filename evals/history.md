@@ -171,3 +171,16 @@ The [2026-12-07 follow-up](experiments/2026-12-07-autonomous-worker/report.md) e
 Both blind Sol contexts report effective-display truncation before judgment despite complete raw retained payloads. The batch stops: **0 reviews, 0/4 calibration controls evaluated, 0/4 overlap pairs evaluated, all eight quality scores null and four inconclusive quality comparisons**. Nine agent public-test runs include one initial import failure and eight final passes; all final tested-file hashes match. All failures and raw records remain retained. Do not equate complete raw payload retention with confirmed effective model input.
 
 The separate guardrail ownership 0.1.2 patch remains behaviorally unmeasured. Fix chunked reviewer delivery before further model consumption; future work remains in [issue #4](https://github.com/juangcarmona/skills/issues/4).
+
+## Worker review recovery — 2026-12-07
+
+A [separate recovery](experiments/2026-12-07-worker-review-recovery/report.md) delivers the original eight artifacts to two fresh Sol reviewers in bounded chunks. Both confirm complete receipt before judgment. No generators rerun; original failed preflights and null scores remain unchanged. These new model judgments evaluate write-maintainable-code 0.1.1, with 4/4 calibration and 4/4 independently rerated gate/quality agreement.
+
+| Model | Repetition | Baseline | Skill | Difference |
+| --- | --- | --- | --- | --- |
+| Luna | 1 | 10 | 10 | 0 |
+| Luna | 2 | 9.5 | 10 | +0.5 |
+| Terra | 1 | 10 | 10 | 0 |
+| Terra | 2 | 10 | 10 | 0 |
+
+The one positive difference concerns unnecessary package exports and unused code in a baseline; functional acceptance passes for both conditions. This single authored task and small judgment difference do not establish general efficacy. The guardrail 0.1.2 patch remains behaviorally unmeasured. Recovery consumes four additional model turns; its usage and parser clarification are retained separately.

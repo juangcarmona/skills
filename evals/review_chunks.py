@@ -65,7 +65,11 @@ def verify_delivery(folder, index, trace, acknowledgement, reviewer):
     assert acknowledgement['ack'] == f'recovery{reviewer}'
     assert acknowledgement['complete'] is True
     assert acknowledgement['truncation_observed'] is False
-    assert acknowledgement['end_markers'] == [c['marker'] for c in index['chunks']]
+    received = acknowledgement['end_markers']
+    expected = index['chunks']
+    assert len(received) == len(expected)
+    for i, (value, chunk) in enumerate(zip(received, expected), 1):
+        assert value in (chunk['marker'], f'END CHUNK {i}/{len(expected)} {chunk["marker"]}')
     displayed = [s for event in trace if event['type'] == 'tool_result' for s in strings(event['output'])]
     pieces = []
     for c in index['chunks']:

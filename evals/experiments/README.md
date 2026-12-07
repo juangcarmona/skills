@@ -76,3 +76,5 @@ The broader adversarial protocol remains planned. The response pilot and second 
 ## Autonomous repository follow-up
 
 The [2026-12-07 worker batch](2026-12-07-autonomous-worker/report.md) retains actual agent edits, added tests and nine agent-invoked public checks, followed by separate parent acceptance. All eight final artifacts pass. Both reviewers decline scoring after reported effective-input truncation; generation completes and review stops. Raw full payloads do not establish full ingestion. Keep null scores and the failed delivery records visible, and fix reviewer chunking before another batch.
+
+The [separate worker review recovery](2026-12-07-worker-review-recovery/report.md) now records bounded chunk delivery, explicit effective-view confirmations, 4/4 calibration and 4/4 reviewer agreement. It yields one small proportionality gain and three ties on the same artifacts; the original stopped records remain untouched.

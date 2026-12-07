@@ -23,6 +23,8 @@ class ReviewChunkTests(unittest.TestCase):
             trace = [{'type': 'tool_result', 'output': (folder / c['path']).read_text()} for c in index['chunks']]
             ack = dict(ack='recovery1', complete=True, truncation_observed=False, end_markers=[c['marker'] for c in index['chunks']])
             CHUNKS.verify_delivery(folder, index, trace, ack, '1')
+            full = dict(ack, end_markers=[f'END CHUNK {i}/{len(index["chunks"])} {c["marker"]}' for i, c in enumerate(index['chunks'], 1)])
+            CHUNKS.verify_delivery(folder, index, trace, full, '1')
             with self.assertRaisesRegex(AssertionError, 'chunk not displayed'):
                 CHUNKS.verify_delivery(folder, index, trace[:-1], ack, '1')
             ack['truncation_observed'] = True
