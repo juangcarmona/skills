@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Clarify retained exception ownership in propose-code-security-guardrails 0.1.2, keeping existing roles and unknown responsibilities explicit. Add two authored regression cases; this version has no observed model trial and inherits no prior score.
+
 - Retain 22 additional transfer/repetition trials, Spanish probability review, four executed repository artifacts, and zero-inference native explicit-delivery probes. Keep all ties, the guardrail regression, uncertainty, read incidents and usage visible; no skill version changes or general efficacy claim.
 
 - Refine plan-quality, review-code-security and propose-code-security-guardrails to 0.1.1 against retained QA proportionality, exploit-example precision and remediation/behavior-test findings. Evaluate exact old/new bundles in a separate matched series; retain previous results unchanged.

@@ -146,6 +146,12 @@ Three blind Sol reviewers pass 6/6 calibration; independent gate vectors agree f
 
 Native explicit delivery succeeds in four synthetic project/user/collision scenarios and for the complete actual write-for-llms entrypoint, using a local fake endpoint with zero inference. Its Codex CLI 0.172.0 differs from the model sessions' reported 0.163.0. Implicit activation, reference retrieval, cloud behavior and cross-tool compatibility remain untested. Author-informed cases and high baseline scores do not establish general skill efficacy; prior scores remain attached to their own series.
 
+## Guardrail exception ownership refinement
+
+propose-code-security-guardrails 0.1.2 explicitly identifies ownership for each retained exception as well as the control, and preserves known roles or marks ownership unresolved. The change addresses the recurring omission in the [transfer experiment](experiments/2026-12-06-transfer-and-artifacts/report.md), including [trial t003](experiments/2026-12-06-transfer-and-artifacts/trials/t003/response.txt). Two authored cases cover an existing release owner and an unknown owner without creating a security approval function. See the [refinement validation note](results/guardrail-exception-owners-v0.1.2.md).
+
+This new bundle is **behaviorally unmeasured**. Authored controls and local checks do not prove the omission is resolved, and 0.1.1 scores remain attached to their original bundles. The autonomous coding experiment evaluates write-maintainable-code separately; it is not evidence for this guardrail patch.
+
 ## Existing fixture and tooling evidence
 
 | Collection / refinement | Evidence | Interpretation |

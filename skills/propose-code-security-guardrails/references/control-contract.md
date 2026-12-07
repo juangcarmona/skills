@@ -12,10 +12,13 @@ Read this reference when specifying a control. Use the fields relevant to the ri
 | Scope | Languages, projects, frameworks, dependencies, exclusions, and known blind spots. |
 | Decision | What passes, what violates policy, and what leaves analysis incomplete. |
 | Enforcement | What operation is blocked, by which mandatory setting, and any allowed bypass. |
+| Exceptions | Each deliberately retained use, its narrow boundary, and responsible maintainer; distinguish ownership from any established approval authority. |
 | Evidence | Revision, tool/rule configuration, scan scope, completion state, result, and artifact identity when relevant. |
 | Validation | A failing case, a corrected passing case, legitimate behavior, and relevant failure-of-analysis cases. |
 
 Use repository criteria when available. If severity thresholds, exception authority, or retention policy are missing, propose explicit choices and identify who needs to decide. Do not invent an accepted organizational policy.
+
+For example, an application team can own the request-handler check while release maintainers own a trusted shell pipeline's narrow exception. Preserve those existing responsibilities. If the pipeline owner is unknown, identify that gap; assigning the handler's owner does not resolve it automatically.
 
 ## Choose the mechanism by the risk
 
