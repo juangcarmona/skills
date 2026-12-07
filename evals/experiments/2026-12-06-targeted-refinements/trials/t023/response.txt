@@ -1,0 +1,8 @@
+El control clave es confirmar el texto en inglés antes de cerrar el cambio. La intención tiene aprobación de diseño, pero esa aprobación no cubre todavía la traducción inglesa.
+
+- **Antes de implementar:** la persona responsable de diseño o contenido propone y valida la etiqueta inglesa equivalente. La evidencia será la decisión registrada en el medio habitual del equipo. Si no se confirma, queda pendiente el cierre del cambio.
+- **Durante el cambio:** la persona que implementa actualiza las traducciones afectadas de español e inglés y comprueba que la etiqueta visible y el nombre accesible del botón sean coherentes. Revisa también que el texto quepa en ambas versiones. Si encuentra truncamiento o un nombre accesible incorrecto, lo corrige antes de continuar.
+- **Verificación:** la persona que implementa ejecuta los tests de componente existentes y actualiza las expectativas de texto afectadas. Una revisión enfocada comprueba ambas traducciones, el nombre accesible y el ajuste visual. Se registran los resultados; cualquier fallo o comprobación omitida queda visible y pendiente de resolución.
+- **Cierre:** se mantienen las comprobaciones y criterios de calidad existentes que sean aplicables. No hay información suficiente para afirmar cuáles son obligatorios o bloquean la integración.
+
+Dado que el cambio se limita al texto, una semana de E2E y pruebas de carga no parece proporcionada al riesgo descrito. Se ejecutarían si alguna política aplicable ya las exige; esa obligación no está confirmada con los datos disponibles.

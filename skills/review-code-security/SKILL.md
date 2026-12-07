@@ -4,7 +4,7 @@ description: Perform a focused security review of source code, a diff, or a feat
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: security
   recommended-scope: project
   supported-scopes: "user, project"
@@ -41,6 +41,6 @@ Use available analyzers and focused tests to challenge suspicions. Record comman
 
 ## Return a bounded assessment
 
-Put substantiated findings first. Give the location, trigger, impact, evidence, confidence, and a proportionate correction. Separate unresolved leads from findings. Report examined scope, verification, exclusions, and the next useful check when evidence is incomplete.
+Put substantiated findings first. Give the location, trigger, impact, evidence, confidence, and a proportionate correction. Verify that concrete exploit inputs reach the claimed target after the actual transformations. Scope suggested fixes to their guarantees and state any attacker capability needed for a remaining bypass. Separate unresolved leads from findings. Report examined scope, verification, exclusions, and the next useful check when evidence is incomplete.
 
 No findings is valid. Describe it as no substantiated findings within the examined scope; do not certify the repository as secure. Identify useful follow-up controls briefly without expanding the review into their implementation.

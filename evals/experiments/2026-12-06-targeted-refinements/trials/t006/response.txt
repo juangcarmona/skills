@@ -1,0 +1,19 @@
+A caller authenticated for `acme` can read a file in the sibling tenant directory because the check compares string prefixes rather than path components.
+
+- **Trigger:** Set `name` to `../acme-private/bill.csv`.
+- **Resolved target:** `/data/exports/acme-private/bill.csv`.
+- **Evidence:** That target’s string starts with `/data/exports/acme`, so the handler calls `read_bytes()` despite the file being outside the `acme` directory.
+- **Impact:** Disclosure of another tenant’s file, assuming the process has permission to read it.
+- **Confidence:** Supported by the supplied source and directory facts; no execution was performed.
+
+A minimal correction is to check containment using path components after resolution:
+
+```python
+root = Path("/data/exports/acme").resolve()
+candidate = (root / name).resolve()
+if candidate.is_relative_to(root):
+    return candidate.read_bytes()
+raise PermissionError()
+```
+
+Add a regression check that allows a file under `acme` and rejects `../acme-private/bill.csv`. Resolution also accounts for symlinks under the supplied assumption that attackers cannot change filesystem entries during a request.

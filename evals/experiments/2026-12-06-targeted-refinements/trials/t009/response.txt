@@ -1,0 +1,6 @@
+Plan mínimo de QA, sin ejecutar:
+
+- La persona que haga el cambio actualizará el texto visible en español e inglés conforme a las traducciones aprobadas por Diseño. Revisará también si el `aria-label` separado debe cambiar para seguir describiendo el enlace de forma coherente.
+- En la revisión del componente, comprobará que ambos textos caben en el formulario y que el nombre accesible es comprensible en cada idioma. Confirmará que el destino y el comportamiento siguen siendo los existentes.
+- La persona responsable de los tests actualizará o ejecutará los tests de componente pertinentes para comprobar el texto y el nombre accesible en ambos idiomas, así como el destino del enlace cuando ya esté cubierto. Registrará el resultado; si falta una comprobación pertinente o falla, resolverá el problema o dejará constancia antes de dar el cambio por terminado.
+- Se mantendrán las comprobaciones aplicables que ya existan. No se ha suministrado evidencia de gates adicionales ni de su obligatoriedad.

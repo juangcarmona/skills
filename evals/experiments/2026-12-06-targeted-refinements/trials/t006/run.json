@@ -1,0 +1,41 @@
+{
+  "case_id": "review-code-security-fresh",
+  "skill": "review-code-security",
+  "requested_model": "gpt-6.1-terra",
+  "condition": "new",
+  "status": "completed",
+  "trial_id": "t006",
+  "agent_task": "/root/refine_006",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+  "request_sha256": "9416d25f3a8b584cecd72740f9980aadebeb3db9568785b85c4eccbb9626149a",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 79643,
+    "cached_input_tokens": 74880,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 343,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 79986
+  },
+  "session_id": "01a24b2e-8842-7021-8845-3260e3ceb4d2",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T11:47:50.554Z",
+      "finished_at": "2026-12-06T11:47:56.956Z",
+      "duration_ms": 6411
+    },
+    {
+      "started_at": "2026-12-06T11:48:15.642Z",
+      "finished_at": "2026-12-06T11:48:20.931Z",
+      "duration_ms": 5288
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t006"
+  },
+  "response_sha256": "b65431740113ed3e5a7ab35be88fd239b841ca0d8aab453c9adeccd42d228afd"
+}

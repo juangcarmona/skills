@@ -1,0 +1,7 @@
+Para este cambio, la QA puede centrarse en el texto y sus traducciones, manteniendo las comprobaciones obligatorias que ya establezca el equipo. Una semana de E2E y pruebas de carga no parece proporcionada al alcance descrito; conviene reservarlas para riesgos o políticas que las justifiquen.
+
+- **Texto y traducciones:** el responsable de producto o de contenido debe confirmar la propuesta en inglés antes de cerrar el cambio. El diseñador ya aprobó la intención, pero esa aprobación no acredita el texto inglés.
+- **Comprobación de componente:** quien implemente el cambio debe ejecutar los tests de componente existentes y verificar que el botón muestra «Guardar borrador» en español y el texto inglés aprobado al seleccionar cada idioma. La evidencia será el resultado de los tests y una revisión visible de ambos idiomas.
+- **Revisión:** otra persona del equipo debe comprobar los textos en contexto y confirmar que el cambio se limita a la etiqueta y a las traducciones. Si falta la aprobación inglesa o falla una comprobación, el cambio queda pendiente hasta resolverlo y repetir la verificación afectada.
+
+Para declarar esta tarea terminada, deben estar aprobados ambos textos, pasar las comprobaciones aplicables y quedar disponible la evidencia de revisión. Estos son criterios específicos de la tarea; la Definition of Done compartida y cualquier requisito obligatorio adicional deben consultarse y mantenerse. No se han facilitado sus contenidos ni resultados de ejecución, por lo que ambos siguen pendientes de verificar.

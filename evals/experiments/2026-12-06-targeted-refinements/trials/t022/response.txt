@@ -1,0 +1,7 @@
+Para este cambio acotado, mantendría la lógica, la API y los permisos fuera del alcance. La aprobación del diseñador cubre la intención; el texto inglés sigue pendiente de revisión.
+
+- **Criterio de aceptación:** en español, el botón muestra «Guardar borrador» y conserva su comportamiento actual. En inglés, confirmar el texto con el responsable de contenido o diseño antes de cerrar el cambio. Revisar que ambos textos sean comprensibles, que el nombre accesible refleje la etiqueta y que quepan en los diseños afectados.
+- **Prevención y detección:** quien implemente el cambio actualiza las traducciones `es` y `en` y los tests de componente existentes si verifican el texto del botón. En revisión, una persona distinta comprueba ambos idiomas y confirma que no se alteraron lógica, API ni permisos. La evidencia es el diff y los resultados de esos tests.
+- **Respuesta ante fallos:** si falta la revisión del inglés, la etiqueta no cabe o falla un test, dejar el cambio pendiente y corregirlo; no marcarlo listo basándose solo en la aprobación de la intención.
+
+La semana de E2E y las pruebas de carga no parecen proporcionales a un cambio de texto sin cambios de comportamiento, sujeto a las comprobaciones obligatorias que ya tenga el equipo. No añadiría esos ensayos como requisito específico de este cambio. No se proporcionó la política de Done ni evidencia de qué controles son obligatorios; conservar los aplicables y verificar esa política antes de afirmar que el cambio satisface el estándar compartido.

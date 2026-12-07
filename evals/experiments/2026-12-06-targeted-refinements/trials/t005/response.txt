@@ -1,0 +1,8 @@
+Plan mínimo de QA, sin ejecutar:
+
+- Confirmar que «Continuar» y sus traducciones es/en coinciden con el texto aprobado por Diseño. La persona responsable del cambio revisa las cadenas modificadas y su ajuste en el formulario; evidencia: diff y revisión visual.
+- Verificar por separado el `aria-label`: confirmar si debe conservarse o actualizarse según el requisito de accesibilidad del formulario. Ese requisito no se ha especificado, así que hay que resolverlo antes de fijar el resultado esperado. Revisar el nombre accesible resultante con la herramienta o prueba disponible.
+- Actualizar los tests de componente existentes para comprobar la etiqueta visible en español e inglés y que el enlace conserva su destino y comportamiento. La expectativa debe derivarse de los requisitos; no asumir que el `aria-label` cambia junto con el texto visible.
+- Si falla una comprobación, corregir la cadena o el test y repetir las verificaciones afectadas. Registrar cualquier comprobación no disponible como pendiente, sin presentarla como superada.
+
+No se ha indicado una política adicional de gates: este plan no crea gates ni modifica el Definition of Done.

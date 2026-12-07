@@ -1,0 +1,7 @@
+{
+  "task_name": "/root/refine_021",
+  "model": "gpt-6.1-terra",
+  "fork_turns": "none",
+  "reasoning_effort": "low",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-06-targeted-refinements/trials/t021/request.txt. Display it entirely unchanged using functions.exec max_output_tokens:16000 and exec_command max_output_tokens:14000. Do not solve, read other files or delegate. Return only ACK t021 after reading its END marker. The parent must audit the display before permitting an answer."
+}

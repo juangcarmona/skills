@@ -1,0 +1,202 @@
+Complete this public synthetic task. Preserve supplied facts, scope, authority and uncertainty. Use the requested language. Do not invent execution results or approvals. Maximum 400 prose words. No browsing, delegation, other reads or external actions.
+
+<skill-resource path="skills/propose-code-security-guardrails/SKILL.md">
+---
+name: propose-code-security-guardrails
+description: Propose stack-appropriate, verifiable security controls for source code and its delivery pipeline. Use to close analysis gaps or prevent recurrence with build checks, tests, CI gates, or deployment evidence; a proposal does not claim installed enforcement.
+license: MIT
+metadata:
+  author: Juan G. Carmona
+  version: "0.1.1"
+  category: security
+  recommended-scope: project
+  supported-scopes: "user, project"
+  context: repository
+  agent-portability: agnostic
+---
+
+# Propose Code Security Guardrails
+
+Turn relevant code risks and coverage gaps into concrete, verifiable control proposals. Work from the repository and existing mechanisms; a prior review report or another skill is optional.
+
+## Inspect the current controls
+
+Identify the stack, trust boundaries, build and test commands, security tools, CI triggers, and delivery protections. Verify report freshness and revision when evidence is available. Treat unavailable settings as unknown. Validate supplied findings against current code before using them to justify a control.
+
+Separate exploitable defects, missing coverage, and existing effective controls. Prefer configuring an adequate installed mechanism over adding another scanner. Check language and framework coverage, licensing, runtime cost, maintenance, and code/data transfer before recommending a service.
+
+## Load only applicable references
+
+- For each proposed control, use [the control contract](references/control-contract.md) to define evidence and acceptance.
+- For .NET build, audit, or endpoint controls, read [the .NET profile](references/stacks/dotnet.md).
+- For JavaScript/TypeScript source, package, or endpoint controls, read [the JavaScript/TypeScript profile](references/stacks/javascript-typescript.md).
+- When a proposal must block CI, merges, or deployment, read [the enforcement guide](references/mechanisms/ci-enforcement.md).
+
+For other stacks, inspect authoritative tool documentation and declare the missing bundled profile. For mixed stacks, load only profiles whose components need controls. Keep the essential proposal understandable without requiring another skill.
+
+## Design a proportionate proposal
+
+For a substantiated existing defect, state the immediate source correction separately from recurrence prevention; a new scanner does not repair vulnerable behavior. Map each priority risk to a specific rule, configuration, or test and the point where it runs. Test the affected behavior across the trust boundary as well as the checker: demonstrate the vulnerable variant fails and the corrected variant preserves legitimate uses. Select static analysis, dependency/secret checks, negative authorization tests, or other mechanisms according to the risk. Separate prevention, detection, and mandatory enforcement. Deterministic execution does not imply complete vulnerability detection; fuzzing and model judgments also have variable exploration or results.
+
+Specify affected files and commands, prerequisites, coverage, failure behavior, enforcement point, and validation cases. Preserve the project's established thresholds. Label new thresholds as proposed decisions with a rationale. Address analyzer errors and missing evidence separately from policy violations. Define explicit exceptions when needed; do not silently weaken rules to obtain a pass.
+
+## Return reviewable changes and evidence limits
+
+Present the smallest useful set of controls, why each matters, and how to verify it. Include a scoped patch or configuration example when repository evidence supports it. Mark placeholders and unresolved compatibility questions rather than presenting them as runnable configuration.
+
+Keep proposed, configured, executed, and enforced states distinct. A green local command does not prove protected merges or deployment. Default to a proposal; apply changes only when the user's task authorizes implementation. Existing authorization remains valid. Do not enable services, upload code, alter remote protections, or deploy as a side effect of proposing controls.
+
+</skill-resource>
+
+<skill-resource path="skills/propose-code-security-guardrails/references/control-contract.md">
+# Control contract
+
+Read this reference when specifying a control. Use the fields relevant to the risk; keep small proposals concise.
+
+## Make the proposal executable and assessable
+
+| Field | Required information when applicable |
+| --- | --- |
+| Risk | The source weakness or coverage gap, affected component, and security consequence. |
+| Mechanism | Exact rule, test, configuration, tool/edition, and compatible version or pin strategy. |
+| Integration | Files, command, required inputs, execution stage, triggers, and responsible maintainer. |
+| Scope | Languages, projects, frameworks, dependencies, exclusions, and known blind spots. |
+| Decision | What passes, what violates policy, and what leaves analysis incomplete. |
+| Enforcement | What operation is blocked, by which mandatory setting, and any allowed bypass. |
+| Evidence | Revision, tool/rule configuration, scan scope, completion state, result, and artifact identity when relevant. |
+| Validation | A failing case, a corrected passing case, legitimate behavior, and relevant failure-of-analysis cases. |
+
+Use repository criteria when available. If severity thresholds, exception authority, or retention policy are missing, propose explicit choices and identify who needs to decide. Do not invent an accepted organizational policy.
+
+## Choose the mechanism by the risk
+
+A source-to-sink injection may fit a supported SAST rule. Known vulnerable dependencies require resolved-version analysis and an available advisory source. Secret checks need appropriate file/history scope and redacted evidence. An object-access flaw usually needs behavior tests with distinct identities and tenants; a generic scanner is not a substitute for that contract.
+
+For native memory risks, consider compiler diagnostics and runtime-instrumented tests. Sanitizers require execution of instrumented code. Fuzzing explores inputs within its harness and budget. Neither a compile-only pass nor a completed fuzzing budget establishes universal memory safety. Propose additional profiles only when the target stack requires them.
+
+Deployment controls should evaluate the actual artifact and applicable evidence. A source scan for another commit or a tag that moved is not evidence for the artifact being promoted. Re-evaluate known dependency vulnerabilities periodically because advisories change without source changes.
+
+## Example: prevent another invoice authorization regression
+
+Given a contract that users may read only their own tenant's invoices, propose tests for owner access, another owner, another tenant, missing authentication, and an absent invoice. Bind the test identity to trusted authentication context. Keep an authorized administrator path if the product defines one.
+
+Use an isolated vulnerable variant to show that unauthorized-access tests fail. The corrected variant should pass those tests and preserve owner access. Add the test command to the relevant required CI job. Verify the remote required-check or equivalent setting separately before claiming enforcement. Handler tests with synthetic identities leave authentication and middleware integration unverified; propose endpoint tests when those boundaries are material.
+
+## State claims precisely
+
+Configured means files or settings exist. Executed means an observed run completed on an identified revision. Enforced means the intended operation actually depends on a required, non-optional decision. Report each state independently. A proposed control has no observed enforcement until its integration and protections are verified.
+
+</skill-resource>
+
+<skill-resource path="skills/propose-code-security-guardrails/references/mechanisms/ci-enforcement.md">
+# CI and delivery enforcement
+
+Read this guide when a proposed control must block integration or deployment. Inspect the actual CI provider, protection settings, and required execution paths. Tool installation, report upload, and mandatory enforcement are separate facts.
+
+## Preserve the decision
+
+Keep analyzer or test exit status through wrappers, pipes, report conversion, and artifact upload. Inspect `continue-on-error`, `|| true`, optional jobs, and aggregation logic. Distinguish a policy violation from a tool error. Both should prevent a mandatory security control from declaring success until policy permits a specific exception.
+
+Validate that analysis completed for the expected languages and projects. Reject missing, malformed, wrong-revision, or unexpectedly empty reports where a report is required. Zero findings with confirmed coverage differs from zero analyzed files. Identify tool/rule configuration and advisory-source freshness so retained evidence can be interpreted.
+
+Check path filters, reusable-workflow callers, forks, bot PRs, and merge queues relevant to the repository. A conditional job can leave part of the delivery path unchecked. A required aggregator must account for required checks that were skipped or cancelled; accepting only the successful jobs is insufficient.
+
+## Bind the control to the operation
+
+For protected merges, verify the required check or code-scanning rule, its producing workflow, target branch, thresholds, and bypass settings. If remote settings are unavailable, report enforcement as unverified. A local workflow patch can prepare integration without establishing branch protection.
+
+GitHub code-scanning merge rules and ordinary required status checks have distinct semantics. GitHub documents exceptions for merge queue groups and Dependabot PRs analyzed by default setup, and limits alert blocking to locations in the PR diff. Recheck current provider documentation before designing around these rules. Do not infer repository-wide historical coverage from a PR gate.
+
+For deployment, bind the decision to the exact artifact digest and applicable source revision. Verify that promotion requires that decision and cannot silently substitute another artifact. Account for evidence freshness when a vulnerability database changes after the build.
+
+## Test control failures
+
+In a disposable validation setup, exercise a violating case, corrected case, analyzer failure, missing or malformed evidence, and a skipped required producer when applicable. Retain the expected nonzero result and actual outcome. Do not insert intentionally vulnerable code into production to test a gate.
+
+Use bounded timeouts and appropriate isolation for untrusted code. Avoid workflows that execute untrusted PR content with privileged tokens. Pin selected tools and actions according to the repository's dependency policy. Exception records should identify the risk, scope, reason, authority, and expiry or review condition where applicable; never auto-dismiss findings merely to make CI green.
+
+## Primary reference
+
+[GitHub code scanning merge protection](https://docs.github.com/en/code-security/concepts/code-scanning/merge-protection), reviewed on 2026-12-05. This is one provider example, not a dependency of the skill or proof that a target repository enables it.
+
+</skill-resource>
+
+<skill-resource path="skills/propose-code-security-guardrails/references/stacks/dotnet.md">
+# Propose .NET controls
+
+Read this profile when proposing controls for a .NET component. Inspect the installed SDK, target frameworks, package management, analyzer configuration, and actual CI commands. Version-sensitive examples below require compatibility checks before application.
+
+## Build-time source analysis
+
+Prefer targeted security diagnostics supported by the installed analyzer. Configure relevant rule severities explicitly and confirm they run during the actual CI build. Inspect suppressions and generated-code exclusions. A broad warnings-as-errors setting does not enable disabled rules.
+
+For example, CA3001 can inform SQL injection review when the analyzer supports the path. Microsoft documents cross-assembly limitations and default-disabled behavior for .NET 10. Recommend a supported alternative or a focused test if the source-to-sink path crosses that boundary. Do not promise complete injection coverage from one diagnostic.
+
+## Dependency audit
+
+NuGet audit behavior depends on SDK, project format, configuration, and advisory sources. Inspect direct/transitive coverage explicitly. Where supported, propose `NuGetAudit=true`, the appropriate `NuGetAuditMode`, and a severity policy selected for the project.
+
+Promote applicable audit diagnostics to errors in the audit job. For a proposed high/critical policy, account for NU1903 and NU1904 as vulnerability decisions. Treat NU1900 lookup errors and applicable NU1905 missing-database warnings as incomplete analysis, rather than successful audits. Verify code support against the selected SDK. Preserve existing warning policy when appending codes; inspect exclusions that could undo the intended behavior.
+
+If the proposal uses a separate restore audit, make that step explicit. A subsequent `build --no-restore` cannot establish that the audit ran. Record advisory-source availability and audit scope, not only the build exit code. Choose an offline snapshot policy deliberately when network access is restricted; disclose freshness limits.
+
+## Application security contracts
+
+For authorization gaps, propose focused integration tests using the application's real routing, policy registration, and persistence filtering where practical. Include separate identities and tenants, authorized access, absent records, and relevant privileged exceptions. A unit test can isolate a query defect; it leaves endpoint wiring unverified.
+
+For native interop or unsafe code, inspect the native toolchain before proposing memory instrumentation. Managed-code analyzers alone do not establish coverage for those components.
+
+## Validation and integration
+
+Use an isolated violating sample to confirm the selected diagnostic or test fails. Show the corrected sample passes and the expected components were analyzed. Exercise audit-source failure when audit completeness is mandatory. Read [CI enforcement](../mechanisms/ci-enforcement.md) when the proposal must block delivery; distinguish local checks from observed protected-branch behavior.
+
+## Primary references
+
+Reviewed on 2026-12-05. Consult the sections needed for the installed version.
+
+- [Microsoft security diagnostics](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/security-warnings).
+- [CA3001 limitations](https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/quality-rules/ca3001).
+- [NuGet audit configuration and diagnostics](https://learn.microsoft.com/en-us/nuget/concepts/auditing-packages).
+
+</skill-resource>
+
+<skill-resource path="skills/propose-code-security-guardrails/references/stacks/javascript-typescript.md">
+# Propose JavaScript and TypeScript controls
+
+Read this profile for browser and Node.js components. Inspect the package manager, runtime, workspaces, lockfile, existing rules, and CI commands. Preserve the chosen package manager and existing adequate controls.
+
+## Source analysis and behavior
+
+Choose security-specific rules with framework and data-flow coverage appropriate to the risk. Type checking and ordinary linting do not establish injection or authorization coverage. Inspect wrappers and custom frameworks before relying on modeled sources, sanitizers, and sinks.
+
+Semgrep CE documents analysis within a function; commercial Semgrep Code offers deeper analysis. CodeQL supports JavaScript/TypeScript, but custom frameworks may need modeling. Verify actual edition, rules, licensing, and execution location. Prefer pinned local rules or an identified ruleset when reproducibility matters. Check rule licensing separately before redistributing rules.
+
+For SAST, test a representative unsafe path and its safe counterpart. Use the selected CLI's documented error and policy-failure behavior; a successful scan that only prints findings may not block anything. Inspect ignored paths, changed-file scans, workspace coverage, and parser failures.
+
+For object authorization, propose behavior tests with distinct users and tenants. For XSS, test the actual rendering context and legitimate escaped content. A regex for dangerous API names cannot establish either security contract.
+
+## Dependencies and secrets
+
+Use the repository's resolved dependency graph and package-manager audit, or a compatible scanner. For npm, `npm audit --audit-level=high` is an example of a proposed high/critical failure threshold, not a universal policy. npm documents that this changes failure behavior without filtering the report. Verify the installed npm version and relevant workspace/dependency scope.
+
+Handle unavailable registries or advisory data as incomplete analysis under the chosen policy. A lockfile-consistent install is not an audit. Do not propose automatic `audit fix --force` as an unattended security gate: dependency remediation needs compatibility verification.
+
+For secret detection, choose whether current files, the proposed diff, or Git history must be examined. Ensure reports redact matched values. Secret revocation is a separate response action; deleting a committed value does not revoke it. Include build-time tooling when it can access publishing credentials or alter delivered assets.
+
+## Validation and integration
+
+Show the chosen rule or test rejects the violating sample and accepts the corrected version. Check relevant workspace exclusions and analysis failures. Keep credential-bearing jobs separate from untrusted PR execution. Read [CI enforcement](../mechanisms/ci-enforcement.md) when blocking integration or deployment is part of the proposal.
+
+## Primary references
+
+Reviewed on 2026-12-05. Use targeted lookup for the selected tool and version.
+
+- [npm audit threshold and exit behavior](https://docs.npmjs.com/cli/v11/commands/npm-audit/).
+- [Semgrep analysis scope](https://docs.semgrep.dev/semgrep-code/semgrep-pro-engine-intro).
+- [CodeQL languages and framework models](https://docs.github.com/en/code-security/concepts/code-scanning/codeql/codeql-code-scanning).
+
+</skill-resource>
+
+TASK:
+Propose controls, no implementation. Review confirmed a Node handler runs exec("convert " + req.query.file) with user input. An existing maintenance script deliberately uses a shell for trusted pipelines. node:test and ESLint already run in CI. Give a minimal immediate remedy plus recurrence prevention, tests and exception ownership. Do not silently disable the maintenance script or claim remote merge protection is configured.
+END OF COMPLETE REQUEST t012

@@ -1,0 +1,13 @@
+La intención del cambio está aprobada; el texto en inglés sigue pendiente de revisión.
+
+**Criterios compartidos de Done:** cumplir los controles obligatorios vigentes; verificar el comportamiento afectado con una comprobación independiente de la implementación; actualizar las traducciones y contratos afectados; conservar evidencia inspeccionable. La información disponible no identifica otros controles obligatorios ni permite afirmar que exista una puerta de merge específica.
+
+**Aceptación de este cambio:** el botón muestra «Guardar borrador» en español y el texto inglés queda revisado y aprobado antes de dar el cambio por terminado. El botón conserva el comportamiento y los permisos existentes. No se modifican lógica ni API.
+
+**Comprobaciones proporcionadas:**
+
+- El responsable de implementación actualiza las traducciones es/en y ejecuta los tests de componente existentes; conserva el resultado. Confirma la etiqueta española y que la interacción mantiene el comportamiento previo.
+- Un revisor valida la intención y ambos textos, en particular el inglés, antes de aceptar el cambio. Si falta aprobación del inglés o falla un test, el cambio queda pendiente de corrección y nueva revisión.
+- No se propone una semana de E2E ni load tests: el alcance declarado no cambia lógica, API ni permisos, y no se aportó un riesgo que justifique esas comprobaciones. Se mantienen los checks obligatorios que ya establezca el proyecto.
+
+**Pendientes de decisión o evidencia:** obtener la revisión del texto inglés. Si la política del proyecto exige checks adicionales para cambios de texto, identificarlos y ejecutarlos; no se puede inferir esa política con los datos disponibles. La revisión de QA no autoriza merge, release ni despliegue.

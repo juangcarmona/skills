@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Refine plan-quality, review-code-security and propose-code-security-guardrails to 0.1.1 against retained QA proportionality, exploit-example precision and remediation/behavior-test findings. Evaluate exact old/new bundles in a separate matched series; retain previous results unchanged.
+
 - Add independent refine-backlog, assess-readiness, plan-quality, verify-change, and improve-process skills for supervised agentic delivery, each at 0.1.0 with conditional examples and advisory installation metadata.
 - Add Agile delivery research and a usage guide, twenty development cases with author-labeled adversarial controls, and a synthetic revision receipt using the existing evaluation mechanism. Keep model trials pending and prior scores unchanged.
 

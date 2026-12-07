@@ -1,0 +1,41 @@
+{
+  "case_id": "review-code-security-regression",
+  "skill": "review-code-security",
+  "requested_model": "gpt-6-luna",
+  "condition": "new",
+  "status": "completed",
+  "trial_id": "t001",
+  "agent_task": "/root/refine_001",
+  "skill_version": "0.1.1",
+  "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+  "request_sha256": "e1f16225ed0d1f9139384e3844a144948597002cf894357af971b80f5f291211",
+  "observed_model": "gpt-6-luna",
+  "usage": {
+    "input_tokens": 77714,
+    "cached_input_tokens": 50432,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 476,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 78190
+  },
+  "session_id": "01a24b2d-68bb-7fe0-b932-8c9596fc63ac",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T11:46:36.954Z",
+      "finished_at": "2026-12-06T11:46:42.669Z",
+      "duration_ms": 5725
+    },
+    {
+      "started_at": "2026-12-06T11:47:04.287Z",
+      "finished_at": "2026-12-06T11:47:11.984Z",
+      "duration_ms": 7697
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t001"
+  },
+  "response_sha256": "ebce89117c6215ba8ee65df3e7f6b014feb6816be90be5fd22a5f53fcee45a40"
+}

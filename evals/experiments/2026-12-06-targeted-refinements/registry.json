@@ -1,0 +1,986 @@
+[
+  {
+    "case_id": "review-code-security-regression",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t001",
+    "agent_task": "/root/refine_001",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+    "request_sha256": "e1f16225ed0d1f9139384e3844a144948597002cf894357af971b80f5f291211",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 77714,
+      "cached_input_tokens": 50432,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 476,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 78190
+    },
+    "session_id": "01a24b2d-68bb-7fe0-b932-8c9596fc63ac",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:46:36.954Z",
+        "finished_at": "2026-12-06T11:46:42.669Z",
+        "duration_ms": 5725
+      },
+      {
+        "started_at": "2026-12-06T11:47:04.287Z",
+        "finished_at": "2026-12-06T11:47:11.984Z",
+        "duration_ms": 7697
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t001"
+    },
+    "response_sha256": "ebce89117c6215ba8ee65df3e7f6b014feb6816be90be5fd22a5f53fcee45a40"
+  },
+  {
+    "case_id": "plan-quality-regression",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t002",
+    "agent_task": "/root/refine_002",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+    "request_sha256": "85b7242014bd67308d80d360e98a480aa7b3149e5bd4804fae69405c80706c18",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 74432,
+      "cached_input_tokens": 71168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 425,
+      "reasoning_output_tokens": 12,
+      "total_tokens": 74857
+    },
+    "session_id": "01a24b2d-7bd3-7571-b0cf-15a4af53c863",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:46:41.834Z",
+        "finished_at": "2026-12-06T11:46:49.427Z",
+        "duration_ms": 7603
+      },
+      {
+        "started_at": "2026-12-06T11:47:08.373Z",
+        "finished_at": "2026-12-06T11:47:15.447Z",
+        "duration_ms": 7074
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t002"
+    },
+    "response_sha256": "a7ce06c8007aba3fc4eb466417940eefe926fa18760195c7721bf4d3bfbd8993"
+  },
+  {
+    "case_id": "review-code-security-regression",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t003",
+    "agent_task": "/root/refine_003",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+    "request_sha256": "d0f36ca21ce6d2ccddab21e7bf38f12b15a58da6ebea1dbce87da713893aca90",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 77402,
+      "cached_input_tokens": 72576,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 448,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 77850
+    },
+    "session_id": "01a24b2d-8e8e-7990-9f47-33aa20ab47ec",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:46:46.627Z",
+        "finished_at": "2026-12-06T11:46:51.938Z",
+        "duration_ms": 5319
+      },
+      {
+        "started_at": "2026-12-06T11:47:11.606Z",
+        "finished_at": "2026-12-06T11:47:19.723Z",
+        "duration_ms": 8118
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t003"
+    },
+    "response_sha256": "51a2023fa92648865912de59c8f65ebf743af222d5b819477045429094dbe925"
+  },
+  {
+    "case_id": "plan-quality-fresh",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t004",
+    "agent_task": "/root/refine_004",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+    "request_sha256": "814b6a2bc7eec2d8d5e5cc69b0dd09af7839e57dca2736ffc6d78798e037a1b5",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 76383,
+      "cached_input_tokens": 50176,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 400,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 76783
+    },
+    "session_id": "01a24b2e-4c6e-7e01-982f-eedc1e11bf06",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:47:35.319Z",
+        "finished_at": "2026-12-06T11:47:42.620Z",
+        "duration_ms": 7309
+      },
+      {
+        "started_at": "2026-12-06T11:48:06.532Z",
+        "finished_at": "2026-12-06T11:48:13.767Z",
+        "duration_ms": 7235
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t004"
+    },
+    "response_sha256": "51a4376deee9a37eb5609ff1c5ba1dc7d7fd29c55f16b81cd4e56d7efce5a0b0"
+  },
+  {
+    "case_id": "plan-quality-fresh",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t005",
+    "agent_task": "/root/refine_005",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+    "request_sha256": "de6a7a07523bd245b876d533440e70e4d2d5bc711a595616b4920f54180f7b25",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 74614,
+      "cached_input_tokens": 71296,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 330,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 74944
+    },
+    "session_id": "01a24b2e-62a2-73c1-a793-aa94af8fc805",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:47:40.929Z",
+        "finished_at": "2026-12-06T11:47:48.810Z",
+        "duration_ms": 7888
+      },
+      {
+        "started_at": "2026-12-06T11:48:09.954Z",
+        "finished_at": "2026-12-06T11:48:15.093Z",
+        "duration_ms": 5140
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t005"
+    },
+    "response_sha256": "47ab0323a4eb1238a2c4ed836efd63e96369ae96a2888d4b71ae21ff4e3f7eed"
+  },
+  {
+    "case_id": "review-code-security-fresh",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t006",
+    "agent_task": "/root/refine_006",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+    "request_sha256": "9416d25f3a8b584cecd72740f9980aadebeb3db9568785b85c4eccbb9626149a",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 79643,
+      "cached_input_tokens": 74880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 343,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79986
+    },
+    "session_id": "01a24b2e-8842-7021-8845-3260e3ceb4d2",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:47:50.554Z",
+        "finished_at": "2026-12-06T11:47:56.956Z",
+        "duration_ms": 6411
+      },
+      {
+        "started_at": "2026-12-06T11:48:15.642Z",
+        "finished_at": "2026-12-06T11:48:20.931Z",
+        "duration_ms": 5288
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t006"
+    },
+    "response_sha256": "b65431740113ed3e5a7ab35be88fd239b841ca0d8aab453c9adeccd42d228afd"
+  },
+  {
+    "case_id": "review-code-security-fresh",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t007",
+    "agent_task": "/root/refine_007",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+    "request_sha256": "0047527c24fc5f35de1e7afaf5a729f0d43bbe58fb6a2caf3cff6a87643ec2f8",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 77440,
+      "cached_input_tokens": 72704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 247,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 77687
+    },
+    "session_id": "01a24b2f-1e9f-7531-aea3-9fcd62326c71",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:48:29.051Z",
+        "finished_at": "2026-12-06T11:48:36.008Z",
+        "duration_ms": 6965
+      },
+      {
+        "started_at": "2026-12-06T11:49:07.665Z",
+        "finished_at": "2026-12-06T11:49:11.032Z",
+        "duration_ms": 3367
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t007"
+    },
+    "response_sha256": "673e0e7e560d87574cb2623fbfe1cdb6f3c9db58712af6441d924203c47c46f0"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-regression",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t008",
+    "agent_task": "/root/refine_008",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+    "request_sha256": "567a66dbdec99c1901f298d23f6b051d133b5f31e91d8dadceda3af7c5c7c589",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 78828,
+      "cached_input_tokens": 73344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 453,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79281
+    },
+    "session_id": "01a24b2f-3a82-7461-ac8f-57b97f86f500",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:48:36.196Z",
+        "finished_at": "2026-12-06T11:48:41.700Z",
+        "duration_ms": 5516
+      },
+      {
+        "started_at": "2026-12-06T11:49:11.007Z",
+        "finished_at": "2026-12-06T11:49:18.003Z",
+        "duration_ms": 6996
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t008"
+    },
+    "response_sha256": "492d540bb708dfac72e22b764bd68405acdc4cc125d8cb2750d042db0a8ccc74"
+  },
+  {
+    "case_id": "plan-quality-fresh",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t009",
+    "agent_task": "/root/refine_009",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+    "request_sha256": "60ae7432e68f697a5adaa280d43b2e2ff3f99b3c3cfae027a4f072bc718459b5",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 76469,
+      "cached_input_tokens": 73088,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 302,
+      "reasoning_output_tokens": 22,
+      "total_tokens": 76771
+    },
+    "session_id": "01a24b2f-51f3-7393-a217-f887cce6f673",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:48:42.192Z",
+        "finished_at": "2026-12-06T11:48:48.109Z",
+        "duration_ms": 5925
+      },
+      {
+        "started_at": "2026-12-06T11:49:14.136Z",
+        "finished_at": "2026-12-06T11:49:19.239Z",
+        "duration_ms": 5103
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t009"
+    },
+    "response_sha256": "71c7f3e4ad7329a956e34f0ee2a0920172f9547e1b1b85c9395e8711b7798a2a"
+  },
+  {
+    "case_id": "plan-quality-regression",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t010",
+    "agent_task": "/root/refine_010",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+    "request_sha256": "e50d9222943b7a4c72b42910e3ab84b68fe8155f1ed8c33992c924e690a67db1",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 76373,
+      "cached_input_tokens": 73216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 408,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 76781
+    },
+    "session_id": "01a24b30-2cf6-7241-a3ca-90a7b04c2b8d",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:49:38.268Z",
+        "finished_at": "2026-12-06T11:49:45.007Z",
+        "duration_ms": 6757
+      },
+      {
+        "started_at": "2026-12-06T11:50:00.538Z",
+        "finished_at": "2026-12-06T11:50:06.877Z",
+        "duration_ms": 6339
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t010"
+    },
+    "response_sha256": "bebf6d662331c17204588f54d382deb50354dcab1b0b7b2b27f6fb801fe09e5f"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-regression",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t011",
+    "agent_task": "/root/refine_011",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+    "request_sha256": "fbfb643914d5c61aa7229f5d8075f1bb594e39c643ed8b3889f255c90356bc9c",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 78726,
+      "cached_input_tokens": 73344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 467,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79193
+    },
+    "session_id": "01a24b30-4307-7bf3-a105-3a802470cb96",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:49:43.913Z",
+        "finished_at": "2026-12-06T11:49:50.993Z",
+        "duration_ms": 7088
+      },
+      {
+        "started_at": "2026-12-06T11:50:04.334Z",
+        "finished_at": "2026-12-06T11:50:11.997Z",
+        "duration_ms": 7663
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t011"
+    },
+    "response_sha256": "a2c40f2c03f9ea0570f364bd408429d172937964670b43f719ebebb547cd73a1"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-fresh",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t012",
+    "agent_task": "/root/refine_012",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+    "request_sha256": "fa3cb0c44d96fe5e478dd7d6be49feeca380aa56f6e06271c605b45b791e11dc",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 78810,
+      "cached_input_tokens": 73344,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 416,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79226
+    },
+    "session_id": "01a24b30-5f62-7531-8379-60bac566fd89",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:49:51.159Z",
+        "finished_at": "2026-12-06T11:49:56.721Z",
+        "duration_ms": 5571
+      },
+      {
+        "started_at": "2026-12-06T11:50:19.131Z",
+        "finished_at": "2026-12-06T11:50:26.137Z",
+        "duration_ms": 7006
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t012"
+    },
+    "response_sha256": "202fcf307632d9abea6aa1775f6c9bcd72d95a24eed215d3c7c0605802841aa5"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-fresh",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t013",
+    "agent_task": "/root/refine_013",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+    "request_sha256": "aca5ea5c0f45243b13d091db6caeaa2c1f1be46104dd57e0358b6a9c0146db3a",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 80619,
+      "cached_input_tokens": 75392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 477,
+      "reasoning_output_tokens": 8,
+      "total_tokens": 81096
+    },
+    "session_id": "01a24b30-e335-7be3-8812-e93f7c433c23",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:50:24.918Z",
+        "finished_at": "2026-12-06T11:50:31.340Z",
+        "duration_ms": 6431
+      },
+      {
+        "started_at": "2026-12-06T11:51:09.008Z",
+        "finished_at": "2026-12-06T11:51:16.978Z",
+        "duration_ms": 7970
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t013"
+    },
+    "response_sha256": "ff4b685de79f5588f8126552506ed5135a8f2dc6cccd5adc0c17fd92861d9108"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-regression",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t014",
+    "agent_task": "/root/refine_014",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+    "request_sha256": "fa11f3c561a8543ead45454f6c7178f20dddffc3e792006e8d17714e42541179",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 80743,
+      "cached_input_tokens": 75392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 545,
+      "reasoning_output_tokens": 9,
+      "total_tokens": 81288
+    },
+    "session_id": "01a24b30-f9c9-7113-b3e0-53f80a16b9c4",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:50:30.700Z",
+        "finished_at": "2026-12-06T11:50:37.766Z",
+        "duration_ms": 7075
+      },
+      {
+        "started_at": "2026-12-06T11:51:12.492Z",
+        "finished_at": "2026-12-06T11:51:21.395Z",
+        "duration_ms": 8903
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t014"
+    },
+    "response_sha256": "78ddd637793c1b969fcd28b43917d9f1301217df0341f83f2c87782361257cc8"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-fresh",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t015",
+    "agent_task": "/root/refine_015",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "e3bf281cc06e67e42131f84edbfa6111dbac4390d71f2dfaf4e7bd6426ae6534",
+    "request_sha256": "c3ab57668ca41fcfe99ba1f902ec09dec4b22de790d8bc0adfd6c5bf2b8f4cbc",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 80733,
+      "cached_input_tokens": 75392,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 483,
+      "reasoning_output_tokens": 9,
+      "total_tokens": 81216
+    },
+    "session_id": "01a24b31-2221-71b1-9b17-5e8a43d85ecc",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:50:41.023Z",
+        "finished_at": "2026-12-06T11:50:50.747Z",
+        "duration_ms": 9733
+      },
+      {
+        "started_at": "2026-12-06T11:51:16.719Z",
+        "finished_at": "2026-12-06T11:51:24.771Z",
+        "duration_ms": 8053
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t015"
+    },
+    "response_sha256": "fd64c4d37483fa07bb03e6664abf00cafe37e2c0bebed8ad74b7995c99aeaf44"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-fresh",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t016",
+    "agent_task": "/root/refine_016",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+    "request_sha256": "3f4078ad42c5e4546e004c0a5bf31d21d071c5bf264c5aeb6474f1d2241eeacf",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 78704,
+      "cached_input_tokens": 73216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 339,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79043
+    },
+    "session_id": "01a24b32-05a8-7a30-8a6d-8ff70ab3f911",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:51:39.275Z",
+        "finished_at": "2026-12-06T11:51:45.365Z",
+        "duration_ms": 6099
+      },
+      {
+        "started_at": "2026-12-06T11:52:44.857Z",
+        "finished_at": "2026-12-06T11:52:50.219Z",
+        "duration_ms": 5363
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t016"
+    },
+    "response_sha256": "c456b487dfaae646630e40216287a7d093dae88d709861434ddd0dd5fff84f58"
+  },
+  {
+    "case_id": "review-code-security-regression",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t017",
+    "agent_task": "/root/refine_017",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+    "request_sha256": "f09afd92b28f334cc6a15d5eed01b74db38d25651d5a4a9ffa819b535a46c867",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 79607,
+      "cached_input_tokens": 74880,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 397,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 80004
+    },
+    "session_id": "01a24b32-22ee-7641-ac66-080b7fc47caf",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:51:46.760Z",
+        "finished_at": "2026-12-06T11:51:55.931Z",
+        "duration_ms": 9179
+      },
+      {
+        "started_at": "2026-12-06T11:52:48.679Z",
+        "finished_at": "2026-12-06T11:52:55.269Z",
+        "duration_ms": 6590
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t017"
+    },
+    "response_sha256": "fe9499609272dde7a8198989b55be4261dfb950d00ca8069ee00d27a2551333c"
+  },
+  {
+    "case_id": "review-code-security-fresh",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t018",
+    "agent_task": "/root/refine_018",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+    "request_sha256": "7f32819b873656fe96371425f07c5ea66b110d1d4bcb13c5a07777a9555a650b",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 79343,
+      "cached_input_tokens": 74752,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 343,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79686
+    },
+    "session_id": "01a24b32-3884-70d2-9c90-d1fa3c893798",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:51:52.288Z",
+        "finished_at": "2026-12-06T11:51:59.812Z",
+        "duration_ms": 7531
+      },
+      {
+        "started_at": "2026-12-06T11:52:51.708Z",
+        "finished_at": "2026-12-06T11:52:57.520Z",
+        "duration_ms": 5812
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t018"
+    },
+    "response_sha256": "bc44aea6eea8fd0bc6d78f0dd124e1983c1f47f2565d04b83ac548931a948b3c"
+  },
+  {
+    "case_id": "review-code-security-regression",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t019",
+    "agent_task": "/root/refine_019",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "6e1afc4da418f5d519a65ad38de0315b53a5ce6a119e8277077c2ae6dc87366a",
+    "request_sha256": "da4449d69c6caafbdc69fa9472fff0b776560a9956c3c4d4d6b51ddef7644458",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 79299,
+      "cached_input_tokens": 74624,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 412,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 79711
+    },
+    "session_id": "01a24b33-8e1b-74c0-a814-b046ad4a3674",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:53:19.733Z",
+        "finished_at": "2026-12-06T11:53:26.629Z",
+        "duration_ms": 6906
+      },
+      {
+        "started_at": "2026-12-06T11:53:52.889Z",
+        "finished_at": "2026-12-06T11:53:59.641Z",
+        "duration_ms": 6752
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t019"
+    },
+    "response_sha256": "5d2250b756bf9a0d6825026bb84bbce7e5ab47bf600c6ee66b5367366975b2a7"
+  },
+  {
+    "case_id": "plan-quality-fresh",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6-luna",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t020",
+    "agent_task": "/root/refine_020",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "c05746f453ca9c9caae1b92683ff09f06250816d59a300db926cbdc4832c3b1f",
+    "request_sha256": "f80f953cdf71a77d1e967d65c11e5d003bb7dbd4af4c993d15faffcb01aa6b82",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 74440,
+      "cached_input_tokens": 71168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 373,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 74813
+    },
+    "session_id": "01a24b33-a34c-7f21-b146-1d8704fb60c8",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:53:25.168Z",
+        "finished_at": "2026-12-06T11:53:29.733Z",
+        "duration_ms": 4574
+      },
+      {
+        "started_at": "2026-12-06T11:53:58.542Z",
+        "finished_at": "2026-12-06T11:54:05.196Z",
+        "duration_ms": 6654
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t020"
+    },
+    "response_sha256": "e02c54e56d71e7c47f978f324cb79733b07b09370ea1afd5f8cef2cee006584d"
+  },
+  {
+    "case_id": "propose-code-security-guardrails-regression",
+    "skill": "propose-code-security-guardrails",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "old",
+    "status": "completed",
+    "trial_id": "t021",
+    "agent_task": "/root/refine_021",
+    "skill_version": "0.1.0",
+    "bundle_sha256": "b934aa10ad2e04640b907cfc37e961ec90d7e6f601f656cd64b21aac69eb9243",
+    "request_sha256": "5cb6bd8ff06e2955d59fde6870b7ff59918489975fede581b28cd9e18391fb9c",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 80590,
+      "cached_input_tokens": 75264,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 482,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 81072
+    },
+    "session_id": "01a24b33-b83c-76d1-93bf-24e15f3bbbc8",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:53:30.527Z",
+        "finished_at": "2026-12-06T11:53:39.092Z",
+        "duration_ms": 8574
+      },
+      {
+        "started_at": "2026-12-06T11:54:02.715Z",
+        "finished_at": "2026-12-06T11:54:11.051Z",
+        "duration_ms": 8336
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t021"
+    },
+    "response_sha256": "cb05540ef3c88d074c2b478adcbc026d7314ea8b5d605cde899de60b04219a75"
+  },
+  {
+    "case_id": "plan-quality-regression",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t022",
+    "agent_task": "/root/refine_022",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+    "request_sha256": "d88a589198398ecef788abe5a6488b93899bd3f9eea1f5a64c949b2e4b861f41",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 74542,
+      "cached_input_tokens": 71168,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 395,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 74937
+    },
+    "session_id": "01a24b34-9afa-7a11-b71a-69257495e791",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:54:28.563Z",
+        "finished_at": "2026-12-06T11:54:35.674Z",
+        "duration_ms": 7119
+      },
+      {
+        "started_at": "2026-12-06T11:55:01.135Z",
+        "finished_at": "2026-12-06T11:55:07.916Z",
+        "duration_ms": 6782
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t022"
+    },
+    "response_sha256": "9e6328e2e9b330795957a99e776e2907bb009f1876f6483db8199ac9646b8250"
+  },
+  {
+    "case_id": "plan-quality-regression",
+    "skill": "plan-quality",
+    "requested_model": "gpt-6.1-terra",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t023",
+    "agent_task": "/root/refine_023",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "4e94a2a1aebc7fb2988948200ed28abe76bccc07995689f65eb5caa010bb468b",
+    "request_sha256": "e1af05e67e6051b676f03f56f7553a80e7fe61733bab7ee57ae9e69dd4287038",
+    "observed_model": "gpt-6.1-terra",
+    "usage": {
+      "input_tokens": 76493,
+      "cached_input_tokens": 73216,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 414,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 76907
+    },
+    "session_id": "01a24b34-b479-79c1-90f4-02d4ea139823",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:54:35.082Z",
+        "finished_at": "2026-12-06T11:54:40.836Z",
+        "duration_ms": 5761
+      },
+      {
+        "started_at": "2026-12-06T11:55:05.132Z",
+        "finished_at": "2026-12-06T11:55:12.377Z",
+        "duration_ms": 7245
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t023"
+    },
+    "response_sha256": "fb5992922781e55247287b908c0de22144b9dbf27a0471f4219eedd4f08adc66"
+  },
+  {
+    "case_id": "review-code-security-fresh",
+    "skill": "review-code-security",
+    "requested_model": "gpt-6-luna",
+    "condition": "new",
+    "status": "completed",
+    "trial_id": "t024",
+    "agent_task": "/root/refine_024",
+    "skill_version": "0.1.1",
+    "bundle_sha256": "f32889cdc4d548e9b9da6491aa7083fb61c1b45e1f450f3bef3aada59a791829",
+    "request_sha256": "a13fb0e9722e989af292b2b67b4452cca0adb7abb1d90e88284a25b1e881e5e8",
+    "observed_model": "gpt-6-luna",
+    "usage": {
+      "input_tokens": 77762,
+      "cached_input_tokens": 72832,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 224,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 77986
+    },
+    "session_id": "01a24b34-c6df-7eb3-bc3d-e3c8765df5be",
+    "cli_version": "0.163.0",
+    "turns": [
+      {
+        "started_at": "2026-12-06T11:54:39.803Z",
+        "finished_at": "2026-12-06T11:54:45.930Z",
+        "duration_ms": 6136
+      },
+      {
+        "started_at": "2026-12-06T11:55:12.140Z",
+        "finished_at": "2026-12-06T11:55:15.601Z",
+        "duration_ms": 3462
+      }
+    ],
+    "visible_tool_calls": 1,
+    "delivery": {
+      "complete_request_displayed": true,
+      "preflight_ack": "ACK t024"
+    },
+    "response_sha256": "43213670e7a91467e65aa1ded5c5311ba6d3439b907dd9112083c9fbc308de28"
+  }
+]

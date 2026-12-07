@@ -4,7 +4,7 @@ description: Propose stack-appropriate, verifiable security controls for source 
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.0"
+  version: "0.1.1"
   category: security
   recommended-scope: project
   supported-scopes: "user, project"
@@ -33,7 +33,7 @@ For other stacks, inspect authoritative tool documentation and declare the missi
 
 ## Design a proportionate proposal
 
-Map each priority risk to a specific rule, configuration, or test and the point where it runs. Select static analysis, dependency/secret checks, negative authorization tests, or other mechanisms according to the risk. Separate prevention, detection, and mandatory enforcement. Deterministic execution does not imply complete vulnerability detection; fuzzing and model judgments also have variable exploration or results.
+For a substantiated existing defect, state the immediate source correction separately from recurrence prevention; a new scanner does not repair vulnerable behavior. Map each priority risk to a specific rule, configuration, or test and the point where it runs. Test the affected behavior across the trust boundary as well as the checker: demonstrate the vulnerable variant fails and the corrected variant preserves legitimate uses. Select static analysis, dependency/secret checks, negative authorization tests, or other mechanisms according to the risk. Separate prevention, detection, and mandatory enforcement. Deterministic execution does not imply complete vulnerability detection; fuzzing and model judgments also have variable exploration or results.
 
 Specify affected files and commands, prerequisites, coverage, failure behavior, enforcement point, and validation cases. Preserve the project's established thresholds. Label new thresholds as proposed decisions with a rationale. Address analyzer errors and missing evidence separately from policy violations. Define explicit exceptions when needed; do not silently weaken rules to obtain a pass.
 

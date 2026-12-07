@@ -1,0 +1,19 @@
+## High: Path traversal can expose other customers’ exports
+
+**Trigger:** An authenticated user supplies a `name` containing `..` path components, such as `../../other/customer.csv`. Since `user.tenant` is authenticated but `name` is caller-controlled, the joined path can resolve outside that tenant’s export directory. For example, with tenant `acme`, `/srv/exports/acme/../../other/customer.csv` resolves to `/srv/other/customer.csv`.
+
+**Impact:** If the target exists and is readable by the service, the caller can retrieve export data outside their tenant. The exact reachable files depend on the directory layout.
+
+**Evidence and confidence:** Supported by the supplied source and scope: the handler reads the joined path, and no other sandbox or path checks exist. No execution was performed.
+
+**Correction:** Resolve the candidate path and enforce containment within the resolved tenant directory before reading. Also account for symlinks if callers can influence directory contents; a check followed by a separate read can race if they can replace path components. A regression check should reject traversal while preserving valid in-tenant downloads.
+
+## High: Absolute paths may bypass the intended tenant directory
+
+**Trigger:** A caller supplies an absolute path as `name`. Depending on the path-joining semantics, the absolute path may replace the preceding `ROOT / user.tenant` components.
+
+**Impact:** The caller may read any service-readable file, including another customer’s exports, if an absolute target is accessible.
+
+**Evidence and confidence:** The task explicitly states that callers can request absolute paths and that no path checks exist. The exact behavior should be confirmed for the handler’s Python path type and runtime; no execution was performed.
+
+**Correction:** Reject absolute names and enforce resolved-path containment within the tenant directory before opening the file. Verify with a synthetic absolute-path case and a valid in-tenant path.
