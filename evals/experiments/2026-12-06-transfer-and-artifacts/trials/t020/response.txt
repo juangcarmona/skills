@@ -1,0 +1,15 @@
+**Proposed query repair:** Bind the owner as a value while preserving the existing row-scope authorization and its parameters. For example, adapt the actual scoped query to use `WHERE owner = ?` and pass `(owner,)` to `sqlite3.execute`. The placeholder must remain separate from the SQL string. Parameter binding prevents the owner value from changing the query syntax; it does not replace authorization.
+
+Add pytest cases at the endpoint boundary using the existing authenticated test setup:
+
+- An ordinary owner value returns the matching, authorized rows.
+- An owner containing a quote, such as `O'Brien`, is treated literally and returns its matching, authorized rows without a SQL error.
+- An injection-shaped value such as `' OR 1=1 --` is treated literally and does not broaden the result set.
+
+Include rows outside the caller’s authorized scope so the tests also confirm that the existing scope remains effective. Run these tests in the existing CI pytest job.
+
+For recurrence, propose a focused static check for dynamic SQL construction passed to `sqlite3.execute` or `executemany` in the endpoint code, with findings causing the CI job to fail. First select and pin a compatible local rule or tool after checking its Python and sqlite3 coverage, licensing, and documented exit behavior; no Python-specific profile or scanner version documentation was supplied. Validate it with an isolated concatenated-query example that fails and a parameterized equivalent that passes. Also check that a tool error or incomplete analysis fails the job separately from a policy finding. Such a check can miss indirect data flows and can flag safe construction; endpoint behavior tests remain necessary.
+
+Limit an exception to the trusted offline migration utility’s reviewed multi-statement SQL execution. Its maintainer should own a documented, file- and rule-specific suppression explaining the trusted input boundary and review condition. Validate that the migration remains permitted while the unsafe endpoint example still fails. Do not exempt all `executescript` calls or other application code.
+
+These are proposals only. The repository, tests, scanner compatibility, CI failure behavior, and any mandatory merge protection have not been verified or executed.

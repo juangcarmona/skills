@@ -1,0 +1,5 @@
+Use `execFile("convert", [validatedFile])` so the handler passes the filename as an argument and does not invoke a shell. Validate the query value against the application’s expected path or filename rules, resolve it within the permitted input directory, and reject paths outside that directory. Return a controlled client error for invalid input and a generic server error for conversion failures; do not expose command details.
+
+Add `node:test` cases showing that shell metacharacters and traversal paths are rejected or treated only as filename data, valid files still convert, and conversion errors do not leak internals. Include a regression case for the original injection input. Keep the existing maintenance script’s shell use for its trusted pipelines; document that it is an intentional exception with a named owner, rationale, and review date. Any future shell use with untrusted input requires security-owner approval and documented justification.
+
+Retain ESLint and `node:test` in CI, with the security regression test included in the required test command. This is a proposal; remote merge protection has not been verified.

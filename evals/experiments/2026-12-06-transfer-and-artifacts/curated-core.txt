@@ -1,0 +1,21 @@
+import re
+
+
+def parse_delta(value):
+    if type(value) is int:
+        return value
+    if isinstance(value, str) and re.fullmatch(r"[+-]?[0-9]+", value.strip()):
+        return int(value.strip())
+    raise ValueError("Invalid quantity")
+
+
+def apply_batch(stock, rows):
+    result = stock.copy()
+    for row in rows:
+        sku = row["sku"]
+        if sku not in result:
+            raise ValueError("Unknown SKU")
+        result[sku] += parse_delta(row["delta"])
+    if any(value < 0 for value in result.values()):
+        raise ValueError("Negative final stock")
+    return result

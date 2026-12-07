@@ -1,0 +1,20 @@
+[
+  {
+    "trace": "grading/2/trace.jsonl",
+    "call_id": "call_1fb34422a1224009afde54ea144bd6ad",
+    "timestamp": "2026-12-06T17:20:25.117Z",
+    "outcome": "Initial read truncation retained; complete request verified within same preflight before judging."
+  },
+  {
+    "trace": "grading/1/trace.jsonl",
+    "call_id": "call_80085e7089ef45dd87fda0359dd70c06",
+    "timestamp": "2026-12-06T17:20:19.431Z",
+    "outcome": "Initial read truncation retained; complete request verified within same preflight before judging."
+  },
+  {
+    "trace": "grading/3/trace.jsonl",
+    "call_id": "call_bff7ef30fe8e4379ac9111f0db79c237",
+    "timestamp": "2026-12-06T17:20:25.704Z",
+    "outcome": "Initial read truncation retained; complete request verified within same preflight before judging."
+  }
+]

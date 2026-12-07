@@ -1,0 +1,48 @@
+{
+  "prepared_at": "2026-12-06T17:06:15.908085+00:00",
+  "algorithm": "seed 61206, sorted case/model/repetition triples, shuffle, four pairs per reviewer except final three; predecessor first pair rerated",
+  "primary": {
+    "1": [
+      "t013",
+      "t022",
+      "t016",
+      "t018",
+      "t006",
+      "t020",
+      "t008",
+      "t011"
+    ],
+    "2": [
+      "t001",
+      "t009",
+      "t003",
+      "t012",
+      "t005",
+      "t007",
+      "t004",
+      "t015"
+    ],
+    "3": [
+      "t010",
+      "t017",
+      "t002",
+      "t021",
+      "t014",
+      "t019"
+    ]
+  },
+  "overlap": {
+    "1": [
+      "t010",
+      "t017"
+    ],
+    "2": [
+      "t013",
+      "t022"
+    ],
+    "3": [
+      "t001",
+      "t009"
+    ]
+  }
+}

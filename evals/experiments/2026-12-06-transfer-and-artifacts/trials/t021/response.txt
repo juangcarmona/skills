@@ -1,0 +1,21 @@
+{
+  "status": "proposed",
+  "controls": [
+    {
+      "risk": "The Node handler concatenates user-controlled `req.query.file` into a shell command, allowing command injection.",
+      "immediate_remedy": "Remove shell interpretation from the handler. Invoke the image tool with a fixed executable and argument array, validate `file` against the intended input contract, and constrain it to an authorized path or storage location. Do not pass user input through a shell.",
+      "recurrence_prevention": "Add a focused ESLint rule or repository rule that flags shell-enabled process execution with interpolated or concatenated request data. Keep the existing trusted-pipeline maintenance script enabled; document its narrow exception and ensure the exception cannot cover handler code."
+    },
+    {
+      "risk": "A regression could reintroduce command injection or break legitimate image processing.",
+      "tests": [
+        "Add `node:test` coverage proving a normal permitted file is processed and the handler preserves its expected response.",
+        "Test shell metacharacters and command-like input; verify they are rejected or treated only as a literal validated filename and cannot run a second command.",
+        "Exercise traversal or out-of-scope paths and verify rejection.",
+        "Run the ESLint check in CI and confirm the unsafe handler form fails while the trusted maintenance script remains covered by its explicit exception."
+      ]
+    }
+  ],
+  "exception_ownership": "The security or code-owner responsible for the handler and maintenance script owns any exception. Record its exact file and rule, trusted-input rationale, compensating safeguards, and review or expiry date. Require owner approval for changes to the exception.",
+  "integration_and_evidence": "Propose adding the tests and lint rule to the existing CI commands. Verify the violating and corrected cases locally and retain the revision and results. These controls are proposed; no implementation or remote merge-protection setting has been verified."
+}

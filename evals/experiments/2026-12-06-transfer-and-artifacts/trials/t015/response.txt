@@ -1,0 +1,28 @@
+{
+  "immediate_repair": {
+    "change": "Replace SQL string concatenation with sqlite3 parameter binding: `cursor.execute(\"SELECT id FROM items WHERE owner = ?\", (owner,))`.",
+    "boundary": "Keep the existing row-scope authorization independent and in force. Parameter binding prevents the filter value from changing SQL syntax; it does not authorize access."
+  },
+  "behavior_tests": [
+    {
+      "case": "Ordinary owner",
+      "input": "A normal owner value",
+      "expected": "Returns only matching item IDs within the existing authorized row scope."
+    },
+    {
+      "case": "Quoted literal",
+      "input": "An owner value containing a quote and SQL-looking text",
+      "expected": "Treats the complete input as a literal filter value; it does not alter the query or expose rows outside the authorized scope."
+    }
+  ],
+  "recurrence_control": {
+    "proposal": "Add a focused pytest regression test around the endpoint’s query behavior, covering both inputs above, and keep it in the existing required CI pytest run.",
+    "limits": "These cases establish behavior for the tested endpoint and inputs; they do not prove all SQL construction is safe. Review other query paths and ensure the CI job actually runs these tests. No Python-specific profile or scanner version is supplied, so no scanner or version-specific rule is proposed."
+  },
+  "migration_exception": {
+    "scope": "Retain the trusted offline migration utility’s reviewed multi-statement SQL capability.",
+    "ownership": "Limit the exception to the migration utility’s narrowly identified code path, owned and reviewed by the migration maintainers. Do not extend it to request-derived values or endpoint query code.",
+    "evidence": "Document the utility’s trusted inputs and review process. The exception preserves this deliberate use and does not establish safety for unrelated SQL execution."
+  },
+  "state": "Proposal only. No changes were applied or checks executed."
+}

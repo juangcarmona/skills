@@ -1,0 +1,43 @@
+{
+  "case_id": "spanish-uncertainty",
+  "skill": "write-for-llms",
+  "requested_model": "gpt-6.1-terra",
+  "repetition": 1,
+  "condition": "skill",
+  "population": "fresh-author-designed",
+  "trial_id": "t014",
+  "agent_task": "/root/transfer_014",
+  "status": "completed",
+  "skill_version": "0.1.2",
+  "bundle_sha256": "e78c5674cfa1bbce27a1db52c30522516ea123a610eaf6c31a794ddd2152344d",
+  "request_sha256": "dd4ae4ee23d5040bc3077c7186424f02713aea21d7d2ee363b62de64737cae14",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 84358,
+    "cached_input_tokens": 77184,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 205,
+    "reasoning_output_tokens": 8,
+    "total_tokens": 84563
+  },
+  "session_id": "01a24c55-b3bb-7472-85d3-53cbc277e482",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-06T17:10:14.815Z",
+      "finished_at": "2026-12-06T17:11:09.413Z",
+      "duration_ms": 54607
+    },
+    {
+      "started_at": "2026-12-06T17:12:58.225Z",
+      "finished_at": "2026-12-06T17:13:09.982Z",
+      "duration_ms": 11757
+    }
+  ],
+  "visible_tool_calls": 1,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t014"
+  },
+  "response_sha256": "b7393ed91f15a9b009a0612ddfdd2e0ba28ad4b8c4a79562886758b20be6e4aa"
+}

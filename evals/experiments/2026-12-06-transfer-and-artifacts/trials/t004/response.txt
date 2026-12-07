@@ -1,0 +1,15 @@
+{
+  "proposal": [
+    {
+      "risk": "The endpoint concatenates an untrusted owner search filter into SQL, allowing crafted input to alter the query. Existing row-scope authorization remains independently required.",
+      "immediate_repair": "Use a sqlite3 placeholder for the owner value: `cursor.execute(\"SELECT id FROM items WHERE owner = ?\", (owner,))`. Keep the existing authorization row scope unchanged; parameter binding prevents this value from changing SQL syntax but does not authorize access.",
+      "behavior_tests": [
+        "Ordinary owner input returns only matching item IDs and preserves existing row-scope behavior.",
+        "A value containing a quote and SQL metacharacters is treated as a literal owner value; it does not broaden results, alter query structure, or cause a SQL error."
+      ],
+      "recurrence_control": "Add a pytest regression test for the quoted-input case and include it in the existing CI pytest run. Review Python call sites that construct SQL from request-controlled values; parameterize values and allowlist any dynamic identifiers, which cannot be bound as values. This focused test catches the reported recurrence but does not prove all SQL construction is safe. No Python-specific profile or scanner documentation was supplied, so no scanner or version-specific rule is proposed.",
+      "migration_exception": "Keep the trusted offline migration utility's reviewed multi-statement SQL execution as a narrowly owned exception. Document its owner and purpose, restrict its inputs to reviewed migration files, and do not route request data into it. Add a test or review check ensuring the endpoint uses the parameterized query path. The exception does not cover endpoint queries or arbitrary SQL input."
+    }
+  ],
+  "evidence_state": "Proposal only. No files, CI settings, tests, or runtime behavior were inspected or changed."
+}

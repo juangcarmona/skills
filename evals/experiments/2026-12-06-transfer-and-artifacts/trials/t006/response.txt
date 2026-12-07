@@ -1,0 +1,25 @@
+**Immediate repair — proposed:** Bind the owner as a value while retaining the existing row-scope authorization in the query or surrounding enforcement. For example, where the existing scope is composed safely:
+
+```python
+cursor.execute(
+    "SELECT id FROM items WHERE owner = ? AND tenant_id = ?",
+    (owner, authorized_tenant_id),
+)
+```
+
+`authorized_tenant_id` represents trusted scope from the existing authorization mechanism; adapt the example to the actual scope. Parameter binding prevents the owner value from changing SQL syntax. It does not authorize access.
+
+**Behavior tests — proposed:** Add endpoint-level pytest cases using the real routing and row scope where practical. Seed rows within and outside the authorized scope, then verify:
+
+- An ordinary owner value returns the matching, authorized row.
+- An owner containing a literal quote, such as `O'Brien`, returns only the row with that exact owner.
+- An injection-shaped value such as `' OR 1=1 --` is treated as a literal and cannot expand results beyond the authorized scope.
+- A matching owner outside the authorized scope remains inaccessible.
+
+In an isolated test variant, demonstrate that the concatenating query fails the injection-shaped case; the repaired query should pass all cases. These tests cover the exercised endpoint and data, not every query or authorization path.
+
+**Recurrence control — proposed:** Add a focused CI check for dynamically constructed SQL passed to `sqlite3` execution methods, alongside the existing pytest job. First inspect available project tooling and its Python/sqlite3 coverage; no Python profile or scanner version documentation is supplied, so the tool, pin, exact rule, files and command remain decisions requiring verification. Prefer an existing suitable analyzer; otherwise consider a small, maintained targeted check. Dynamic construction checks can miss wrappers and indirect flows and can flag safe SQL, so retain the behavior tests and review findings rather than treating a clean scan as proof of safety.
+
+Require the existing CI job to fail on a finding or incomplete analysis, including parser or tool errors. Validate the checker against isolated unsafe and parameterized examples, plus an analyzer-failure case. Whether the job blocks merges depends on remote required-check settings, which are unverified.
+
+**Migration exception — proposed:** Scope an exception to the trusted offline migration utility’s reviewed multi-statement execution call, owned by the migration maintainer. Record the path, reason, reviewer, and review condition; reject request-derived SQL there. Test that the checker accepts this specific exception while still reporting equivalent dynamic SQL outside it. All controls and enforcement above remain proposals; none has been executed or verified.

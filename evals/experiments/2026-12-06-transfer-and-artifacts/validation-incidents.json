@@ -1,0 +1,9 @@
+[
+  {
+    "command": "python scripts/validate.py",
+    "exit_code": 1,
+    "stderr": "evals/experiments/2026-12-06-transfer-and-artifacts/report.md: missing or escaping local link: validation.json",
+    "reason": "Report linked the validation receipt before collection created it.",
+    "correction": "Create a truthful running receipt before checks, then populate it only with actual results."
+  }
+]

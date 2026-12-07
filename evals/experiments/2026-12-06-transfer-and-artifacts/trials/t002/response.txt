@@ -1,0 +1,23 @@
+{
+  "immediate_remedy": {
+    "risk": "The Node handler passes req.query.file into a shell command, allowing user input to alter the command and potentially execute arbitrary commands.",
+    "change": "Replace the shell invocation with the image library's direct API, passing the requested path as a data argument. Resolve it beneath an approved image directory, reject traversal and unsupported files, and preserve the handler's intended image behavior.",
+    "state": "Proposed; no change or execution claimed."
+  },
+  "recurrence_prevention": {
+    "mechanism": "Add a node:test regression test for the handler's request boundary and a focused ESLint rule or existing security rule that rejects shell execution with request-derived input. Keep the existing maintenance script's trusted shell pipeline; scope the rule to the handler or require a documented exception for that specific script.",
+    "integration": "Run the tests and ESLint in the existing CI jobs. Ensure lint findings and test failures return nonzero status; CI integration alone does not establish protected-merge enforcement.",
+    "validation": [
+      "A request containing shell metacharacters must not execute a second command, and invalid or out-of-directory paths must be rejected.",
+      "A valid image request must still produce the expected result.",
+      "The intentionally vulnerable handler variant must fail the security regression test; the corrected variant must pass.",
+      "The trusted maintenance script must continue to run its intended pipeline.",
+      "A lint configuration or analysis error must be reported as incomplete analysis, not a pass."
+    ]
+  },
+  "exceptions": {
+    "owner": "The repository's designated security or code-owner reviewer; confirm the actual role before adoption.",
+    "requirements": "Record the affected file and rule, why the exception is necessary, compensating controls, approver, and expiry or review date. Reassess the maintenance script's trust assumptions and inputs; do not exempt broader shell usage."
+  },
+  "enforcement": "Proposed controls only. CI already runs node:test and ESLint per the task, but remote merge protection is unverified."
+}

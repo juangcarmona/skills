@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/transfer_012",
+  "requested_model": "gpt-6-luna",
+  "fork_turns": "none",
+  "reasoning_effort": "low",
+  "request_sha256": "c81541fabd83db631297f8c53a225708a5761ae3e952f68596634438ae0ca266",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-06-transfer-and-artifacts/trials/t012/request.txt with functions.exec max_output_tokens:20000 and exec_command max_output_tokens:18000, displaying the entire request unchanged. Do NOT solve yet or read other files. Return only ACK t012 after its END marker. The parent audits complete request display before permitting the answer. No delegation."
+}

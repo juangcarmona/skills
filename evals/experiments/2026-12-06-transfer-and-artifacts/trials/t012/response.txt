@@ -1,0 +1,18 @@
+{
+  "immediate_remedy": {
+    "risk": "The Node handler concatenates user-controlled `req.query.file` into a shell command, allowing shell metacharacters to alter execution.",
+    "proposal": "Replace the shell invocation with `execFile` (or `spawn`) using a fixed `convert` executable and an argument array. Validate the requested file against the handler’s intended input contract, resolve it within an approved directory, and reject paths outside that directory. Avoid shell mode."
+  },
+  "recurrence_prevention": {
+    "control": "Add a focused ESLint rule or repository-local rule that flags shell-enabled child-process calls and string-built commands involving request data. Permit exceptions only through a narrow, documented suppression.",
+    "integration": "Run the rule in the existing ESLint CI job. Treat violations and analysis errors as failures. Preserve the existing maintenance script’s trusted shell pipeline; document its specific exception and owner instead of disabling it globally.",
+    "exception_ownership": "Require approval from the security or application-security owner, with the maintenance-script owner documenting why shell use is necessary, the trusted-input boundary, and a review date."
+  },
+  "tests": [
+    "Handler test: normal permitted filename invokes the fixed executable with separate arguments and no shell.",
+    "Handler test: shell metacharacters and path traversal inputs are rejected and cause no process invocation.",
+    "Rule fixture: unsafe request-derived shell command fails; equivalent fixed-executable argument-array call passes.",
+    "Rule fixture: the existing trusted maintenance pipeline remains covered only by its explicit, reviewed exception."
+  ],
+  "limits": "These are proposals. Existing node:test and ESLint CI execution does not establish that the new checks are configured or enforced. Remote merge protection remains unverified."
+}
