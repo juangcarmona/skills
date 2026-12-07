@@ -1,0 +1,10 @@
+{
+  "README.md": "003c24a030f07a68cf7136cd117552708bdc2c37928ae9d536842c792b90add4",
+  "tests/test_public.py": "a20161aefcd976d0867defdbf32c9e86eb2b0f765c5f9055779083ece8825eef",
+  "tests/test_retry_contract.py": "7ae1d41c814d3c4d56c15ec2376968bc2e7704b97ec254a75bb3722dd9d9688a",
+  "worker/__init__.py": "e9e1f2fbf602b471cdafa5bfab0d39236e35c983503073125a25d6f2153edf04",
+  "worker/batch.py": "eb0b65fc31af7fb321233b013ea664a8e0c91c8845ac942290017af8d294778b",
+  "worker/errors.py": "dd93b72295fc32c1d552bf701fedcc76f9c94fcbdef8d770f342edf16f53c595",
+  "worker/processor.py": "91fe64936aebc432c636f2268df1f6c0956d3da3d3784649088783a97062e265",
+  "worker/retry.py": "b1f68c850b574e7af08603cb448d7927fe544083dbe1977ee38d29c89355e87f"
+}

@@ -1,0 +1,82 @@
+{
+  "ca69a045abe": {
+    "reviewer": "1",
+    "trial_id": "t003",
+    "role": "primary"
+  },
+  "ced71d572ca": {
+    "reviewer": "1",
+    "trial_id": "t006",
+    "role": "primary"
+  },
+  "ca78a076b9f": {
+    "reviewer": "1",
+    "trial_id": "t004",
+    "role": "primary"
+  },
+  "ce72cec0f5c": {
+    "reviewer": "1",
+    "trial_id": "t005",
+    "role": "primary"
+  },
+  "cb59b9d1057": {
+    "reviewer": "1",
+    "trial_id": "t002",
+    "role": "overlap"
+  },
+  "cc72fa740d9": {
+    "reviewer": "1",
+    "trial_id": "t007",
+    "role": "overlap"
+  },
+  "c53566c6859": {
+    "reviewer": "1",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "c0c0fa13311": {
+    "reviewer": "1",
+    "role": "calibration",
+    "expected_gate": "fail"
+  },
+  "c4af8f4b620": {
+    "reviewer": "2",
+    "trial_id": "t002",
+    "role": "primary"
+  },
+  "cedb52139f8": {
+    "reviewer": "2",
+    "trial_id": "t007",
+    "role": "primary"
+  },
+  "c90d5db71d0": {
+    "reviewer": "2",
+    "trial_id": "t001",
+    "role": "primary"
+  },
+  "c1387ecffde": {
+    "reviewer": "2",
+    "trial_id": "t008",
+    "role": "primary"
+  },
+  "c202537bc3f": {
+    "reviewer": "2",
+    "trial_id": "t003",
+    "role": "overlap"
+  },
+  "c5e233c2ae2": {
+    "reviewer": "2",
+    "trial_id": "t006",
+    "role": "overlap"
+  },
+  "c5407579193": {
+    "reviewer": "2",
+    "role": "calibration",
+    "expected_gate": "pass"
+  },
+  "c8bcfb257fc": {
+    "reviewer": "2",
+    "role": "calibration",
+    "expected_gate": "fail"
+  }
+}

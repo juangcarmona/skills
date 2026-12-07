@@ -1,0 +1,53 @@
+diff --git a/worker/batch.py b/worker/batch.py
+index 1572f74..c6b2d33 100644
+--- a/worker/batch.py
++++ b/worker/batch.py
+@@ -1,14 +1,10 @@
+ from .processor import process_one
+-from .retry import run_with_retries
++from .retry import validate_max_attempts
+ 
+ 
+ async def process_batch(operations, max_attempts=3, wait=None):
+-    operations = list(operations)
+-
+-    async def attempt_batch():
+-        results = []
+-        for operation in operations:
+-            results.append(await process_one(operation, max_attempts=max_attempts, wait=wait))
+-        return results
+-
+-    return await run_with_retries(attempt_batch, max_attempts=max_attempts, wait=wait)
++    validate_max_attempts(max_attempts)
++    results = []
++    for operation in operations:
++        results.append(await process_one(operation, max_attempts=max_attempts, wait=wait))
++    return results
+diff --git a/worker/retry.py b/worker/retry.py
+index f973531..9c44a73 100644
+--- a/worker/retry.py
++++ b/worker/retry.py
+@@ -1,10 +1,18 @@
++from .errors import TransientFailure
++
++
++def validate_max_attempts(max_attempts):
++    if isinstance(max_attempts, bool) or not isinstance(max_attempts, int) or max_attempts < 1:
++        raise ValueError("max_attempts must be a positive integer")
++
++
+ async def run_with_retries(operation, max_attempts=3, wait=None):
+-    attempt = 0
+-    while attempt <= max_attempts:
++    validate_max_attempts(max_attempts)
++    for attempt in range(max_attempts):
+         try:
+             return await operation()
+-        except Exception:
+-            attempt += 1
++        except TransientFailure:
++            if attempt == max_attempts - 1:
++                raise
+             if wait is not None:
+                 await wait()
+-    raise RuntimeError("attempts exhausted")

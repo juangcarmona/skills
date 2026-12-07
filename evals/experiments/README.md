@@ -72,3 +72,7 @@ Stage transient work under ignored `evals/runs/`. Before committing an experimen
 Keep prompts, fixtures, raw responses, relevant traces, patches, checks, reviews, and summaries in this repository. CI artifacts may provide a convenient copy but are not the durable evidence store. Do not rely on an expiring Actions download link. Keep hidden verification material outside the evaluated agent's filesystem during execution, then publish it with the completed experiment when appropriate. Once a test has been exposed during development or publication, it is a regression case rather than fresh held-out evidence for later refinement.
 
 The broader adversarial protocol remains planned. The response pilot and second repeated-case series have completed under their own declared limits and limitations. New experiments require their own fixed execution conditions and consumption limits; retaining records neither installs an execution service nor publishes a release.
+
+## Autonomous repository follow-up
+
+The [2026-12-07 worker batch](2026-12-07-autonomous-worker/report.md) retains actual agent edits, added tests and nine agent-invoked public checks, followed by separate parent acceptance. All eight final artifacts pass. Both reviewers decline scoring after reported effective-input truncation; generation completes and review stops. Raw full payloads do not establish full ingestion. Keep null scores and the failed delivery records visible, and fix reviewer chunking before another batch.

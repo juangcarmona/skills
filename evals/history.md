@@ -163,3 +163,11 @@ This new bundle is **behaviorally unmeasured**. Authored controls and local chec
 | Code security additions, each 0.1.0 | [Validation note](results/code-security-v0.1.0.md) | Twelve authored tasks and an executable invoice fixture; no model trial, discovery qualification, or installed enforcement claim. |
 
 These are different kinds of evidence with different scopes, not a trend in model quality. Release preparation, CI, installation, and marketplace discovery remain separate from task success.
+
+## Autonomous worker series — stopped before scoring
+
+The [2026-12-07 follow-up](experiments/2026-12-07-autonomous-worker/report.md) evaluates write-maintainable-code **0.1.1**, with explicit entrypoint injection and references available on demand. Eight fresh Luna/Terra contexts inspect, edit and test their assigned Git repositories; parent acceptance independently passes for **4/4 baseline and 4/4 skill artifacts**, each against 13 frozen checks. One author-designed task, two repetitions per model and high baseline success do not establish general efficacy or acceptance uplift.
+
+Both blind Sol contexts report effective-display truncation before judgment despite complete raw retained payloads. The batch stops: **0 reviews, 0/4 calibration controls evaluated, 0/4 overlap pairs evaluated, all eight quality scores null and four inconclusive quality comparisons**. Nine agent public-test runs include one initial import failure and eight final passes; all final tested-file hashes match. All failures and raw records remain retained. Do not equate complete raw payload retention with confirmed effective model input.
+
+The separate guardrail ownership 0.1.2 patch remains behaviorally unmeasured. Fix chunked reviewer delivery before further model consumption; future work remains in [issue #4](https://github.com/juangcarmona/skills/issues/4).

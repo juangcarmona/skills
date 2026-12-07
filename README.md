@@ -132,6 +132,8 @@ The [evaluation history](evals/history.md) tracks evidence by skill version. [Ex
 
 The [transfer and artifact follow-up](evals/experiments/2026-12-06-transfer-and-artifacts/report.md) retains 22 more attempts: six guardrail version ties and one regression, plus three baseline/skill ties and one inconclusive Spanish comparison. All four generated inventory fixes pass frozen behavioral tests. Explicit native delivery is observed with a zero-inference local probe; automatic activation and hosted cloud behavior remain unqualified. No skill changes in this series.
 
+The [autonomous worker follow-up](evals/experiments/2026-12-07-autonomous-worker/report.md) records eight agent-edited and agent-tested repositories: all four baseline and four skill fixes pass 13 independent checks. Both blind reviewers declined judgment after reported input truncation; all quality scores are withheld. This task shows no acceptance advantage. Guardrail exception ownership advances separately to 0.1.2 with authored cases and no new behavioral score.
+
 ## Project documentation
 
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.

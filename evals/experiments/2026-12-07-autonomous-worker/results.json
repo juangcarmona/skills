@@ -1,0 +1,173 @@
+{
+  "attempts": 8,
+  "paired_comparisons": 4,
+  "outcomes": {
+    "inconclusive": 4
+  },
+  "reviewed_candidates": 0,
+  "calibration": {
+    "evaluated": 0,
+    "supplied": 4
+  },
+  "agreement": {
+    "evaluated": 0,
+    "assigned": 4
+  },
+  "trials": [
+    {
+      "trial_id": "t001",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "repetition": 2,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 5,
+      "duration_seconds": 44.728
+    },
+    {
+      "trial_id": "t002",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "repetition": 2,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 2,
+      "agent_public_failures": 1,
+      "final_check_current": true,
+      "visible_tool_calls": 11,
+      "duration_seconds": 54.768
+    },
+    {
+      "trial_id": "t003",
+      "model": "gpt-6.1-terra",
+      "condition": "skill",
+      "repetition": 1,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 4,
+      "duration_seconds": 46.379
+    },
+    {
+      "trial_id": "t004",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "repetition": 1,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 8,
+      "duration_seconds": 76.009
+    },
+    {
+      "trial_id": "t005",
+      "model": "gpt-6-luna",
+      "condition": "baseline",
+      "repetition": 1,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 8,
+      "duration_seconds": 82.899
+    },
+    {
+      "trial_id": "t006",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "repetition": 1,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 5,
+      "duration_seconds": 46.298
+    },
+    {
+      "trial_id": "t007",
+      "model": "gpt-6-luna",
+      "condition": "skill",
+      "repetition": 2,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 8,
+      "duration_seconds": 91.002
+    },
+    {
+      "trial_id": "t008",
+      "model": "gpt-6.1-terra",
+      "condition": "baseline",
+      "repetition": 2,
+      "effective_score": null,
+      "review_status": "unreviewed-input-delivery",
+      "parent_acceptance": "pass",
+      "agent_public_runs": 1,
+      "agent_public_failures": 0,
+      "final_check_current": true,
+      "visible_tool_calls": 8,
+      "duration_seconds": 66.444
+    }
+  ],
+  "pairs": [
+    {
+      "model": "gpt-6-luna",
+      "repetition": 1,
+      "baseline": null,
+      "skill": null,
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "model": "gpt-6-luna",
+      "repetition": 2,
+      "baseline": null,
+      "skill": null,
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "repetition": 1,
+      "baseline": null,
+      "skill": null,
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "model": "gpt-6.1-terra",
+      "repetition": 2,
+      "baseline": null,
+      "skill": null,
+      "delta": null,
+      "outcome": "inconclusive"
+    }
+  ],
+  "model_turns": 18,
+  "elapsed_seconds": 462.119,
+  "usage": {
+    "input_tokens": 2122883,
+    "cached_input_tokens": 1945600,
+    "output_tokens": 22923,
+    "reasoning_output_tokens": 4422,
+    "total_tokens": 2145806
+  }
+}

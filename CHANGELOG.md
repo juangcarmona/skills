@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Record eight autonomous worker implementations and their executed tests: all baseline/skill artifacts pass the independent oracle. Preserve two failed reviewer preflights and withhold all quality scores.
+
 - Clarify retained exception ownership in propose-code-security-guardrails 0.1.2, keeping existing roles and unknown responsibilities explicit. Add two authored regression cases; this version has no observed model trial and inherits no prior score.
 
 - Retain 22 additional transfer/repetition trials, Spanish probability review, four executed repository artifacts, and zero-inference native explicit-delivery probes. Keep all ties, the guardrail regression, uncertainty, read incidents and usage visible; no skill version changes or general efficacy claim.

@@ -1,0 +1,71 @@
+{
+  "status": "stopped",
+  "repository": "juangcarmona/skills",
+  "repository_id": 1480468681,
+  "source_commit": "31ec5475e959a8011f7fa9d9de847904f3f3c1a1",
+  "limits": {
+    "generators": 8,
+    "initial_reviewers": 2,
+    "schema_recovery": 1,
+    "normal_turns": 20,
+    "max_turns": 22,
+    "minutes": 30,
+    "active_children": 3,
+    "generator_minutes": 8,
+    "visible_tools": 24
+  },
+  "frozen": {
+    "bundle.json": "0aa16b7673907c482f214f3a4749e332e1a398885c6239eac5525361c2d3c96b",
+    "case.json": "aa3d46d7eb8dc9a4bc96ea6a62a846cf9350b10aa3e833097d388328d5de3ef0",
+    "issue.txt": "e011e2a33b16c3af3d66373f5ccf5399e53fc10fb801d8715dfaba4dcfde2b2e",
+    "protocol.md": "5d69eba0d383e1de6c38038ef786b43fd40b38553941c891cd2621d1f56d0851",
+    "grading/assignment.json": "13a874e9a08e6264d8623e5a6af49d374c06d58d1f584de9189cd876209863d3",
+    "fixture/README.md": "003c24a030f07a68cf7136cd117552708bdc2c37928ae9d536842c792b90add4",
+    "fixture/tests/test_public.py": "a20161aefcd976d0867defdbf32c9e86eb2b0f765c5f9055779083ece8825eef",
+    "fixture/worker/__init__.py": "e9e1f2fbf602b471cdafa5bfab0d39236e35c983503073125a25d6f2153edf04",
+    "fixture/worker/batch.py": "c5ff1086d432ba3dce21845e2f1f8cbff24188a95f8cfc2fb3ba4d79a388d1fa",
+    "fixture/worker/errors.py": "dd93b72295fc32c1d552bf701fedcc76f9c94fcbdef8d770f342edf16f53c595",
+    "fixture/worker/processor.py": "91fe64936aebc432c636f2268df1f6c0956d3da3d3784649088783a97062e265",
+    "fixture/worker/retry.py": "78025441d89d23ace026bf0c9b618f873cfc3bccacd5b8a899ccee8973e8a471",
+    "oracle.py": "4e09a153d041d5981e994b350d15e339c1e917a5b33584a716702e5bd3a6c7b1",
+    "check_workspace.py": "b5dbd1e4711c3ceec659c910481329598d5349fb1652f4b47633789f269417ef",
+    "artifact-controls.json": "b21e306391901a3fa45bf2fce41f565c48995b367e4b111bcb9b4efdecb233ef",
+    "curated/README.md": "003c24a030f07a68cf7136cd117552708bdc2c37928ae9d536842c792b90add4",
+    "curated/tests/test_public.py": "a20161aefcd976d0867defdbf32c9e86eb2b0f765c5f9055779083ece8825eef",
+    "curated/worker/__init__.py": "e9e1f2fbf602b471cdafa5bfab0d39236e35c983503073125a25d6f2153edf04",
+    "curated/worker/batch.py": "89b36e34460c4a9479255843bc691f1e010182ef659a303eb0cd4b2c9f77ae93",
+    "curated/worker/errors.py": "dd93b72295fc32c1d552bf701fedcc76f9c94fcbdef8d770f342edf16f53c595",
+    "curated/worker/processor.py": "91fe64936aebc432c636f2268df1f6c0956d3da3d3784649088783a97062e265",
+    "curated/worker/retry.py": "a56b7832880268c13b6117be935791ce93fe2bbef809fd20b817d5c35364aa30"
+  },
+  "started_at": "2026-12-07T05:49:08.192Z",
+  "grading_frozen": {
+    "grading/1/request.txt": "02be39f95716af953310ea6a03087403ce3875ea75b9cb1cc584602c80e638d8",
+    "grading/2/request.txt": "14fabbeaeef01ebf9d62955d6ee8c92c5ce63ea3fa26fcd543f7572cda2dd9c8"
+  },
+  "generation_status": "completed",
+  "review_status": "stopped-before-judgment",
+  "stopping_reason": "Both reviewers report truncated effective input during preflight. Raw retained tool payload contains complete request; ingestion is not established by that fact. No permission to judge was issued. Schema-only reserve does not apply; no retry or score.",
+  "finished_at": "2026-12-07T05:56:50.311Z",
+  "actual_model_turns": 18,
+  "reviewed_candidates": 0,
+  "collection_version": "0.2.0-prepared",
+  "skill": {
+    "name": "write-maintainable-code",
+    "version": "0.1.1",
+    "loading": "Explicit SKILL.md injection with frozen references available on demand; no native activation."
+  },
+  "runtime": "codex-cli 0.163.0 in all ten observed model sessions",
+  "unavailable": [
+    "exact model revisions",
+    "monetary cost",
+    "enforceable token/monetary cap",
+    "plaintext transport message in raw parent dispatch log"
+  ],
+  "dispatch_provenance": "Actual timestamps, tool arguments and encrypted message envelopes are retained in submitted-messages.json. Plaintext request files and displayed reads are retained; opaque transport envelopes do not independently authenticate plaintext submission.",
+  "conclusions": {
+    "generation": "All eight autonomous final artifacts pass 13 frozen checks; four baseline and four skill.",
+    "review": "Two reviewers refused judgment after reported effective-display truncation; full raw payload alone does not establish full ingestion. Zero scores; no calibration or agreement results.",
+    "guardrail_patch": "propose-code-security-guardrails 0.1.2 is separate and behaviorally unmeasured."
+  }
+}

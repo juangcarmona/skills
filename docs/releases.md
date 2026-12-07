@@ -27,3 +27,7 @@ npx skills@1.10.0 add juangcarmona/skills@v0.2.0 --list
 ```
 
 Report GitHub publication, tested CLI installation, Skills.sh listing, and external security-audit results as separate facts. Skills.sh's automatic indexing depends on installation telemetry; no listing or security endorsement follows from a tag.
+
+## Autonomous worker evidence
+
+The [2026-12-07 batch](../evals/experiments/2026-12-07-autonomous-worker/report.md) completes eight autonomous fixture implementations with passing independent acceptance. Its blind reviews stop at input delivery; no quality score is available. The separate guardrail 0.1.2 patch is behaviorally unmeasured. Neither this evidence nor the merged earlier PRs publishes collection 0.2.0 or changes its prepared status.
