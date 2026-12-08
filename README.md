@@ -134,6 +134,8 @@ The [transfer and artifact follow-up](evals/experiments/2026-12-06-transfer-and-
 
 ## Project documentation
 
+- [Ponytail adversarial review](docs/reviews/ponytail-2026-12-08.md): pinned inventory, reproduced issues, transferable mechanisms and a matched evaluation proposal.
+
 - [Research and decisions](docs/research.md): dated sources, overlap, and evidence limits.
 - [Repository preparation and editorial research](docs/repo-and-writing-research.md): dated compatibility, public writing references, and evaluation scope.
 - [Engineering skills research](docs/engineering-research.md): sources, scope decisions, and the retained writing-skill name.

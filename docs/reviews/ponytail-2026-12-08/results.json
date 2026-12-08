@@ -1,0 +1,167 @@
+{
+  "kind": "offline-source-audit",
+  "model_calls": 0,
+  "source_commit": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+  "containment": "Networkless namespace; read-only public source; temporary writable state; CPU 10s, wall 15s, address 1GiB, output-file 2MiB, 64 descriptors. No cgroup process-count or tmpfs quota.",
+  "records": [
+    {
+      "language": "python",
+      "command": [
+        "bwrap",
+        "--unshare-user",
+        "--unshare-pid",
+        "--unshare-net",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/tmp/ponytail-review-20261208-yR5809/source",
+        "/reference",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/docs/reviews/ponytail-2026-12-08/probes.py",
+        "/probe.py",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/probe.py"
+      ],
+      "exit_code": 0,
+      "output": [
+        {
+          "id": "private-source-omitted",
+          "source_files_present": 2,
+          "observed": {
+            "files": 1,
+            "src_files": 1,
+            "total_loc": 2,
+            "src_loc": 2,
+            "test_files": 0,
+            "test_loc": 0,
+            "gz_code": 36
+          },
+          "reproduced": true
+        },
+        {
+          "id": "typescript-test-counted-as-source",
+          "expected_test_files": 1,
+          "observed": {
+            "files": 2,
+            "src_files": 2,
+            "total_loc": 2,
+            "src_loc": 2,
+            "test_files": 0,
+            "test_loc": 0,
+            "gz_code": 47
+          },
+          "reproduced": true
+        },
+        {
+          "id": "out-of-range-judge-scores",
+          "observed_overengineering": {
+            "over_engineering": 99
+          },
+          "observed_completeness": {
+            "completeness": 99
+          },
+          "rank_gate_accepts": true,
+          "reproduced": true
+        },
+        {
+          "id": "published-email-example-accepts-injection",
+          "observed": {
+            "normal@example.com": true,
+            "name with spaces@example.com": true,
+            "ok@example.com\r\nX-Injected: yes": true
+          },
+          "reproduced": true
+        }
+      ],
+      "stderr": ""
+    },
+    {
+      "language": "node",
+      "command": [
+        "bwrap",
+        "--unshare-user",
+        "--unshare-pid",
+        "--unshare-net",
+        "--unshare-ipc",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/tmp/ponytail-review-20261208-yR5809/source",
+        "/reference",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/docs/reviews/ponytail-2026-12-08/probes.js",
+        "/probe.js",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "/probe.js"
+      ],
+      "exit_code": 0,
+      "output": [
+        {
+          "id": "test-command-false-positives",
+          "observed": {
+            "npm test": true,
+            "echo 'npm test'": true,
+            "pytest --collect-only": true,
+            "npm test || true": true
+          },
+          "reproduced": true
+        },
+        {
+          "id": "native-clone-preconditions",
+          "observed": "DataCloneError",
+          "reproduced": true
+        },
+        {
+          "id": "same-project-mode-interference",
+          "observed": {
+            "a_exit": 0,
+            "b_exit": 0,
+            "mode_after_b": "null"
+          },
+          "reproduced": true
+        }
+      ],
+      "stderr": ""
+    }
+  ]
+}

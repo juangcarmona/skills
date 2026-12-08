@@ -1,0 +1,34 @@
+{
+  "validator": "skills-ref",
+  "version": "0.1.0",
+  "dependency_source": "agentskills/agentskills@83021e2be457a9b6679148719c1f6074f0ad975e",
+  "scope": "Canonical six skill folders; host-specific keys can be accepted by their host even when rejected by this Agent Skills validator.",
+  "results": [
+    {
+      "path": "skills/ponytail/SKILL.md",
+      "errors": [
+        "Unexpected fields in frontmatter: argument-hint. Only ['allowed-tools', 'compatibility', 'description', 'license', 'metadata', 'name'] are allowed."
+      ]
+    },
+    {
+      "path": "skills/ponytail-audit/SKILL.md",
+      "errors": []
+    },
+    {
+      "path": "skills/ponytail-debt/SKILL.md",
+      "errors": []
+    },
+    {
+      "path": "skills/ponytail-gain/SKILL.md",
+      "errors": []
+    },
+    {
+      "path": "skills/ponytail-help/SKILL.md",
+      "errors": []
+    },
+    {
+      "path": "skills/ponytail-review/SKILL.md",
+      "errors": []
+    }
+  ]
+}
