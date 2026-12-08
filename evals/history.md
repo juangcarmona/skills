@@ -157,3 +157,16 @@ Native explicit delivery succeeds in four synthetic project/user/collision scena
 | Code security additions, each 0.1.0 | [Validation note](results/code-security-v0.1.0.md) | Twelve authored tasks and an executable invoice fixture; no model trial, discovery qualification, or installed enforcement claim. |
 
 These are different kinds of evidence with different scopes, not a trend in model quality. Release preparation, CI, installation, and marketplace discovery remain separate from task success.
+
+## Contract-first refinement and Ponytail comparison
+
+The [2026-12-08 pilot](experiments/2026-12-08-contract-first/report.md) compares write-maintainable-code and review-pr 0.1.1 → 0.1.2 with matched Ponytail 5.3.3 recipes on six author-designed cases and both Luna/Terra. Thirty-six case responses share six generator contexts; this is one repetition per model/condition with no unskilled baseline. Complete core/reference bundles are explicitly delivered and bound to [hashes](experiments/2026-12-08-contract-first/bundle-sha256.json), tasks, rubric and CLI 0.163.0. Two Sol 6.1 judges pass 4/4 calibration; all 12 rerated gate vectors agree, with one quality-total disagreement.
+
+| Comparison | Positive | Negative | Tie | Inconclusive | Mandatory gates |
+| --- | --- | --- | --- | --- | --- |
+| Ours 0.1.1 → 0.1.2 | 5/12 | 0/12 | 7/12 | 0/12 | 11 pass / 1 fail in each condition |
+| Ponytail → ours 0.1.2 | 5/12 | 0/12 | 7/12 | 0/12 | Ponytail 9 pass / 3 fail; ours 11 pass / 1 fail |
+
+All five old/new quality gains reflect one malformed Luna/current JSON batch, with an additional unused import in one answer; they are not five independent improvements in engineering decisions. All six Terra old/new comparisons tie. No functional version uplift is established. Two Terra differences against Ponytail concern enumerable array properties and a contradictory shipment recommendation; our older skill also handles them. Three other differences are 0.5-point proportionality judgments. Do not turn these pilot scores into a general ranking.
+
+The frozen oracle passes 24/24 code artifacts but omits array own-property coverage. A separately retained post-dispatch probe rejects 4/6 clone outputs, including both Luna versions and the author-curated reference; both judges independently identify the same four defects. Original checks remain unchanged. Preserve this oracle gap, the malformed batch, all raw responses/ratings, 1,756,945 observed tokens and unavailable price/revision metadata. These are parent-executed response artifacts, not autonomous repository completion, activation or reference-retrieval evidence.

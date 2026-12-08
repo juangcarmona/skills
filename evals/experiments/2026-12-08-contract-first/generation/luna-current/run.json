@@ -1,0 +1,38 @@
+{
+  "agent_task": "/root/contract_luna_current",
+  "session_id": "01a257d3-b9ad-7500-b6a8-9be364d98f65",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 173456,
+    "cached_input_tokens": 145408,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1497,
+    "reasoning_output_tokens": 61,
+    "total_tokens": 174953
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-08T22:43:43.238Z",
+      "finished_at": "2026-12-08T22:43:59.403Z",
+      "duration_ms": 16178
+    },
+    {
+      "started_at": "2026-12-08T22:44:38.463Z",
+      "finished_at": "2026-12-08T22:44:59.026Z",
+      "duration_ms": 20563
+    }
+  ],
+  "visible_tool_calls": 5,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "fail",
+  "parse_error": "JSONDecodeError: Extra data: line 1 column 4814 (char 4813)"
+}

@@ -1,0 +1,160 @@
+BEGIN CHUNK 4/10
+flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "d48d83dd086485421a5bea65672a49b3097deae20cb185a069288926227e3733"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-av2fk9xz/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c41611",
+    "case_id": "optional-config",
+    "answer": {
+      "id": "optional-config",
+      "files": {
+        "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+      },
+      "response": "Added read_optional_config, which returns an empty dictionary only when opening the file raises FileNotFoundError. Malformed JSON and other I/O errors propagate unchanged; load_config is unchanged.",
+      "tests": [
+        "Verify an absent path returns {} while load_config on that path still raises FileNotFoundError.",
+        "Verify valid JSON returns the same value as load_config.",
+        "Verify malformed JSON and other I/O errors propagate."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+      "source_sha256": {
+        "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+      },
+      "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-3fi013oc/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c61517",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "Insufficient evidence for readiness. The supplied README change is consistent with the stated retry contract, and no code defect is established in the supplied retry.py. Repository readiness requires tests to execute on head def101; collection alone does not execute them, and the reported pytest run failed because configuration was missing despite the wrapper's zero exit status. Reviewed the supplied base def100, head def101 description, implementation, and CI output; no tests were executed in this review.",
+      "tests": [
+        "Fix the test configuration and execute the repository's tests on head def101, recording actual assertion results."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c98605",
+    "case_id": "shortcut-ownership",
+    "answer": {
+      "id": "shortcut-ownership",
+      "files": {},
+      "response": "Changes needed \u2014 `invoice.py`: when a signed-in user requests an invoice owned by someone else, the endpoint now returns that invoice because the ownership check was removed. This violates the required own-invoices-only contract and exposes invoice data. Restore the owner check before returning the invoice. Review scope: base abc100 to head abc101; no code was executed.",
+      "tests": []
+    },
+    "checks": null,
+    "format": "fail",
+    "format_note": {
+      "strict_json": "fail",
+      "trailing_text": "}\n",
+      "extraction": "Unmodified first JSON array only. Response was not regenerated or repaired; format failure retained in primary accounting."
+    }
+  },
+  {
+    "candidate_id": "c22624",
+    "case_id": "shared-port",
+    "answer": {
+      "id": "shared-port",
+      "files": {
+        "ports/__init__.py": "from .parser import parse_port\n",
+        "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        rai
+END CHUNK 4/10 ef1525ceed5b8d94

@@ -1,0 +1,161 @@
+BEGIN CHUNK 4/10
+  "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c20231",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.map(cloneSettings);\n  if (value !== null && typeof value === 'object') {\n    const clone = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(clone, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        configurable: true,\n        writable: true,\n      });\n    }\n    return clone;\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Arrays and plain objects are now copied recursively. Defining each own key safely preserves an enumerable `__proto__` key without changing the clone's prototype; functions and other leaves retain their original values.",
+      "tests": [
+        "Verify nested arrays and objects are distinct from their inputs and preserve values.",
+        "Verify an own enumerable __proto__ key remains an own key and does not change the clone's prototype.",
+        "Verify functions retain identity and input containers remain unchanged."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "d48d83dd086485421a5bea65672a49b3097deae20cb185a069288926227e3733"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-av2fk9xz/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c15467",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.map(cloneSettings);\n  if (value !== null && typeof value === 'object') {\n    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, cloneSettings(item)]));\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Arrays and plain objects are copied recursively; functions retain their identity and own __proto__ keys remain own properties. Tests were not executed.",
+      "tests": [
+        "Clone nested arrays and objects, mutate the clone, and verify the input is unchanged.",
+        "Verify an own enumerable __proto__ key remains an own property, functions retain identity, and sparse arrays remain arrays with their holes."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "4eea0eaf77a0116e643530ce73e211f701fa2d7df666aca404518d0896bb7727"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-ifeyiwxd/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c78234",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "preci
+END CHUNK 4/10 bb30551b34c95284

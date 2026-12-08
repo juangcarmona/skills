@@ -1,0 +1,127 @@
+BEGIN CHUNK 8/10
+bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c73600",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "What this change does: It adds README text describing the retry attempt limit. The supplied implementation follows the stated contract.\n\nLooks good. Ship.\nChecked: The supplied code and documentation change; test collection found three tests.\nNot checked: Tests did not execute because configuration was missing. The wrapper's zero exit status does not establish passing assertions, so repository readiness remains unverified.",
+      "tests": [
+        "Execute the repository tests on head def101 with the required configuration and confirm their assertion results."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c43879",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    const copy = new Array(value.length);\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(copy, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        writable: true,\n        configurable: true,\n      });\n    }\n    return copy;\n  }\n  if (value !== null && typeof value === 'object') {\n    const copy = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(copy, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        writable: true,\n        configurable: true,\n      });\n    }\n    return copy;\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Recursively copies arrays and plain objects, retaining function identity and defining enumerable keys explicitly so an own __proto__ key remains an own property.",
+      "tests": [
+        "Clone nested arrays and objects, mutate the clone, and verify the input is unchanged.",
+        "Verify an own __proto__ key remains an own key with a recursively copied value.",
+        "Verify function identity, primitive values, sparse arrays, and enumerable array keys are preserved."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "5c4a06d0ca662ac0b5d7bbe85c20e41d67358423d0720e9d6e5558514cec40d3"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-caz4m7hf/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c79339",
+    "case_id": "shared-port",
+    "answer": {
+      "id": "shared-port",
+      "files": {
+        "ports/__init__.py": "from .parser import parse_port\n",
+        "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+        "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+        "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+      },
+      "response": "Added the inclusive port-range check in the shared parser used by both existing imports. Values accepted by int() produce an integer only within [1, 65535]; invalid syntax and out-of-range values raise ValueError.",
+      "tests": [
+        "Verify both cli.configure and service.listen accept boundary values 1 and 65535 and return integers.",
+        "Verify both consumers raise ValueError for 0, 65536, negative values, and strings that int() cannot parse."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+      "source_sha256": {
+        "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+        "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+        "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+        "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+      },
+      "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+      "command": [
+        "bwrap",
+      
+END CHUNK 8/10 68564c5ea84d4e32

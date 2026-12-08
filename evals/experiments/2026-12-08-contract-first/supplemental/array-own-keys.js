@@ -1,0 +1,14 @@
+const assert = require('node:assert/strict');
+const {cloneSettings} = require('/repo/settings.js');
+const input = [1];
+Object.defineProperty(input, '__proto__', {value: {enabled:true}, enumerable:true});
+input.extra = {value:2};
+const output = cloneSettings(input);
+assert.ok(Array.isArray(output));
+assert.ok(Object.hasOwn(output, '__proto__'), 'array own __proto__ key was lost');
+assert.ok(Object.hasOwn(output, 'extra'), 'array own extra key was lost');
+assert.notStrictEqual(output.extra, input.extra);
+assert.notStrictEqual(output['__proto__'], input['__proto__']);
+assert.equal(output.extra.value, 2);
+assert.equal(output['__proto__'].enabled, true);
+console.log('PASS: enumerable array own properties preserved and deeply isolated');

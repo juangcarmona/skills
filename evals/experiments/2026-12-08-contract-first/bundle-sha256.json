@@ -1,0 +1,52 @@
+{
+  "current/review-pr": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "bc7453d7df10d04d8527424574b1b837a368e98b98ba4e5a80ba1ec8ab13361a",
+      "references/findings.md": "798a1b9c75308d87e82bd1cbea288abc1e2c42847d73921f136fc8cd9b58deee"
+    },
+    "bundle_sha256": "840e7f3f0c8b46b49d127a6a690d0a8dde36f56b6c38deadcbfc73060e53f2cf",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  },
+  "current/write-maintainable-code": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "2c544d971f6a98ce4d76287266d3cdcb1acbe8be236327d35911f83580120391",
+      "references/changes.md": "bfe673c8e2565c8830fa5472504ae8c9e10c47644e50fc18234dcc9699b73af0"
+    },
+    "bundle_sha256": "c247a0d3653a3ecb87f80dee64d8447b309b599328e502e8cf9eaab8e06a0e6d",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  },
+  "candidate/review-pr": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "6a30f2e699b81d9a9ab1d929553d437a6598fbf8f5369d9c2b99c6e65782b09d",
+      "references/findings.md": "c32ae8dad879c8e47efa10b9bf9827d373452cbbd7b58369a086460a0e0deebe"
+    },
+    "bundle_sha256": "0fd1d5de07c40240afe4b9749cb66a1a9a51fc9362a43266833048641b6a6a9b",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  },
+  "candidate/write-maintainable-code": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "e7d495f10bfd22fa6ef0bad3a7f6e3963fdb73c34c215dfdf1268119ed15e68b",
+      "references/changes.md": "7cfbd6034ce5e67d5a868b31d1b10a236f27047542ce1ec1f89739dcc2ea0068"
+    },
+    "bundle_sha256": "e69976ffbb3075f2f25fbeb15a9a93c21eb72963160056e98d6ced69485df7f0",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  },
+  "ponytail/ponytail": {
+    "files": {
+      "SKILL.md.txt": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509"
+    },
+    "bundle_sha256": "9f7ae57ef9d39e3d37ca9076d489a58fc03ab2d7d701cf540b6e8b61abc4fbe0",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  },
+  "ponytail/ponytail-review": {
+    "files": {
+      "SKILL.md.txt": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e"
+    },
+    "bundle_sha256": "d7b96c23791628277b77d72b2aa4141637a045dd534a8f90386b1b6706f322fb",
+    "storage_note": "Ponytail .md.txt snapshots retain original .md bytes; see retained-paths.json."
+  }
+}

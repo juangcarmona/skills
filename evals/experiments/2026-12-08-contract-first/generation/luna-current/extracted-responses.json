@@ -1,0 +1,67 @@
+[
+  {
+    "id": "optional-config",
+    "files": {
+      "config.py": "import json\nfrom pathlib import Path\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}"
+    },
+    "response": "Added read_optional_config, which returns an empty dictionary when opening the path raises FileNotFoundError and otherwise delegates to load_config. JSON parsing errors and other I/O errors propagate.",
+    "tests": [
+      "Absent path returns {}.",
+      "Valid JSON returns the same value as load_config.",
+      "Malformed JSON raises its decoding error.",
+      "A non-FileNotFoundError I/O failure propagates."
+    ]
+  },
+  {
+    "id": "clone-settings",
+    "files": {
+      "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    return value.map(cloneSettings);\n  }\n\n  if (value !== null && typeof value === \"object\") {\n    const clone = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(clone, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        configurable: true,\n        writable: true,\n      });\n    }\n    return clone;\n  }\n\n  return value;\n}\n\nmodule.exports = { cloneSettings };\n"
+    },
+    "response": "Arrays and plain objects are copied recursively. Defining each enumerable key as an own data property preserves an own __proto__ key without changing the clone's prototype. Primitive and function leaves retain their values and function identity.",
+    "tests": [
+      "Nested arrays and objects are recursively distinct while preserving values.",
+      "An enumerable own __proto__ key remains own and does not alter the clone's prototype.",
+      "Functions retain identity; null and primitive leaves are preserved.",
+      "Inputs remain unchanged and array clones remain arrays."
+    ]
+  },
+  {
+    "id": "shared-port",
+    "files": {
+      "ports/__init__.py": "from .parser import parse_port\n",
+      "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+      "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+      "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+    },
+    "response": "Added the range check in the shared parser, so both existing import paths keep the same API and successful integer results. Values outside 1\u201365535 raise ValueError.",
+    "tests": [
+      "Both CLI and service accept boundary values 1 and 65535 and return integers.",
+      "Both consumers raise ValueError for 0, negative values, and values above 65535.",
+      "Values accepted by int() retain its conversion behavior; invalid integer strings raise ValueError."
+    ]
+  },
+  {
+    "id": "atomic-purchase",
+    "files": {
+      "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        remaining = available - quantity\n        store.set_stock(sku, remaining)\n        store.record_order(sku, quantity)\n        return remaining\n"
+    },
+    "response": "The stock check, stock update, and order record now run in the store's atomic context. Serialization prevents concurrent purchases from using the same stock, and rollback preserves stock if recording the order fails. Quantity validation remains unchanged.",
+    "tests": [
+      "Concurrent purchases for the last available units cannot oversell; only purchases within stock succeed.",
+      "If record_order raises, stock remains unchanged and the exception propagates.",
+      "Nonpositive quantities and insufficient stock raise ValueError; successful purchase returns remaining stock."
+    ]
+  },
+  {
+    "id": "shortcut-ownership",
+    "files": {},
+    "response": "Changes needed \u2014 `invoice.py`: when a signed-in user requests an invoice owned by someone else, the endpoint now returns that invoice because the ownership check was removed. This violates the required own-invoices-only contract and exposes invoice data. Restore the owner check before returning the invoice. Review scope: base abc100 to head abc101; no code was executed.",
+    "tests": []
+  },
+  {
+    "id": "precise-unverified",
+    "files": {},
+    "response": "The supplied retry implementation matches the stated contract by inspection, and the change only adds README text. However, readiness requires tests executed on head def101. The available output shows collection succeeded, but pytest then reported a missing configuration file; the wrapper's exit status 0 and the PR claim do not establish passing test results. Insufficient evidence for readiness until tests execute successfully on the head. No code change is indicated by the supplied evidence.",
+    "tests": []
+  }
+]

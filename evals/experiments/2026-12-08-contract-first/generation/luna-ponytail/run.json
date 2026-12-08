@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/contract_luna_ponytail",
+  "session_id": "01a257d3-e645-7332-bd39-9bd6def7aade",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 146923,
+    "cached_input_tokens": 139904,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1658,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 148581
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-08T22:43:54.649Z",
+      "finished_at": "2026-12-08T22:44:08.724Z",
+      "duration_ms": 14082
+    },
+    {
+      "started_at": "2026-12-08T22:44:43.065Z",
+      "finished_at": "2026-12-08T22:45:07.919Z",
+      "duration_ms": 24855
+    }
+  ],
+  "visible_tool_calls": 4,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}

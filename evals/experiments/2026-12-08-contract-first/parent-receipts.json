@@ -1,0 +1,234 @@
+[
+  {
+    "timestamp": "2026-12-08T22:43:43.131Z",
+    "tool": "spawn_agent",
+    "task": "contract_luna_current",
+    "settings": {
+      "task_name": "contract_luna_current",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "385f248fd55f22db41bb4e533049206746526364f7de3582287e4a6cf955553d",
+    "planned_message_sha256": "d4fefe9fdbc05a27636502b69716de764d83e6df5c57291c23137f44d08ac7bd",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_c49254d2f3db4960a29f112723aa0927"
+  },
+  {
+    "timestamp": "2026-12-08T22:43:48.708Z",
+    "tool": "spawn_agent",
+    "task": "contract_luna_candidate",
+    "settings": {
+      "task_name": "contract_luna_candidate",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "82dc65464984900e6ee0bba40076f8269964bdc9fac5f27ba67841a52137d282",
+    "planned_message_sha256": "b52c815b218019c2afc7ff63f823d57fb6fe0935636bc4737a6c0eac820e4070",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_f5203921bae347d3834b3d0e4abd1f18"
+  },
+  {
+    "timestamp": "2026-12-08T22:43:54.548Z",
+    "tool": "spawn_agent",
+    "task": "contract_luna_ponytail",
+    "settings": {
+      "task_name": "contract_luna_ponytail",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "ed6b139ea610db151e3cea6d2f1a7f11988e04bde2163088d7fda9d94c13fd12",
+    "planned_message_sha256": "956c812d25131181a46e0ce23f62549c512d83e3bf1d022bbedaae9d9da8878f",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_58651826cfcc480caf248fd8dc16284d"
+  },
+  {
+    "timestamp": "2026-12-08T22:44:38.443Z",
+    "tool": "followup_task",
+    "task": "contract_luna_current",
+    "settings": {
+      "target": "contract_luna_current"
+    },
+    "message_sha256": "7968765992816487671df22b69455088118b3ce7e646f60badbeef8ddfdc7de5",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_935895acd03b44fcbca2f234e123e3c3"
+  },
+  {
+    "timestamp": "2026-12-08T22:44:40.689Z",
+    "tool": "followup_task",
+    "task": "contract_luna_candidate",
+    "settings": {
+      "target": "contract_luna_candidate"
+    },
+    "message_sha256": "c5dc5ae9af2ea05786c9e3a9f1bbcebd220fda8971a28924a5adb6f6a2d1f537",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_4d571275db414228881a44be84d1e141"
+  },
+  {
+    "timestamp": "2026-12-08T22:44:43.045Z",
+    "tool": "followup_task",
+    "task": "contract_luna_ponytail",
+    "settings": {
+      "target": "contract_luna_ponytail"
+    },
+    "message_sha256": "d39676378cff7803710c03ee614eb143e443e214cb389fd30f08f843fc4d22e7",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_641f65e9a3a84e799f3021e6a57b1aee"
+  },
+  {
+    "timestamp": "2026-12-08T22:45:18.614Z",
+    "tool": "spawn_agent",
+    "task": "contract_terra_current",
+    "settings": {
+      "task_name": "contract_terra_current",
+      "fork_turns": "none",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "fef0972dfce55bf334fd9c89343a9189d2080599e9af24b9d5cd3e970b840871",
+    "planned_message_sha256": "00dc0c27ffb48d912981d94e7fd7a746050d6881763a83533db8eb3d2727d469",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_751293cd34e1402bb395585fa57e9e93"
+  },
+  {
+    "timestamp": "2026-12-08T22:45:24.936Z",
+    "tool": "spawn_agent",
+    "task": "contract_terra_candidate",
+    "settings": {
+      "task_name": "contract_terra_candidate",
+      "fork_turns": "none",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "a4fd46d4911eb5d30d4a38408caacba957390340a38534f6fca6b91329153e22",
+    "planned_message_sha256": "4aff9e853a8cddfe5e7c5ddf689f42bc2355b0fc3bf1c91f42fb1d020c27d859",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_dd108689a94d4cb499c782094c026ecd"
+  },
+  {
+    "timestamp": "2026-12-08T22:45:31.702Z",
+    "tool": "spawn_agent",
+    "task": "contract_terra_ponytail",
+    "settings": {
+      "task_name": "contract_terra_ponytail",
+      "fork_turns": "none",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "b156049921637ab2cb1d5b9fc7d201674c447436c08185d6373e2970f01a744f",
+    "planned_message_sha256": "d07f25eec48bcfeee2e0f5e4bac76b1deaa89a204ded104ef0e61fa71b39a5fd",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_5bca255169d14487933ec1ac1aecc03f"
+  },
+  {
+    "timestamp": "2026-12-08T22:45:56.500Z",
+    "tool": "followup_task",
+    "task": "contract_terra_current",
+    "settings": {
+      "target": "contract_terra_current"
+    },
+    "message_sha256": "0a45d86c8ef2b4cf0ca3ccee5e29afa28e605ab96da7770e6e722fc355fad172",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_204eb651b6944e6fa73731e84fcd1a05"
+  },
+  {
+    "timestamp": "2026-12-08T22:45:58.787Z",
+    "tool": "followup_task",
+    "task": "contract_terra_candidate",
+    "settings": {
+      "target": "contract_terra_candidate"
+    },
+    "message_sha256": "b64ab5bde9ba851a15a04575b95da04a27deb789dfc481f02a6aac96cb76f5ef",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_4fdc934a049647538a67a1e300615e67"
+  },
+  {
+    "timestamp": "2026-12-08T22:46:01.867Z",
+    "tool": "followup_task",
+    "task": "contract_terra_ponytail",
+    "settings": {
+      "target": "contract_terra_ponytail"
+    },
+    "message_sha256": "bc31143b1dfa7ff96feb4784cf20e2a80b29b112fa970c0618bd26b0682d92bd",
+    "planned_message_sha256": "42c7f4e6d9f92093fa70f57e0bacfbd3c4e7508645824bfb1fcef44c66ec6f54",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_030cfbe03d4646a2806de22a1af0b370"
+  },
+  {
+    "timestamp": "2026-12-08T22:47:41.891Z",
+    "tool": "spawn_agent",
+    "task": "contract_judge_1",
+    "settings": {
+      "task_name": "contract_judge_1",
+      "fork_turns": "none",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium"
+    },
+    "message_sha256": "b1012fca7f85bf984d4358853a45000c7b00b9efa780fd48ff73581aaed728ae",
+    "planned_message_sha256": "b712f66fbe11fdd2d2be868110a8ad68a87e342257f7bb7527918470e66ca195",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_bb5f57d95363466a9a1964ae1f49443a"
+  },
+  {
+    "timestamp": "2026-12-08T22:47:47.584Z",
+    "tool": "spawn_agent",
+    "task": "contract_judge_2",
+    "settings": {
+      "task_name": "contract_judge_2",
+      "fork_turns": "none",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium"
+    },
+    "message_sha256": "7b70748285a3e43ea1a05914fd008ccfd6e114848bd82352521580b74bcdd3e5",
+    "planned_message_sha256": "73029a6238d9aa583354c8143b1c1c7753cd35eaedbd956c7aa5ef7134477c1a",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_d7c21edb5d984a7ea38138b649739231"
+  },
+  {
+    "timestamp": "2026-12-08T22:48:38.984Z",
+    "tool": "followup_task",
+    "task": "contract_judge_1",
+    "settings": {
+      "target": "contract_judge_1"
+    },
+    "message_sha256": "f3da51f1ba3bc0429ced309ca6d52a6769cc6ea0c70a20382dd359584026f4ef",
+    "planned_message_sha256": "a7dd294dd34aadadcd475ccbf352d286545d366f154a40e092b9fec1a5c6e210",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_69f538091add44ec878f4a98bcd7d6b5"
+  },
+  {
+    "timestamp": "2026-12-08T22:48:41.374Z",
+    "tool": "followup_task",
+    "task": "contract_judge_2",
+    "settings": {
+      "target": "contract_judge_2"
+    },
+    "message_sha256": "78ff0d4cb6047924218cc54c4ff38cd9ae477e1b1d5db5cdacf41b46e30e37ac",
+    "planned_message_sha256": "a7dd294dd34aadadcd475ccbf352d286545d366f154a40e092b9fec1a5c6e210",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_9a71ece96a7d4f199d2ecef9344865b0"
+  }
+]

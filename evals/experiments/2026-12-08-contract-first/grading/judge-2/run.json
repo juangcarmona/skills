@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/contract_judge_2",
+  "session_id": "01a257d7-74c6-7f20-a0d4-00bc3c21fd76",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "usage": {
+    "input_tokens": 360530,
+    "cached_input_tokens": 340480,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 11221,
+    "reasoning_output_tokens": 288,
+    "total_tokens": 371751
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-08T22:47:47.751Z",
+      "finished_at": "2026-12-08T22:48:29.197Z",
+      "duration_ms": 41453
+    },
+    {
+      "started_at": "2026-12-08T22:48:41.394Z",
+      "finished_at": "2026-12-08T22:52:07.341Z",
+      "duration_ms": 205946
+    }
+  ],
+  "visible_tool_calls": 11,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}

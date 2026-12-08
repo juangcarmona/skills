@@ -6,7 +6,7 @@ Retain actual execution evidence under [experiment records](../experiments/READM
 
 ## Corpus
 
-[cases.json](cases.json) contains 66 tasks covering every evaluated skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
+[cases.json](cases.json) contains 72 tasks covering every evaluated skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
 
 Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, evidence-based priorities, scoped instructions, version-aware agent adapters, setup trust boundaries, natural voice, uncertainty, protected literals, and already-precise prose.
 

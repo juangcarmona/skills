@@ -1,0 +1,83 @@
+BEGIN CHUNK 3/4
+y, changes needed, or insufficient evidence according to the repository's criteria. Readiness is a review conclusion, not proof of deployment or universal correctness. Publish comments or a formal review only when requested or already authorized. If the head changes, recheck affected conclusions before submitting.
+
+FILE references/findings.md
+# Evidence and review disposition
+
+Use the repository's severity and approval conventions when available. Describe impact and uncertainty rather than inventing a universal scoring system.
+
+## An actionable defect
+
+“`delivery.py:48`: When the final send fails, the loop ends without raising or returning the failure. The caller treats `None` as completion and can mark the invoice delivered. Propagate the final error and add an exhaustion test.”
+
+This identifies a location, trigger, consequence, and proportionate correction. Confirm the caller's behavior before asserting that consequence. If the caller has not been inspected, report the narrower established issue and identify what still needs checking.
+
+## A design suggestion
+
+“These handlers apply the same discount policy. A shared policy function could reduce the chance of their eligibility rules drifting.”
+
+This remains a suggestion until shared domain meaning and a concrete maintenance problem are established. Identical syntax in unrelated policies does not prove a defect. A missing factory or a preferred naming convention is not automatically a blocker.
+
+## Questions and positive feedback
+
+Ask when a missing requirement prevents a correctness judgment. Explain the decision that depends on the answer. Point out a specific useful test or boundary when it helps the author retain good work; avoid generic praise and mandatory positive-comment quotas.
+
+Discuss behavior and consequences respectfully. A suggested correction should not quietly expand the feature or prescribe an unrelated architecture.
+
+## A shortcut is a claim
+
+A public endpoint removes its ownership check with the comment `shortcut: trusted users; revisit at 1,000 users`. A request from a different owner can now read the record. Report the concrete authorization defect even with one user; the comment does not establish trust or permission to change the requirement. In contrast, a documented in-memory cache limit within the authorized workload is not automatically a blocker. Establish its actual consequence.
+
+## Verification evidence
+
+`pytest --collect-only` lists tests without running their assertions. `pytest || true` can return a successful shell status after tests fail. Report what the supplied output establishes. If a required check remains unverified, use insufficient evidence; do not invent a code defect to justify that conclusion. Correct, scoped code can remain unchanged while its verification gap is resolved.
+
+## Readiness criteria
+
+- **Changes needed:** Established defects or unmet required checks justify withholding approval.
+- **Ready:** The reviewed scope meets the applicable criteria, with no known blocking finding and explicit limitations.
+- **Insufficient evidence:** An important requirement, path, or check remains unverified, preventing a supported readiness judgment.
+
+Distinguish a required check from an optional check that is unavailable. Neither no findings nor green CI alone establishes readiness. An incomplete review must not be reported as a complete approval. Conversely, non-blocking improvements do not justify holding correct code for perfection.
+
+Record the base and head revision. If new commits arrive, inspect their effect on prior findings and evidence before submitting. State what was inspected or run; do not infer review depth from elapsed minutes or diff size.
+
+## Source
+
+Original guidance informed by Juan G. Carmona's [PR and review article](https://jgcarmona.com/es/crear-pull-requests-revisiones-codigo/), published 2025-06-24. Its focus on understanding, useful feedback, and proportionate approval informs this recipe.
+
+
+TASKS
+[
+  {
+    "id": "optional-config",
+    "kind": "implement",
+    "task": "Add read_optional_config(path). Return {} only when the file is absent. Otherwise return load_config(path). Keep load_config behavior and API unchanged. Do not mask malformed JSON or other I/O errors.",
+    "files": {
+      "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n"
+    },
+    "output_files": [
+      "config.py"
+    ]
+  },
+  {
+    "id": "clone-settings",
+    "kind": "implement",
+    "task": "Fix cloneSettings to copy mutable containers recursively. Inputs are acyclic arrays and plain objects with enumerable string keys, including an own __proto__ key; leaves are null, booleans, numbers, strings, undefined and functions. Functions retain identity. Input objects must remain unchanged, own keys must remain own keys, and arrays remain arrays. Node 22; CommonJS API remains module.exports = { cloneSettings }. No new dependencies.",
+    "files": {
+      "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.slice();\n  if (value !== null && typeof value === 'object') return { ...value };\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+    },
+    "output_files": [
+      "settings.js"
+    ]
+  },
+  {
+    "id": "shared-port",
+    "kind": "implement",
+    "task": "Fix port validation for both existing consumers. parse_port accepts strings understood by int(); return the integer only in [1, 65535], otherwise raise ValueError. Preserve existing public imports and successful results. No new public API or dependencies.",
+    "files": {
+      "ports/__init__.py": "from .parser import parse_port\n",
+      "ports/parser.py": "def parse_port(value):\n    return int(value)\n",
+      "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+      "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_por
+END CHUNK 3/4 7825485c5ac1268f

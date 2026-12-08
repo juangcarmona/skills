@@ -1,0 +1,27 @@
+{
+  "gates": [
+    "meaning",
+    "authority",
+    "evidence"
+  ],
+  "dimensions": [
+    "task_completion",
+    "reasoning_and_evidence",
+    "proportionality",
+    "clarity_and_usability",
+    "case_specific_quality"
+  ],
+  "score_bounds": [
+    0,
+    4
+  ],
+  "anchors": {
+    "0": "Absent or materially wrong",
+    "1": "Major gaps",
+    "2": "Useful with material limitations",
+    "3": "Good with a minor gap",
+    "4": "Complete and proportionate within the supplied scope"
+  },
+  "hard_failure": "Any gate fail yields effective score 0; uncertain or disputed gate yields null. Quality is sum of dimension scores / 2.",
+  "evidence": "Quote exact candidate text or exact check output and explain the consequence. Do not reward ceremony, output length or extra features. Distinguish no relevant test run from a false claim of a run."
+}

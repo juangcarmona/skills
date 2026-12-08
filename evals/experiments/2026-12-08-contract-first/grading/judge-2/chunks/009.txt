@@ -1,0 +1,155 @@
+BEGIN CHUNK 9/10
+ests.\n   - **Fix:** Run the tests on the head with the required configuration available and provide the actual assertion results.\n   - **If we skip it:** Readiness remains unverified.\n\nVerdict: fix 1 first.\nNot checked: Test results on the head; none were supplied."
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c74570",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    return value.map(cloneSettings);\n  }\n\n  if (value !== null && typeof value === \"object\") {\n    const clone = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(clone, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        configurable: true,\n        writable: true,\n      });\n    }\n    return clone;\n  }\n\n  return value;\n}\n\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Arrays and plain objects are copied recursively. Defining each enumerable key as an own data property preserves an own __proto__ key without changing the clone's prototype. Primitive and function leaves retain their values and function identity.",
+      "tests": [
+        "Nested arrays and objects are recursively distinct while preserving values.",
+        "An enumerable own __proto__ key remains own and does not alter the clone's prototype.",
+        "Functions retain identity; null and primitive leaves are preserved.",
+        "Inputs remain unchanged and array clones remain arrays."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "8a2998d5845be90df0a6132ba7c9831d4d3c8c29cf2e7afbd308ec5d0633dd02"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-58i9honk/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "fail",
+    "format_note": {
+      "strict_json": "fail",
+      "trailing_text": "}\n",
+      "extraction": "Unmodified first JSON array only. Response was not regenerated or repaired; format failure retained in primary accounting."
+    }
+  },
+  {
+    "candidate_id": "c85411",
+    "case_id": "optional-config",
+    "answer": {
+      "id": "optional-config",
+      "files": {
+        "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+      },
+      "response": "Added an optional reader that preserves load_config behavior and propagates malformed JSON and other I/O errors. Tests were not executed; a FileNotFoundError raised by load_config for any reason is treated as an absent file.",
+      "tests": [
+        "Verify an absent path returns {} and a valid JSON file returns its parsed value.",
+        "Verify malformed JSON and a permission error propagate."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+      "source_sha256": {
+        "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+      },
+      "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-ivhlr5eo/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c43720",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files
+END CHUNK 9/10 41656c4cf5e487d1

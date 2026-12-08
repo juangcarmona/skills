@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/contract_luna_candidate",
+  "session_id": "01a257d3-cf70-7632-a8df-37b728be4f66",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 174095,
+    "cached_input_tokens": 166272,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1666,
+    "reasoning_output_tokens": 30,
+    "total_tokens": 175761
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-08T22:43:48.879Z",
+      "finished_at": "2026-12-08T22:44:12.539Z",
+      "duration_ms": 23665
+    },
+    {
+      "started_at": "2026-12-08T22:44:40.709Z",
+      "finished_at": "2026-12-08T22:45:03.573Z",
+      "duration_ms": 22864
+    }
+  ],
+  "visible_tool_calls": 5,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}

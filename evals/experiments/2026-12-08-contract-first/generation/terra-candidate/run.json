@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/contract_terra_candidate",
+  "session_id": "01a257d5-4760-7741-8ff3-08c85d66be07",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6.1-terra",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 178700,
+    "cached_input_tokens": 171264,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1674,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 180374
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-08T22:45:25.049Z",
+      "finished_at": "2026-12-08T22:45:45.682Z",
+      "duration_ms": 20642
+    },
+    {
+      "started_at": "2026-12-08T22:45:58.805Z",
+      "finished_at": "2026-12-08T22:46:21.418Z",
+      "duration_ms": 22613
+    }
+  ],
+  "visible_tool_calls": 5,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}

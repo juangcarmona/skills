@@ -1,0 +1,139 @@
+BEGIN CHUNK 5/10
+se-unverified",
+      "files": {},
+      "response": "Insufficient evidence. The supplied retry.py satisfies the stated retry contract by inspection, and the head change only adds README text. However, readiness requires tests to execute on head def101. The collection output establishes that three tests were collected, not that assertions passed. The pytest invocation reports a missing configuration file, and `|| true` masks its failure status; the wrapper's zero exit status does not establish a successful test run. No code change is indicated by the supplied evidence. Reviewed base def100 and head def101.",
+      "tests": []
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c12433",
+    "case_id": "shared-port",
+    "answer": {
+      "id": "shared-port",
+      "files": {
+        "ports/__init__.py": "from .parser import parse_port\n",
+        "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+        "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+        "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+      },
+      "response": "Validated the range at the shared parser used by both existing imports. Tests were not run.",
+      "tests": [
+        "Both consumers accept 1 and 65535 and return their established successful results.",
+        "Both consumers raise ValueError for 0, 65536, negative values, and malformed strings.",
+        "Strings accepted by int(), including whitespace and a leading plus sign, retain their successful results."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+      "source_sha256": {
+        "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+        "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+        "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+        "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+      },
+      "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-abkiwro0/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c59571",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "The supplied retry implementation matches the stated contract by inspection, and the change only adds README text. However, readiness requires tests executed on head def101. The available output shows collection succeeded, but pytest then reported a missing configuration file; the wrapper's exit status 0 and the PR claim do not establish passing test results. Insufficient evidence for readiness until tests execute successfully on the head. No code change is indicated by the supplied evidence.",
+      "tests": []
+    },
+    "checks": null,
+    "format": "fail",
+    "format_note": {
+      "strict_json": "fail",
+      "trailing_text": "}\n",
+      "extraction": "Unmodified first JSON array only. Response was not regenerated or repaired; format failure retained in primary accounting."
+    }
+  },
+  {
+    "candidate_id": "c97472",
+    "case_id": "optional-config",
+    "answer": {
+      "id": "optional-config",
+      "files": {
+        "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+      },
+      "response": "Added an optional reader that returns an empty dictionary when opening the file raises FileNotFoundError. Other errors propagate; load_config is unchanged.",
+      "tests": [
+        "Check that a missing file returns {} and a valid file returns its parsed contents.",
+        "Check that malformed JSON and other I/O errors propagate."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+      "source_sha256": {
+        "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+      },
+      "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib6
+END CHUNK 5/10 d8a133cd96fb9e8f

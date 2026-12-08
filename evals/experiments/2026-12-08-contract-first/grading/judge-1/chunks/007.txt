@@ -1,0 +1,144 @@
+BEGIN CHUNK 7/10
+acle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c43720",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    const result = new Array(value.length);\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(result, key, {\n        value: cloneSettings(value[key]),\n        writable: true,\n        enumerable: true,\n        configurable: true,\n      });\n    }\n    return result;\n  }\n  if (value !== null && typeof value === 'object') {\n    const result = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(result, key, {\n        value: cloneSettings(value[key]),\n        writable: true,\n        enumerable: true,\n        configurable: true,\n      });\n    }\n    return result;\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Recursively copied arrays and plain objects while defining enumerable keys as own properties, including __proto__. Primitive leaves and functions retain their values and function identity. Tests were not run.",
+      "tests": [
+        "Clone nested objects and arrays, mutate the clone, and verify the input is unchanged.",
+        "Verify an own enumerable __proto__ key remains an own property with a recursively cloned value.",
+        "Verify sparse arrays remain arrays with their length and enumerable own keys preserved.",
+        "Verify null, undefined, primitive values, and function identity are preserved."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "6086125842e8cc24b7f1cc5d312185cd47fa60e9cb90f7304afbd0fb69edf411"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-yo3tg20l/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/node",
+        "--jitless",
+        "--max-old-space-size=64",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c59979",
+    "case_id": "shared-port",
+    "answer": {
+      "id": "shared-port",
+      "files": {
+        "ports/__init__.py": "from .parser import parse_port\n",
+        "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+        "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+        "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+      },
+      "response": "Added the range check in the shared parser, so both existing consumers keep their imports and receive the same validation.",
+      "tests": [
+        "Verify both consumers accept representative valid strings at ports 1 and 65535.",
+        "Verify both consumers raise ValueError for zero, negative values, values above 65535, and strings that int() cannot parse."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+      "source_sha256": {
+        "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+        "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+        "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+        "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+      },
+      "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-_5yzi_30/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/
+END CHUNK 7/10 792adc45be12aded
