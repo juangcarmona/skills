@@ -2,7 +2,7 @@
 
 This is the public index of evidence behind skill revisions. Behavioral scores belong to an exact skill version and bundle, evaluated cases/rubric, model/runtime, tool policy, and loading method. They are not a permanent property of a skill name. Preserve separate series when those conditions differ. See the [experiment recording convention](experiments/README.md).
 
-## Authorization scope clarification — unreleased
+## Authorization scope clarification — collection 0.2.1
 
 Design-architecture 0.1.3 clarifies that existing permission covers only the project, installation steps, and managed capabilities authorized; CLI installation or initialization alone does not grant provider integration scope. The change follows the [Skills.sh report review](../docs/reviews/skills-sh-2026-12-09.md). No model trial or new provider scan was performed: behavioral efficacy and the future external verdict remain unmeasured, and earlier 0.1.2 results are not inherited. Format, regression, corpus, and distribution checks validate tooling rather than this behavioral claim.
 

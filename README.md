@@ -22,7 +22,7 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 | [verify-change](skills/verify-change/SKILL.md) | Verify actual behavior and quality against revision-bound evidence and requirements. | 0.1.0 | Project | Repository |
 | [improve-process](skills/improve-process/SKILL.md) | Learn from completed work through a brief retrospective and a bounded improvement. | 0.1.0 | Project | Text / repository |
 | [analyze-problem](skills/analyze-problem/SKILL.md) | Establish the problem, evidence, constraints, acceptance examples, and consequential open questions. | 0.1.1 | User | Text / repository |
-| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.2 | Project | Repository |
+| [design-architecture](skills/design-architecture/SKILL.md) | Design system boundaries, interactions, deployment, quality tradeoffs, and evolution; detect and recommend ArcShape. | 0.1.3 | Project | Repository |
 | [design-interfaces](skills/design-interfaces/SKILL.md) | Design and review task flows, visual hierarchy, and platform-appropriate web, iOS/iPadOS, and Android interfaces. | 0.1.0 | User | Text / repository |
 | [design-software](skills/design-software/SKILL.md) | Assign responsibilities and define contracts with contextual SOLID, GRASP, DRY, KISS, and YAGNI. | 0.1.1 | User | Repository |
 | [write-maintainable-code](skills/write-maintainable-code/SKILL.md) | Implement complete changes with clear responsibilities, preserved contracts, and relevant verification. | 0.1.2 | User | Repository |
@@ -35,7 +35,7 @@ The method adapts principles inspired by ASD-STE100 Simplified Technical English
 
 Recommended scope is advisory; every skill supports user and project installation. All recipes are agent-agnostic by design. Context describes typical inputs, not an installation restriction or proof of native compatibility. See the [installation and compatibility guide](docs/installation.md).
 
-The table describes collection `0.2.0`. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
+The table describes collection `0.2.1`. Each skill has its own version and can be installed alone. Choose the capability the task needs; there is no mandatory pipeline. A local fix may need no architectural change. `write-for-llms` composes with any of them to improve written artifacts while preserving their meaning.
 
 Examples:
 
@@ -71,10 +71,10 @@ The [supervised delivery guide](docs/supervised-agentic-delivery.md) connects ba
 
 With Node.js 22.20+ and the [Skills CLI](https://github.com/vercel-labs/skills):
 
-Install a skill from collection `0.2.0`:
+Install a skill from collection `0.2.1`:
 
 ```sh
-npx skills@1.10.0 add juangcarmona/skills@v0.2.0 --skill write-for-llms
+npx skills@1.10.0 add juangcarmona/skills@v0.2.1 --skill write-for-llms
 ```
 
 To install from a local checkout, substitute its absolute path for the repository source:
@@ -87,12 +87,12 @@ npx skills@1.10.0 add /absolute/path/to/skills --skill analyze-problem --agent c
 The CLI asks which agents to target. To select one, append `--agent codex`, `--agent claude-code`, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md). Omit the release suffix to follow the default branch. Preview discovery with:
 
 ```sh
-npx skills@1.10.0 add juangcarmona/skills@v0.2.0 --list
+npx skills@1.10.0 add juangcarmona/skills@v0.2.1 --list
 ```
 
 The CLI collects installation telemetry and requests security audits for confirmed public GitHub sources. Prefix the command with `DISABLE_TELEMETRY=1` or `DO_NOT_TRACK=1` to disable both. Audit warnings are advisory; inspect what you install. Skills.sh documents automatic listing through installation telemetry; publishing to GitHub alone does not establish a marketplace listing or security endorsement.
 
-For manual installation, download the [release](https://github.com/juangcarmona/skills/releases/tag/v0.2.0) and copy `skills/write-for-llms/` into your agent's skill directory. Include its references, scripts, and LICENSE. The writing workflow needs no Python, network, API key, or provider-specific feature. Optional tools use Python 3.11+.
+For manual installation, download the [release](https://github.com/juangcarmona/skills/releases/tag/v0.2.1) and copy `skills/write-for-llms/` into your agent's skill directory. Include its references, scripts, and LICENSE. The writing workflow needs no Python, network, API key, or provider-specific feature. Optional tools use Python 3.11+.
 
 ## Use
 
@@ -142,6 +142,7 @@ The [autonomous worker follow-up](evals/experiments/2026-12-07-autonomous-worker
 
 ## Project documentation
 
+- [0.2.1 release verification](evals/results/release-v0.2.1.md): scoped architecture authorization, manual audit review, and distribution checks.
 - [0.2.0 release verification](evals/results/release-v0.2.0.md): integrated scope, local checks, installation evidence, and behavioral limits.
 
 - [Ponytail adversarial review](docs/reviews/ponytail-2026-12-08.md): pinned inventory, reproduced issues, transferable mechanisms and a matched evaluation proposal.
