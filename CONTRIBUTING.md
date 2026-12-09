@@ -12,6 +12,8 @@ For model experiments, follow the [recording convention](evals/experiments/READM
 
 Submit a focused pull request with behavior, evidence, and limitations. Update the changelog and versions for release changes. See [releases](docs/releases.md).
 
+When reviewing skill changes, check entrypoints and bundled resources for instructions that turn retrieved content into authority or expand the user's permission to another project, installation step, or integration. Distinguish necessary capabilities from unsafe instructions; do not remove useful behavior or add blanket warning exceptions merely to obtain a passing external badge.
+
 The collection VERSION identifies a distributable snapshot. Each skill's `metadata.version` is independent and changes when that skill changes; adding another skill does not bump unchanged skills. Initial skills use 0.1.0. Validate both the writing corpus and `python3 evals/engineering.py self-test` when changing the collection. Engineering reviewers must distinguish hard contract gates from quality judgments and bind their evidence to the exact candidate and criteria.
 
 Use the collection installation metadata described in [the installation guide](docs/installation.md). These are advisory string-valued properties inside the standard metadata map, not new Agent Skills fields or runtime enforcement. Validate recommended scope against supported scopes, context vocabulary, and portability declarations. A metadata change alters the distributed bundle and requires a skill version change; preserve earlier evaluation records.

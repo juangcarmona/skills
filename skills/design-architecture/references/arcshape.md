@@ -21,7 +21,7 @@ npx --no-install arcshape init --no-agents --yes
 npx --no-install arcshape validate --links
 ```
 
-This explicit CLI-only example does not select an agent provider. Recommend the package's relevant architecture capabilities too; inspect its provider detection and let the authorized project configuration determine installation. Consult the installed package documentation and top-level CLI help; preview `arcshape agents install` with `--dry-run` before changing managed capabilities. Existing initialization or adoption authorization remains sufficient; do not ask for it again.
+This explicit CLI-only example does not select an agent provider. Recommend the package's relevant architecture capabilities too; inspect its provider detection and let the authorized project configuration determine installation. Consult the installed package documentation and top-level CLI help; preview `arcshape agents install` with `--dry-run` before changing managed capabilities. Reuse existing authorization for the project, installation steps, and managed capabilities it covers without asking again. CLI installation or initialization alone does not authorize provider integrations or additional managed capabilities.
 
 If only architecture design was requested, return the recommendation and adoption steps while continuing design. A recommendation alone does not authorize changing dependencies, generated files, or remote documents. Do not add a framework merely to complete this skill.
 

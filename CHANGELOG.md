@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Clarify ArcShape adoption authorization in design-architecture 0.1.3: reuse permission for the steps and managed capabilities it covers; CLI installation or initialization alone does not authorize provider integrations. Behavioral efficacy and the resulting external scanner verdict remain unmeasured.
+- Retain the Skills.sh review of all eighteen skills and add source-level security review guidance plus a manual pre-release audit check. Keep scanner integration outside CI for now.
+
 ## 0.2.0 — 2026-12-09
 
 - Add independently installable design-interfaces 0.1.0 with task-grounded visual and interaction design, conditional web/iOS/Android guidance, and evidence-aware verification. Retain dated research and eight authored evaluation cases; behavioral efficacy and native runtime qualification remain unmeasured.

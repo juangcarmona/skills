@@ -18,6 +18,8 @@ The packager writes `dist/skills-v0.2.0.tar.gz` and `dist/SHA256SUMS`. The archi
 
 Check discovery and installation in a temporary project using the pinned Skills CLI. Install every skill in the collection with `--skill '*' --agent codex --copy --yes` and compare every installed folder with the source, including license and references. Also check that an individual skill installs with its own complete resources. Telemetry-disabled tests do not establish marketplace indexing or audit status.
 
+Before each release, manually review the public Skills.sh audit results for every included skill. Record the observation date, provider timestamps, findings, unavailable results, and decisions on unresolved findings; use the [2026-12-09 review](reviews/skills-sh-2026-12-09.md) as an example. Check relevant findings against the candidate's entrypoint and resources. A missing or older result does not validate the candidate, and a cached public badge does not identify the analyzed release revision. This is a review step, not an automated CI gate or a requirement to eliminate justified capability warnings.
+
 Merge the checked commit through the repository's controls. Verify the GitHub full name `juangcarmona/skills`, numeric repository ID `1480468681`, remote URL, and release target immediately before remote writes. Create the new immutable release tag on the verified commit, then publish a GitHub Release with the changelog and the two generated assets. Do not silently move a published tag.
 
 After publication, verify the release target and asset checksums, then test:
