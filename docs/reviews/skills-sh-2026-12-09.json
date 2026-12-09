@@ -1,0 +1,690 @@
+{
+  "observed_at": "2026-12-09T05:46:06.491565+00:00",
+  "api_rechecked_at": "2026-12-09T05:49:02.182849+00:00",
+  "source": "juangcarmona/skills",
+  "inspected_source_commit": "ce55a1b51f047705e2c2c50b0bc8ca7a534be741",
+  "audit_revision_binding": "not established",
+  "new_provider_scans_executed": false,
+  "skills": [
+    {
+      "skill": "analyze-problem",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/analyze-problem",
+      "listing_sha256": "7273352be7f6be54dae156e287dffbe1e8cb78f047bf6ac17103e9462e0b68c1",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/analyze-problem",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:22.538Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/analyze-problem/security/agent-trust-hub",
+          "report_sha256": "ced9ad451810e6cc3b5e5d1354d7e0a15ce33c38d5911c84296778e423ebe51e"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:23.536Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/analyze-problem/security/socket",
+          "report_sha256": "2dd5b68de0e5e3d073ff2ef4e257670a26ad935f237d96cb42c41245ed4d1f42"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:54.495873+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/analyze-problem/security/snyk",
+          "report_sha256": "4f95d7437ea12b7c70ffb592323dcbb7bc870d29f774df78b206d71a69dc0022"
+        }
+      ]
+    },
+    {
+      "skill": "assess-readiness",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/assess-readiness",
+      "listing_sha256": "c5f54df9aa6a2bf27e4944a457949a3a59584d1e49a1d74f9402d9a7e6e2fb3c",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/assess-readiness",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:42:25.972Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/assess-readiness/security/agent-trust-hub",
+          "report_sha256": "45f253e9dd21676c60765883c92f1ae4764f9319c3dd32e03b4f990e438c12f4"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.825Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/assess-readiness/security/socket",
+          "report_sha256": "0239d832adf453f85d049277cca83299ef28ac462b111eec484327605af2c0c6"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:40:00.700072+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/assess-readiness/security/snyk",
+          "report_sha256": "8d23a56b57eb7e9d0a294eacf7887e014cfc104006dc8bee73afd5963b295bf5"
+        }
+      ]
+    },
+    {
+      "skill": "create-pr",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/create-pr",
+      "listing_sha256": "ff2ed4f1b91014999fc0581f0ff036c5fa286d13b5767c50914fb9aea3981eff",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/create-pr",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:25.627Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/create-pr/security/agent-trust-hub",
+          "report_sha256": "c1f7e05d96f3a875cfaed79d905b0dc5d6e7f4b08e79ce75552f142d12c82ca1"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.754Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/create-pr/security/socket",
+          "report_sha256": "37496eac353796d1bb59e794caebf1aad338cef81d0dbc2c051453ea2927ea7c"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:56.627305+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/create-pr/security/snyk",
+          "report_sha256": "6d739a30fe777813dccdc492d6b582c46ce7ce4937f97aa9f002a99de8739f70"
+        }
+      ]
+    },
+    {
+      "skill": "design-architecture",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/design-architecture",
+      "listing_sha256": "c34ea127ceb50f03d034b08bc6c34aafa6ab0e4f2068c2745280206a75867119",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/design-architecture",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:25.970Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-architecture/security/agent-trust-hub",
+          "report_sha256": "0d981d0d271dbe2cd0569ae0615ec48d7c2dd354bbaf54c021dd8c9a97e9ac39"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.190Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-architecture/security/socket",
+          "report_sha256": "dfd562575bee1b74c725e3b6020fc8dbcd5209a334a5d8f914d522f2fd863557"
+        },
+        {
+          "provider": "snyk",
+          "status": "fail",
+          "audited_at": "2026-12-09T05:39:56.748415+00:00",
+          "risk_level": "CRITICAL",
+          "issue_codes": [
+            "E004",
+            "W013"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-architecture/security/snyk",
+          "report_sha256": "6a2d20cb70228893e7aff427d3d9a6f8c2a7af664815a50495a334bcf176e6f7"
+        }
+      ]
+    },
+    {
+      "skill": "design-interfaces",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/design-interfaces",
+      "listing_sha256": "d183440e4a10ecf9ce136045047c3c1f8a53c0b9a345ba0acc93538bfab52ec8",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/design-interfaces",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:33.231Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-interfaces/security/agent-trust-hub",
+          "report_sha256": "35354a7a6a66b9398cdb81a4c1f347edbf38166e7a82b6c69a04098eab1ba7a1"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:23.777Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-interfaces/security/socket",
+          "report_sha256": "3fec1eb8161625d6d3b6de610b85e103e3db20e56d372ee0d66d377c17bb4133"
+        },
+        {
+          "provider": "snyk",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:39:54.954578+00:00",
+          "risk_level": "LOW",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-interfaces/security/snyk",
+          "report_sha256": "4d283af0fe4e137ee553b69d72ca0715c37cd0719dfe5cc46a9060542cc59a24"
+        }
+      ]
+    },
+    {
+      "skill": "design-software",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/design-software",
+      "listing_sha256": "9744f148fdd8b5af45340dd158785848f4204f6f93981d7e340fda17f02d10c2",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/design-software",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:47.441Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-software/security/agent-trust-hub",
+          "report_sha256": "3b81e6ee0caca9345f3546471b67eed92e720f787db8fb8bc89639f890a07638"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:26.657Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-software/security/socket",
+          "report_sha256": "27000957ddd7f5826b2dc9d597979dc7e7a656f492f9a7ed8602e612ea98d15b"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:40:00.597645+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/design-software/security/snyk",
+          "report_sha256": "56fbb6ee80cef77580952bb766280a34551ba23796569c7722afb969148e404d"
+        }
+      ]
+    },
+    {
+      "skill": "improve-process",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/improve-process",
+      "listing_sha256": "052590a2c9b05cdc2ab0f1e554477fc7076c9fa7f00cbcef677b3382f8b9163c",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/improve-process",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:13.616Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/improve-process/security/agent-trust-hub",
+          "report_sha256": "176d63b5dc7ef344804289e4a1f395cd8b7f7b2d22decf5e0b09c4de96bbd8b1"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.766Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/improve-process/security/socket",
+          "report_sha256": "3d47e1ee119ac50766c70739cc3cb31da7916c79ae5d57b3b667907ac414a136"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:59.397584+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011",
+            "W013"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/improve-process/security/snyk",
+          "report_sha256": "c5ea44b72d7bb5dddadf7dfda06298022b4ed4b5537cca352cb06bb76654b312"
+        }
+      ]
+    },
+    {
+      "skill": "manage-product",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/manage-product",
+      "listing_sha256": "2e735eeefd377be1d6dfaf29d7b4c6f69ff0180772ce838e4dde8ed08fa0ab5a",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/manage-product",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:06.951Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/manage-product/security/agent-trust-hub",
+          "report_sha256": "5bc9108762ae4cc41c805e7ab84603c79d468d67ac9f545019e588481cc6bb84"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.030Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/manage-product/security/socket",
+          "report_sha256": "ce03fad176db7050ebdadac3aae8967e68ea61c49e78ea7389b7c0cf336f6132"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:56.550925+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011",
+            "W013"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/manage-product/security/snyk",
+          "report_sha256": "14268fd1abbffe8497056bf29092e9b06a9dae53a253094d5a189197c2bdc2df"
+        }
+      ]
+    },
+    {
+      "skill": "plan-quality",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/plan-quality",
+      "listing_sha256": "1c9c459205c8031ce15d89b0be50ab0b68d239f7e4fb673ecc2978daac7e6883",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/plan-quality",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:12.531Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/plan-quality/security/agent-trust-hub",
+          "report_sha256": "0b08d808c6e261867b407c8f92735f54583ff3b924459a864e0d5b77585aa8f0"
+        },
+        {
+          "provider": "socket",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/plan-quality/security/socket",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "provider": "snyk",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:39:55.511606+00:00",
+          "risk_level": "LOW",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/plan-quality/security/snyk",
+          "report_sha256": "9d5adc0e01c5e74a6e82fcb517796e3b2a29d0abb0d65f54229524b01d82b142"
+        }
+      ]
+    },
+    {
+      "skill": "prepare-repo-for-ai",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/prepare-repo-for-ai",
+      "listing_sha256": "023c63214b4cd523fd027752b1fcdd771f2907522c689fab6d373a3c427fc59e",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/prepare-repo-for-ai",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:22.615Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/prepare-repo-for-ai/security/agent-trust-hub",
+          "report_sha256": "93b8a4130c98ccc1d6ba1b943e577b1180924b99e401b1041c3a754490226ecc"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:25.011Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/prepare-repo-for-ai/security/socket",
+          "report_sha256": "f48a1dc590b509f36b50bba3f4d3beefc3758fda7a0ec1ead3a56be4febb8155"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:40:04.344812+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011",
+            "W013"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/prepare-repo-for-ai/security/snyk",
+          "report_sha256": "99144c6ba9eb219ed70d38dd2ae6a819d21762f61f234b1326a62a3a47735d38"
+        }
+      ]
+    },
+    {
+      "skill": "propose-code-security-guardrails",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/propose-code-security-guardrails",
+      "listing_sha256": "19f3ae75b0bcc3f077fc6bbd7209f35044b7b399c45d7777f9ab07e90a90fba6",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/propose-code-security-guardrails",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:25.099Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/propose-code-security-guardrails/security/agent-trust-hub",
+          "report_sha256": "3f0210ac3ca98502c58c272bef3c6ba870c203616bc578e2278f1d44b04f77b4"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.888Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/propose-code-security-guardrails/security/socket",
+          "report_sha256": "106f73b5aae2ec529f43ca09cf7a185c57ccede925fd9924e6ab06d2a51bd4fa"
+        },
+        {
+          "provider": "snyk",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:00.038223+00:00",
+          "risk_level": "LOW",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/propose-code-security-guardrails/security/snyk",
+          "report_sha256": "43c18126e9707f8fe3430fa6d6184ddc7e5ed9a7e27376d696c25b7d50efdc3a"
+        }
+      ]
+    },
+    {
+      "skill": "refine-backlog",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/refine-backlog",
+      "listing_sha256": "ff237c12dc5e24689694031f017ee0413aeec9b8005fe4cde2f2661b6e94101d",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/refine-backlog",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/refine-backlog/security/agent-trust-hub",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:23.960Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/refine-backlog/security/socket",
+          "report_sha256": "585fc62a1a4776578b184f7beef1bb75576367732bd2bad15bc1566ba395c129"
+        },
+        {
+          "provider": "snyk",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/refine-backlog/security/snyk",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "skill": "review-code-security",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/review-code-security",
+      "listing_sha256": "e9a2704568a3d902045ac3dd8491c1905915d07a200c38eb2b96884bebec2d38",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/review-code-security",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:00.033Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-code-security/security/agent-trust-hub",
+          "report_sha256": "95fd7df231fee152af71115a7c75b92e8aef4f239302cefa478150ddddd1742e"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.832Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-code-security/security/socket",
+          "report_sha256": "5781aa2db1641e3b80b02e399047332e8293c39b7dede42b30f0314a3a861d71"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:58.556374+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-code-security/security/snyk",
+          "report_sha256": "18098dc725a67f21875b7adfa18f58b1de67ed001fdd7f061abefd657e3a80d9"
+        }
+      ]
+    },
+    {
+      "skill": "review-pr",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/review-pr",
+      "listing_sha256": "8f2451bdd9b0793df5b2c38ad1e4b9c454e582d808ce7d88031b9bcaaca1f2ab",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/review-pr",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:13.091Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-pr/security/agent-trust-hub",
+          "report_sha256": "c24e971927731291c66a0140d30de298fe9deed5cfb783ba966197ae9ed907d9"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.093Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-pr/security/socket",
+          "report_sha256": "b3b810e065ce7d809fa23f7b7b3431ab14613be01b52edb4073f506d704797fc"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:55.314682+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/review-pr/security/snyk",
+          "report_sha256": "df6b1076ac6e7fa810f6fa6e02a6c7a2a1f1ed3f5820910fb3b4e844b869ce05"
+        }
+      ]
+    },
+    {
+      "skill": "verify-change",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/verify-change",
+      "listing_sha256": "495b932c0df9957241fba59402f8635b4a601872bb848f2c0aa922838123a700",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/verify-change",
+      "audit_api_http_status": null,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/verify-change/security/agent-trust-hub",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "provider": "socket",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/verify-change/security/socket",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        },
+        {
+          "provider": "snyk",
+          "status": "unavailable",
+          "audited_at": null,
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/verify-change/security/snyk",
+          "report_sha256": null,
+          "fetch_error": "HTTP Error 404: Not Found"
+        }
+      ]
+    },
+    {
+      "skill": "write-for-llms",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/write-for-llms",
+      "listing_sha256": "bcb7f75b718b48aaed7386cc5fb593196ddebb755e27c212477e787247a0cb48",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/write-for-llms",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-02T09:12:44.995Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-for-llms/security/agent-trust-hub",
+          "report_sha256": "9df99a5e056d12ac96ae29280b8207a1f2818b17cd2fe65e984c2f1ea1567bd6"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.651Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-for-llms/security/socket",
+          "report_sha256": "0741a97212cc52c7ca8abe0166cf5fb735ece67752d2d628eee9f2fe91ddeb5c"
+        },
+        {
+          "provider": "snyk",
+          "status": "pass",
+          "audited_at": "2026-12-02T09:12:32.296986+00:00",
+          "risk_level": "LOW",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-for-llms/security/snyk",
+          "report_sha256": "d7a181287d58983a7f6938b0682a24ff37c9bc4cee9c011f390ec74660dec50c"
+        }
+      ]
+    },
+    {
+      "skill": "write-like-human",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/write-like-human",
+      "listing_sha256": "284d533c391855b2a87cfcab16d707094141a21b294a194fe5a3dc5aa2a69032",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/write-like-human",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:25.336Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-like-human/security/agent-trust-hub",
+          "report_sha256": "e89db5848671944533e813acae439a6c8d6d54e3fc2d468426597d78b3096b50"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.709Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-like-human/security/socket",
+          "report_sha256": "256bee1f59f37902f20a2138d2e5f0b4335a56b5d201612c7e74c2fcc6d22317"
+        },
+        {
+          "provider": "snyk",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:39:58.306926+00:00",
+          "risk_level": "LOW",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-like-human/security/snyk",
+          "report_sha256": "3b4cebfabc454e57358876b1cbbc5c9d3b36fabb07ae0628c2cf2516e184c681"
+        }
+      ]
+    },
+    {
+      "skill": "write-maintainable-code",
+      "listing_url": "https://www.skills.sh/juangcarmona/skills/write-maintainable-code",
+      "listing_sha256": "7d97c23491157c84ae47330aabe01d3ce377b531125a79f9e929936251d10927",
+      "audit_api_url": "https://www.skills.sh/api/v1/skills/audit/juangcarmona%2Fskills/write-maintainable-code",
+      "audit_api_http_status": 200,
+      "providers": [
+        {
+          "provider": "agent-trust-hub",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:19.075Z",
+          "risk_level": "SAFE",
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-maintainable-code/security/agent-trust-hub",
+          "report_sha256": "5f8ed90de4b94857f2a3eba09a25af35f7bb42dcbc44fd988808d4958cfbfdaa"
+        },
+        {
+          "provider": "socket",
+          "status": "pass",
+          "audited_at": "2026-12-09T05:40:24.619Z",
+          "risk_level": null,
+          "issue_codes": [],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-maintainable-code/security/socket",
+          "report_sha256": "93f05c55f7a7303a73fb6a58bbfb35451e25c010cfbb549ca4d0931cba9e7f49"
+        },
+        {
+          "provider": "snyk",
+          "status": "warn",
+          "audited_at": "2026-12-09T05:39:56.888631+00:00",
+          "risk_level": "MEDIUM",
+          "issue_codes": [
+            "W011"
+          ],
+          "report_url": "https://www.skills.sh/juangcarmona/skills/write-maintainable-code/security/snyk",
+          "report_sha256": "2342127d288f417881dd4972e34c4fe72322b725db9989cbe1ed5f7333b3241b"
+        }
+      ]
+    }
+  ]
+}
