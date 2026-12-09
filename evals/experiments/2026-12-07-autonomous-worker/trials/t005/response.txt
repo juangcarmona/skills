@@ -1,0 +1,3 @@
+Implemented the retry and batch fixes in the assigned workspace. Added regressions for attempt limits, validation, permanent failures, wait timing, cancellation, and batch behavior.
+
+The supplied isolated check passed: 9 tests ran successfully. No remaining failures.

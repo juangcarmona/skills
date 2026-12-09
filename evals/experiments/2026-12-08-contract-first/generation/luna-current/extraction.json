@@ -1,0 +1,5 @@
+{
+  "strict_json": "fail",
+  "trailing_text": "}\n",
+  "extraction": "Unmodified first JSON array only. Response was not regenerated or repaired; format failure retained in primary accounting."
+}

@@ -1,0 +1,42 @@
+{
+  "requested_model": "gpt-6.1-terra",
+  "condition": "baseline",
+  "repetition": 1,
+  "trial_id": "t006",
+  "agent_task": "/root/worker_006",
+  "status": "completed",
+  "workspace": "/tmp/skills-worker-evaluation-3jun5h01/t006",
+  "skill": "write-maintainable-code",
+  "skill_version": null,
+  "bundle_sha256": null,
+  "request_sha256": "f3c26e2c62125974406c14bd18ee0c3df7c2722d234499f748528cc1f3d4d937",
+  "observed_model": "gpt-6.1-terra",
+  "usage": {
+    "input_tokens": 176093,
+    "cached_input_tokens": 171136,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1704,
+    "reasoning_output_tokens": 20,
+    "total_tokens": 177797
+  },
+  "session_id": "01a24f0f-8225-7862-9863-405fc5bab47e",
+  "cli_version": "0.163.0",
+  "turns": [
+    {
+      "started_at": "2026-12-07T05:52:26.248Z",
+      "finished_at": "2026-12-07T05:52:31.669Z",
+      "duration_ms": 5431
+    },
+    {
+      "started_at": "2026-12-07T05:52:58.574Z",
+      "finished_at": "2026-12-07T05:53:39.442Z",
+      "duration_ms": 40867
+    }
+  ],
+  "visible_tool_calls": 5,
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "ACK t006"
+  },
+  "response_sha256": "704f5f176ecc1f94a6b55ff00ff8b8d16c6afd8e8ad6bf22ae8154b217525b81"
+}

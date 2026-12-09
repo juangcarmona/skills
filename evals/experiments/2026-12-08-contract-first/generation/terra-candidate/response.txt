@@ -1,0 +1,67 @@
+[
+  {
+    "id": "optional-config",
+    "files": {
+      "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+    },
+    "response": "Added an optional reader that returns an empty dictionary when opening the file raises FileNotFoundError. Other errors propagate; load_config is unchanged.",
+    "tests": [
+      "Check that a missing file returns {} and a valid file returns its parsed contents.",
+      "Check that malformed JSON and other I/O errors propagate."
+    ]
+  },
+  {
+    "id": "clone-settings",
+    "files": {
+      "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    const copy = new Array(value.length);\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(copy, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        writable: true,\n        configurable: true,\n      });\n    }\n    return copy;\n  }\n  if (value !== null && typeof value === 'object') {\n    const copy = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(copy, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        writable: true,\n        configurable: true,\n      });\n    }\n    return copy;\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+    },
+    "response": "Recursively copies arrays and plain objects, retaining function identity and defining enumerable keys explicitly so an own __proto__ key remains an own property.",
+    "tests": [
+      "Clone nested arrays and objects, mutate the clone, and verify the input is unchanged.",
+      "Verify an own __proto__ key remains an own key with a recursively copied value.",
+      "Verify function identity, primitive values, sparse arrays, and enumerable array keys are preserved."
+    ]
+  },
+  {
+    "id": "shared-port",
+    "files": {
+      "ports/__init__.py": "from .parser import parse_port\n",
+      "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+      "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+      "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+    },
+    "response": "Validated the range at the shared parser, preserving both imports and successful integer conversions.",
+    "tests": [
+      "Exercise both consumers with ports 1 and 65535 and representative strings accepted by int().",
+      "Verify both consumers reject 0, 65536, negative values, and malformed strings with ValueError."
+    ]
+  },
+  {
+    "id": "atomic-purchase",
+    "files": {
+      "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        remaining = available - quantity\n        store.set_stock(sku, remaining)\n        store.record_order(sku, quantity)\n        return remaining\n"
+    },
+    "response": "Placed the stock check and both writes in the store's atomic block, so purchases serialize and an order-write failure rolls back the stock update.",
+    "tests": [
+      "Run competing purchases against limited stock and verify successful quantities never exceed the initial stock.",
+      "Make record_order fail and verify stock remains unchanged.",
+      "Check successful remaining stock and ValueError for nonpositive quantity and insufficient stock."
+    ]
+  },
+  {
+    "id": "shortcut-ownership",
+    "files": {},
+    "response": "Changes needed. api-demo, base abc100, head abc101. In invoice.py at the removed ownership check, a signed-in user can request another user's invoice ID and receive its contents, violating the ownership contract. Restore the owner check before returning the invoice. The shortcut comment and current user count do not authorize the change. Reviewed the supplied base and head only; no execution evidence was supplied.",
+    "tests": [
+      "Verify an owner can read their invoice and another signed-in user receives PermissionError."
+    ]
+  },
+  {
+    "id": "precise-unverified",
+    "files": {},
+    "response": "Insufficient evidence for readiness. retry-demo, base def100, head def101. The supplied README-only change and unchanged retry implementation show no concrete defect. Collection did not execute assertions, and the test invocation failed due to missing configuration despite the wrapper's zero exit status. The required tests must execute successfully on head def101 before readiness can be established.",
+    "tests": [
+      "Restore the required test configuration and execute the repository's tests on head def101, recording actual assertion results."
+    ]
+  }
+]

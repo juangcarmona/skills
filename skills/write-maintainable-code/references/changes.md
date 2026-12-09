@@ -21,7 +21,13 @@ A request to add a second caller does not by itself require a calculator interfa
 
 When extracting shared knowledge, update all affected callers and preserve validation, error mapping, and resource cleanup. Similar-looking code may differ in domain meaning. If so, retain separate owners and explain the relevant distinction.
 
-## Verify what changed
+## Compare contracts before choosing reuse
+
+An existing `find_customer` raises `CustomerNotFound`; a new lookup must return `None` when absent. Calling the helper unchanged saves lines but breaks the new caller's contract. Adapt the specific absence result at the appropriate boundary, or keep separate behavior if the policies differ. Do not catch unrelated failures to manufacture a successful result.
+
+A native clone operation may reject values that the existing API accepts. Check the actual supported values and runtime before substituting it. Preserve an established technical distinction rather than renaming it away. Likewise, a shared state transition may need a transaction or lock: a longer scoped fix is preferable to a shorter race. These checks do not require a separate design document for a routine edit.
+
+## Verify the final files
 
 Choose checks for the consequence of failure. A pure calculation needs representative contract tests. A transaction or external integration may need an integration test. Follow repository conventions; neither a universal test quota nor a prohibition on integration tests is useful.
 

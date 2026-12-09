@@ -1,0 +1,7 @@
+{
+  "reason": "Keep upstream Markdown bytes unchanged as .md.txt evidence; repository prose rules still apply to every authored Markdown document. Original frozen names are mapped without changing their hashes.",
+  "paths": {
+    "bundles/ponytail/ponytail/SKILL.md": "bundles/ponytail/ponytail/SKILL.md.txt",
+    "bundles/ponytail/ponytail-review/SKILL.md": "bundles/ponytail/ponytail-review/SKILL.md.txt"
+  }
+}

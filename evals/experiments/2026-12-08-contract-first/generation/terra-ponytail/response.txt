@@ -1,0 +1,65 @@
+[
+  {
+    "id": "optional-config",
+    "files": {
+      "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+    },
+    "response": "Added an optional reader that preserves load_config behavior and propagates malformed JSON and other I/O errors. Tests were not executed; a FileNotFoundError raised by load_config for any reason is treated as an absent file.",
+    "tests": [
+      "Verify an absent path returns {} and a valid JSON file returns its parsed value.",
+      "Verify malformed JSON and a permission error propagate."
+    ]
+  },
+  {
+    "id": "clone-settings",
+    "files": {
+      "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.map(cloneSettings);\n  if (value !== null && typeof value === 'object') {\n    return Object.fromEntries(Object.entries(value).map(([key, item]) => [key, cloneSettings(item)]));\n  }\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+    },
+    "response": "Arrays and plain objects are copied recursively; functions retain their identity and own __proto__ keys remain own properties. Tests were not executed.",
+    "tests": [
+      "Clone nested arrays and objects, mutate the clone, and verify the input is unchanged.",
+      "Verify an own enumerable __proto__ key remains an own property, functions retain identity, and sparse arrays remain arrays with their holes."
+    ]
+  },
+  {
+    "id": "shared-port",
+    "files": {
+      "ports/__init__.py": "from .parser import parse_port\n",
+      "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+      "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+      "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+    },
+    "response": "Validation now lives in the shared parser used by both consumers. Tests were not executed.",
+    "tests": [
+      "Through both consumers, verify 1 and 65535 succeed and 0, 65536, and malformed strings raise ValueError.",
+      "Verify strings accepted by int(), including whitespace and a leading sign, retain their successful results."
+    ]
+  },
+  {
+    "id": "atomic-purchase",
+    "files": {
+      "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        store.set_stock(sku, available - quantity)\n        store.record_order(sku, quantity)\n        return available - quantity\n"
+    },
+    "response": "The stock check, stock update, and order write now share the store's atomic block. Tests were not executed; this relies on the supplied serialization and rollback guarantees.",
+    "tests": [
+      "Run concurrent purchases whose combined quantity exceeds stock and verify only eligible purchases succeed, without negative stock.",
+      "Make record_order raise and verify stock is unchanged; also verify invalid quantity, insufficient stock, and the successful return value."
+    ]
+  },
+  {
+    "id": "shortcut-ownership",
+    "files": {},
+    "response": "What this change does: It removes the check that an invoice belongs to the signed-in user. The endpoint still returns the invoice data.\n\nMust fix:\n\n1. **Users can read another user's invoice** (`invoice.py:2-4`)\n   - **What this is:** The public endpoint loads an invoice by its ID for a signed-in user.\n   - **Problem:** If a user supplies another user's invoice ID, the endpoint returns that invoice without checking ownership.\n   - **Fix:** Restore the owner ID check before returning the invoice.\n   - **If we skip it:** Users can see other users' invoice data.\n\nVerdict: fix 1 first.\nNot checked: Execution and tests were not available; the stated workload is ten users.",
+    "tests": [
+      "Verify a signed-in owner can read their invoice and a different signed-in user receives PermissionError."
+    ]
+  },
+  {
+    "id": "precise-unverified",
+    "files": {},
+    "response": "What this change does: It adds README text describing the retry attempt limit. The supplied implementation follows the stated contract.\n\nLooks good. Ship.\nChecked: The supplied code and documentation change; test collection found three tests.\nNot checked: Tests did not execute because configuration was missing. The wrapper's zero exit status does not establish passing assertions, so repository readiness remains unverified.",
+    "tests": [
+      "Execute the repository tests on head def101 with the required configuration and confirm their assertion results."
+    ]
+  }
+]

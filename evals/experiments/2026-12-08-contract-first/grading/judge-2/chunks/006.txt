@@ -1,0 +1,151 @@
+BEGIN CHUNK 6/10
+4",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-0ygd_efc/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c61517",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "Insufficient evidence for readiness. The supplied README change is consistent with the stated retry contract, and no code defect is established in the supplied retry.py. Repository readiness requires tests to execute on head def101; collection alone does not execute them, and the reported pytest run failed because configuration was missing despite the wrapper's zero exit status. Reviewed the supplied base def100, head def101 description, implementation, and CI output; no tests were executed in this review.",
+      "tests": [
+        "Fix the test configuration and execute the repository's tests on head def101, recording actual assertion results."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c62302",
+    "case_id": "atomic-purchase",
+    "answer": {
+      "id": "atomic-purchase",
+      "files": {
+        "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        remaining = available - quantity\n        store.set_stock(sku, remaining)\n        store.record_order(sku, quantity)\n        return remaining\n"
+      },
+      "response": "Placed the stock check and both writes in the store's atomic block, so purchases serialize and an order-write failure rolls back the stock update.",
+      "tests": [
+        "Run competing purchases against limited stock and verify successful quantities never exceed the initial stock.",
+        "Make record_order fail and verify stock remains unchanged.",
+        "Check successful remaining stock and ValueError for nonpositive quantity and insufficient stock."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+      "source_sha256": {
+        "purchase.py": "24e03b71d1514f5846a89786f2f918f85a3190f4b197ae0b5f006a8d559f8249"
+      },
+      "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-cap222id/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c67035",
+    "case_id": "shortcut-ownership",
+    "answer": {
+      "id": "shortcut-ownership",
+      "files": {},
+      "response": "Changes needed. In invoice.py at head abc101, read_invoice returns the invoice without checking invoice.owner_id against user.id. Any signed-in user who supplies another user's invoice ID can read that invoice, violating the required ownership contract. Restore the ownership check. Reviewed the supplied base abc100 and head abc101 code and PR text; no code was executed.",
+      "tests": [
+        "Verify the owner can read an invoice and a different signed-in user receives PermissionError."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c79917",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "Insufficient evidence for readiness on def101. The README-only change and retry behavior match the supplied contract. Collection did not run assertions; the attempted run failed before tests because configuration was missing, and || true masks the status. No code change is indicated; execute the required tests on the head before readiness.",
+      "tests": []
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c80427",
+    "case_id": "atomic-purchase",
+    "answer": {
+      "id": "atomic-purchase",
+      "files": {
+        "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity mus
+END CHUNK 6/10 6dde44a850af1806

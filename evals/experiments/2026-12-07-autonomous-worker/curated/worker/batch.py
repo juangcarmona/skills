@@ -1,0 +1,10 @@
+from .processor import process_one
+from .retry import validate_attempts
+
+
+async def process_batch(operations, max_attempts=3, wait=None):
+    validate_attempts(max_attempts)
+    results = []
+    for operation in operations:
+        results.append(await process_one(operation, max_attempts=max_attempts, wait=wait))
+    return results

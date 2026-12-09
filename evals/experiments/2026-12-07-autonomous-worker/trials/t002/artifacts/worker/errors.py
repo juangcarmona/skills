@@ -1,0 +1,2 @@
+class TransientFailure(Exception):
+    pass

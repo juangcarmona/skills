@@ -1,0 +1,10 @@
+BEGIN CHUNK 14/14
+: "test_empty_batch (test_public.PublicTests.test_empty_batch) ... ok\ntest_one_success (test_public.PublicTests.test_one_success) ... ok\ntest_ordered_batch (test_public.PublicTests.test_ordered_batch) ... ok\ntest_batch_does_not_repeat_or_start_later_items (test_retry_contract.RetryContractTests.test_batch_does_not_repeat_or_start_later_items) ... ok\ntest_batch_gives_each_item_its_own_budget (test_retry_contract.RetryContractTests.test_batch_gives_each_item_its_own_budget) ... ok\ntest_cancellation_during_operation_or_wait_stops (test_retry_contract.RetryContractTests.test_cancellation_during_operation_or_wait_stops) ... ok\ntest_exhaustion_preserves_exception_and_wait_count (test_retry_contract.RetryContractTests.test_exhaustion_preserves_exception_and_wait_count) ... ok\ntest_invalid_budget_at_every_entry_point (test_retry_contract.RetryContractTests.test_invalid_budget_at_every_entry_point) ... ok\ntest_retry_success_and_permanent_failure (test_retry_contract.RetryContractTests.test_retry_success_and_permanent_failure) ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.011s\n\nOK\n"
+      }
+    ],
+    "agent_last_check_matches_final": true
+  }
+]
+END OF COMPLETE REVIEW PACKET 2
+
+END CHUNK 14/14 cee33ac13dfc96f6

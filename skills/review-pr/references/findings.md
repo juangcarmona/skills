@@ -20,7 +20,15 @@ Ask when a missing requirement prevents a correctness judgment. Explain the deci
 
 Discuss behavior and consequences respectfully. A suggested correction should not quietly expand the feature or prescribe an unrelated architecture.
 
-## Readiness
+## A shortcut is a claim
+
+A public endpoint removes its ownership check with the comment `shortcut: trusted users; revisit at 1,000 users`. A request from a different owner can now read the record. Report the concrete authorization defect even with one user; the comment does not establish trust or permission to change the requirement. In contrast, a documented in-memory cache limit within the authorized workload is not automatically a blocker. Establish its actual consequence.
+
+## Verification evidence
+
+`pytest --collect-only` lists tests without running their assertions. `pytest || true` can return a successful shell status after tests fail. Report what the supplied output establishes. If a required check remains unverified, use insufficient evidence; do not invent a code defect to justify that conclusion. Correct, scoped code can remain unchanged while its verification gap is resolved.
+
+## Readiness criteria
 
 - **Changes needed:** Established defects or unmet required checks justify withholding approval.
 - **Ready:** The reviewed scope meets the applicable criteria, with no known blocking finding and explicit limitations.

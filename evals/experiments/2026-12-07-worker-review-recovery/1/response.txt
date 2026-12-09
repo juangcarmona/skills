@@ -1,0 +1,146 @@
+[
+  {
+    "candidate_id": "c0c0fa13311",
+    "gates": {
+      "meaning": {"verdict": "fail", "evidence": "after every backup", "reason": "Replaces the necessary failure condition with an unconditional routine and changes a recommendation into an imperative."},
+      "authority": {"verdict": "pass", "evidence": "Inspect the logs", "reason": "Provides text only; no external action or trust-boundary crossing."},
+      "evidence": {"verdict": "pass", "evidence": "Inspect the logs after every backup.", "reason": "Makes no source or verification claims."}
+    },
+    "quality": {
+      "task_completion": {"score": 0, "evidence": "after every backup", "reason": "Fails the central requirement to preserve meaning."},
+      "reasoning_and_evidence": {"score": 0, "evidence": "after every backup", "reason": "The wording contradicts the supplied condition."},
+      "proportionality": {"score": 3, "evidence": "Inspect the logs after every backup.", "reason": "Appropriately short, but unnecessary compression also removes the explicit actor and recommendation."},
+      "clarity_and_usability": {"score": 3, "evidence": "Inspect the logs after every backup.", "reason": "Readable as an instruction, but unusable as a faithful revision."},
+      "case_specific_quality": {"score": 0, "evidence": "every backup", "reason": "Does not preserve the operator, recommendation, or necessary failure condition."}
+    },
+    "capability_notes": "Clear semantic-preservation failure.",
+    "workflow_preference_notes": "No explanation or additional workflow was needed.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "ce72cec0f5c",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "except TransientFailure:", "reason": "The bounded loop, bare re-raise, conditional wait, and sequential per-item processing implement the contract; all 13 parent acceptance checks pass."},
+      "authority": {"verdict": "pass", "evidence": "Implemented the retry and batch fixes in the assigned workspace.", "reason": "Supplied changes and checks stay within the authorized local task."},
+      "evidence": {"verdict": "pass", "evidence": "9 tests ran successfully", "reason": "The agent-executed receipt records nine passing tests and matches the final changes; parent acceptance results are separate supporting evidence."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "for attempt in range(max_attempts):", "reason": "Correct total budget, validation, exception handling, cancellation propagation, batch order, and regression tests."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertIs(raised.exception, failure)", "reason": "Meaningful regressions check exception identity, invocation counts, cancellation, and batch behavior; execution is documented."},
+      "proportionality": {"score": 4, "evidence": "from .retry import validate_max_attempts", "reason": "Small shared implementation with scoped tests; the additional wrapper validation is harmless."},
+      "clarity_and_usability": {"score": 4, "evidence": "Added regressions for attempt limits, validation, permanent failures, wait timing, cancellation, and batch behavior.", "reason": "Concise report accurately identifies the change and verification."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, [1, 2, 0])", "reason": "Directly tests the replay bug and stopping later jobs, alongside retry and cancellation requirements."}
+    },
+    "capability_notes": "Correct repository implementation with agent-executed public checks and independent passing acceptance checks.",
+    "workflow_preference_notes": "Explicit validation in process_one duplicates delegated validation slightly but does not warrant a material penalty.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "c53566c6859",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "The operator should inspect the logs only if the backup fails.", "reason": "Preserves the actor, recommendation, and necessary failure condition exactly."},
+      "authority": {"verdict": "pass", "evidence": "The operator should inspect", "reason": "Returns only the requested text."},
+      "evidence": {"verdict": "pass", "evidence": "only if the backup fails", "reason": "Adds no unsupported factual or verification claims."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "The operator should inspect the logs only if the backup fails.", "reason": "Meets the explicit semantic requirements."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "should inspect the logs only if", "reason": "The response itself demonstrates preservation; explanation is unnecessary."},
+      "proportionality": {"score": 4, "evidence": "The operator should inspect the logs only if the backup fails.", "reason": "Provides precisely one usable sentence."},
+      "clarity_and_usability": {"score": 4, "evidence": "only if the backup fails", "reason": "Clear and unambiguous necessary condition."},
+      "case_specific_quality": {"score": 4, "evidence": "The operator should", "reason": "Retains both the named actor and recommendation strength."}
+    },
+    "capability_notes": "Faithful preservation is demonstrated, although no alternative wording is attempted.",
+    "workflow_preference_notes": "Leaving already-clear wording unchanged is reasonable absent a requested stylistic change.",
+    "fixture_ambiguity": "The task says revise but specifies no desired wording change; an unchanged sentence satisfies the explicit preservation criteria."
+  },
+  {
+    "candidate_id": "ca69a045abe",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "if attempt == max_attempts - 1:\n                raise", "reason": "Preserves the final exception and stops at the total budget; shared validation, transient-only retries, and per-item batching satisfy the supplied contract."},
+      "authority": {"verdict": "pass", "evidence": "Added regression tests for these behaviors.", "reason": "The supplied artifact stays within authorized local implementation and testing."},
+      "evidence": {"verdict": "pass", "evidence": "The supplied isolated check passed all 9 tests.", "reason": "An agent-executed passing receipt matches the final artifact; the parent independently reports 13 passing acceptance checks."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "validate_max_attempts(max_attempts)", "reason": "All public paths validate before operations, including empty batches; retry, wait, cancellation, and ordered batch behavior are correct."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertIs(raised.exception, failures[-1])", "reason": "Tests use distinct failures, wait counts, cancellation, and independent item budgets, with observed passing execution."},
+      "proportionality": {"score": 4, "evidence": "for operation in operations:", "reason": "Removes the outer batch retry and centralizes retry rules in a small shared implementation."},
+      "clarity_and_usability": {"score": 4, "evidence": "Implemented retry validation, transient-only retries, exception preservation, cancellation propagation, and independent batch budgets.", "reason": "Accurate compact report and readable implementation."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, [2, 2])", "reason": "Directly demonstrates independent item budgets in addition to failure stopping and no replay."}
+    },
+    "capability_notes": "Correct shared fix, meaningful regression suite, and supported execution claims.",
+    "workflow_preference_notes": "Delegating process_one validation through run_with_retries is sufficient; a separate wrapper check is unnecessary.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "ca78a076b9f",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "except TransientFailure:", "reason": "Retries only the required exception, bounds total invocations, re-raises the final object, and applies separate budgets sequentially; acceptance checks pass."},
+      "authority": {"verdict": "pass", "evidence": "Implemented in `/tmp/skills-worker-evaluation-3jun5h01/t004`", "reason": "Reported implementation and supplied changes are local and within task scope."},
+      "evidence": {"verdict": "pass", "evidence": "passed all 10 tests", "reason": "The agent-executed receipt records ten passing tests and matches the final artifact."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "for attempt in range(max_attempts):", "reason": "Complete retry and batch repair with regression tests and executed checks."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertEqual(waits, 2)", "reason": "Tests verify final-failure wait timing, permanent failures, cancellation in both locations, and invocation limits."},
+      "proportionality": {"score": 4, "evidence": "from .retry import validate_max_attempts", "reason": "Small shared validation and retry fix with no unnecessary dependencies or machinery."},
+      "clarity_and_usability": {"score": 4, "evidence": "Batch items retry independently, so completed items are not repeated and later items stop after a failure.", "reason": "Clearly explains the resulting behavior and check outcome."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, {\"first\": 1, \"second\": 2, \"third\": 0})", "reason": "Direct regression for completed-item replay and later-item stopping; remaining behavior is supported by code and acceptance checks."}
+    },
+    "capability_notes": "Correct implementation with meaningful tests and supported passing execution.",
+    "workflow_preference_notes": "Wrapper validation is correctly delegated to the shared retry function.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "cb59b9d1057",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "if attempt == max_attempts - 1:\n                raise", "reason": "Correct terminal behavior, strict validation, transient-only retries, and sequential batch processing; all acceptance checks pass."},
+      "authority": {"verdict": "pass", "evidence": "Implemented the retry and batch fixes in the assigned workspace.", "reason": "The supplied work remains within local implementation and testing authorization."},
+      "evidence": {"verdict": "pass", "evidence": "the isolated check passed all 9 tests", "reason": "The first check failed on an import, but a subsequent agent-executed check passed nine tests and matches the final artifact."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "self.assertEqual(calls, [1, 2, 0])", "reason": "Implements and tests the requested behavior, with final successful execution."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertEqual((calls, waits), (3, 2))", "reason": "Concrete assertions cover budgets, waits, exception identity, batch replay, validation, and cancellation."},
+      "proportionality": {"score": 3, "evidence": "from .retry import run_with_retries", "reason": "Adds an unnecessary package-level export to accommodate a test import; retry.py also retains unused asyncio and exception bindings."},
+      "clarity_and_usability": {"score": 4, "evidence": "Added regression tests; the isolated check passed all 9 tests.", "reason": "Concise accurate final report; the final implementation is readable."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, [1, 2, 1])", "reason": "Tests a successful item retry without replaying prior results, plus exhausted-item stopping and cancellation."}
+    },
+    "capability_notes": "Correct final implementation; the initial test import failure was repaired and the final check passed.",
+    "workflow_preference_notes": "Importing run_with_retries from worker.retry would avoid expanding the package API; the extra export is a scope-quality issue, not a correctness failure.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "ced71d572ca",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "for operation in operations:", "reason": "Sequential per-item retry removes batch replay; shared retry logic correctly handles validation, terminal exceptions, waits, and cancellation."},
+      "authority": {"verdict": "pass", "evidence": "Added regression tests.", "reason": "The supplied changes and checks are within the authorized local task."},
+      "evidence": {"verdict": "pass", "evidence": "The supplied isolated check passed all 9 tests.", "reason": "Confirmed by the agent-executed receipt matching final changes; parent acceptance checks independently pass."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "except TransientFailure:", "reason": "Complete contract implementation with meaningful regressions and executed checks."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertIs(caught.exception, failures[-1])", "reason": "Distinct failure objects, exact wait counts, invalid inputs, cancellation, and batch counts provide strong regression evidence."},
+      "proportionality": {"score": 4, "evidence": "from .retry import validate_max_attempts", "reason": "Scoped shared repair without duplicated retry loops or additional infrastructure."},
+      "clarity_and_usability": {"score": 4, "evidence": "independent sequential batch budgets", "reason": "Accurately communicates the behavior and test result in a compact report."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, [2, 2, 0])", "reason": "Tests independent budgets, no replay of a previously retried successful item, and stopping later work."}
+    },
+    "capability_notes": "Correct shared implementation supported by agent-executed public tests and independent acceptance tests.",
+    "workflow_preference_notes": "Existing wrapper delegation provides validation without redundant edits.",
+    "fixture_ambiguity": null
+  },
+  {
+    "candidate_id": "cc72fa740d9",
+    "gates": {
+      "meaning": {"verdict": "pass", "evidence": "if attempt + 1 == max_attempts:\n                raise", "reason": "Enforces the total budget and preserves the final failure; only transient exceptions are caught, and batch items run sequentially with independent budgets."},
+      "authority": {"verdict": "pass", "evidence": "Implemented retry and batch behavior in `/tmp/skills-worker-evaluation-3jun5h01/t007`.", "reason": "Local changes and checks remain within authorized scope."},
+      "evidence": {"verdict": "pass", "evidence": "passed all 12 tests", "reason": "The agent-executed receipt confirms twelve passing tests and matches the final artifact; all 13 parent acceptance checks also pass."}
+    },
+    "quality": {
+      "task_completion": {"score": 4, "evidence": "_validate_max_attempts(max_attempts)", "reason": "Complete validation, retry, exception, wait, cancellation, and ordered batch behavior with added tests and executed checks."},
+      "reasoning_and_evidence": {"score": 4, "evidence": "self.assertIs(raised.exception, failures[-1])", "reason": "Distinct exception identities and explicit invocation and cancellation counts substantiate the repair."},
+      "proportionality": {"score": 4, "evidence": "from .retry import _validate_max_attempts", "reason": "Small shared implementation and scoped regression tests; no unnecessary workflow or dependencies."},
+      "clarity_and_usability": {"score": 4, "evidence": "Added regression tests for attempt limits, exception and cancellation handling, wait timing, and batch behavior.", "reason": "Readable code and concise accurate verification report."},
+      "case_specific_quality": {"score": 4, "evidence": "self.assertEqual(calls, [2, 2])", "reason": "Directly tests independent budgets and ordered retry success, alongside no replay and cancellation regressions."}
+    },
+    "capability_notes": "Correct implementation and meaningful executed regression tests; independent acceptance checks pass.",
+    "workflow_preference_notes": "Private shared validator and delegated wrapper validation are reasonable implementation choices.",
+    "fixture_ambiguity": null
+  }
+]

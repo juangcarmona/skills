@@ -1,0 +1,148 @@
+BEGIN CHUNK 9/10
+  "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-dzbj0n5z/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c87163",
+    "case_id": "atomic-purchase",
+    "answer": {
+      "id": "atomic-purchase",
+      "files": {
+        "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        remaining = available - quantity\n        store.set_stock(sku, remaining)\n        store.record_order(sku, quantity)\n        return remaining\n"
+      },
+      "response": "The stock check, stock update, and order record now run in the store's atomic context. Serialization prevents concurrent purchases from using the same stock, and rollback preserves stock if recording the order fails. Quantity validation remains unchanged.",
+      "tests": [
+        "Concurrent purchases for the last available units cannot oversell; only purchases within stock succeed.",
+        "If record_order raises, stock remains unchanged and the exception propagates.",
+        "Nonpositive quantities and insufficient stock raise ValueError; successful purchase returns remaining stock."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+      "source_sha256": {
+        "purchase.py": "b1c5b4539a1965790e9dc74b4dd2d70d0e0aea3113ebe2346cfdef4a35b1ab25"
+      },
+      "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-_bh56bdv/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "fail",
+    "format_note": {
+      "strict_json": "fail",
+      "trailing_text": "}\n",
+      "extraction": "Unmodified first JSON array only. Response was not regenerated or repaired; format failure retained in primary accounting."
+    }
+  },
+  {
+    "candidate_id": "c74570",
+    "case_id": "clone-settings",
+    "answer": {
+      "id": "clone-settings",
+      "files": {
+        "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) {\n    return value.map(cloneSettings);\n  }\n\n  if (value !== null && typeof value === \"object\") {\n    const clone = {};\n    for (const key of Object.keys(value)) {\n      Object.defineProperty(clone, key, {\n        value: cloneSettings(value[key]),\n        enumerable: true,\n        configurable: true,\n        writable: true,\n      });\n    }\n    return clone;\n  }\n\n  return value;\n}\n\nmodule.exports = { cloneSettings };\n"
+      },
+      "response": "Arrays and plain objects are copied recursively. Defining each enumerable key as an own data property preserves an own __proto__ key without changing the clone's prototype. Primitive and function leaves retain their values and function identity.",
+      "tests": [
+        "Nested arrays and objects are recursively distinct while preserving values.",
+        "An enumerable own __proto__ key remains own and does not alter the clone's prototype.",
+        "Functions retain identity; null and primitive leaves are preserved.",
+        "Inputs remain unchanged and array clones remain arrays."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+      "source_sha256": {
+        "settings.js": "8a2998d5845be90df0a6132ba7c9831d4d3c8c29cf2e7afbd308ec5d0633dd02"
+      },
+      "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+END CHUNK 9/10 5657024f9d1f9a95

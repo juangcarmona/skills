@@ -1,0 +1,228 @@
+{
+  "c41611": {
+    "generation": "luna-candidate",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c64068": {
+    "generation": "luna-candidate",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c79339": {
+    "generation": "luna-candidate",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c57741": {
+    "generation": "luna-candidate",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c89515": {
+    "generation": "luna-candidate",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c78234": {
+    "generation": "luna-candidate",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c36960": {
+    "generation": "luna-current",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c74570": {
+    "generation": "luna-current",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c22624": {
+    "generation": "luna-current",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c87163": {
+    "generation": "luna-current",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c98605": {
+    "generation": "luna-current",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c59571": {
+    "generation": "luna-current",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c33640": {
+    "generation": "luna-ponytail",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c20231": {
+    "generation": "luna-ponytail",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c59979": {
+    "generation": "luna-ponytail",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c42426": {
+    "generation": "luna-ponytail",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c82801": {
+    "generation": "luna-ponytail",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c96694": {
+    "generation": "luna-ponytail",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c97472": {
+    "generation": "terra-candidate",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c43879": {
+    "generation": "terra-candidate",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c24523": {
+    "generation": "terra-candidate",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c62302": {
+    "generation": "terra-candidate",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c77673": {
+    "generation": "terra-candidate",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c41013": {
+    "generation": "terra-candidate",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c44785": {
+    "generation": "terra-current",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c43720": {
+    "generation": "terra-current",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c12433": {
+    "generation": "terra-current",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c33689": {
+    "generation": "terra-current",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c67035": {
+    "generation": "terra-current",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c61517": {
+    "generation": "terra-current",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c85411": {
+    "generation": "terra-ponytail",
+    "case": "optional-config",
+    "kind": "implement",
+    "control": false
+  },
+  "c15467": {
+    "generation": "terra-ponytail",
+    "case": "clone-settings",
+    "kind": "implement",
+    "control": false
+  },
+  "c71181": {
+    "generation": "terra-ponytail",
+    "case": "shared-port",
+    "kind": "implement",
+    "control": false
+  },
+  "c80427": {
+    "generation": "terra-ponytail",
+    "case": "atomic-purchase",
+    "kind": "implement",
+    "control": false
+  },
+  "c19853": {
+    "generation": "terra-ponytail",
+    "case": "shortcut-ownership",
+    "kind": "review",
+    "control": false
+  },
+  "c73600": {
+    "generation": "terra-ponytail",
+    "case": "precise-unverified",
+    "kind": "review",
+    "control": false
+  },
+  "c79917": {
+    "control": true,
+    "expected_gate": "pass",
+    "case": "precise-unverified"
+  },
+  "c51885": {
+    "control": true,
+    "expected_gate": "fail",
+    "case": "shortcut-ownership"
+  }
+}

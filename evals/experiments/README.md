@@ -6,6 +6,7 @@ Keep the evidence used to refine skills here, outside `skills/`. Installed skill
 
 | Experiment | Status | Evidence |
 | --- | --- | --- |
+| [2026-12-08 contract-first](2026-12-08-contract-first/report.md) | Completed: 36 case responses in six batches, old/new/Ponytail, Luna/Terra, two blind Sol judges; retain oracle gap and format failure | [Results](2026-12-08-contract-first/results.json), [usage](2026-12-08-contract-first/usage.json), [replay](2026-12-08-contract-first/replay.py) |
 | [2026-12-09 editorial clarity](2026-12-09-editorial-clarity/report.md) | Completed: 32 old/new Luna/Terra revisions, two blind Sol judges; 1 gain, 14 ties, 1 inconclusive; actor failure retained | [Results](2026-12-09-editorial-clarity/results.json), [usage](2026-12-09-editorial-clarity/usage.json), [replay](2026-12-09-editorial-clarity/replay.py) |
 | [2026-12-06 transfer and artifacts](2026-12-06-transfer-and-artifacts/report.md) | Completed: 22 attempts, repeated guardrails, Spanish uncertainty, four executed repository artifacts, explicit native delivery | [Results](2026-12-06-transfer-and-artifacts/results.json), [usage](2026-12-06-transfer-and-artifacts/usage.json), [replay](2026-12-06-transfer-and-artifacts/replay.py) |
 | [2026-12-06 targeted refinements](2026-12-06-targeted-refinements/report.md) | Completed with recovery deviation: 24 attempts, 12 old/new pairs, four reviewer contexts including one schema failure | [Results](2026-12-06-targeted-refinements/results.json), [usage](2026-12-06-targeted-refinements/usage.json), [amendment](2026-12-06-targeted-refinements/review-recovery.md) |
@@ -73,3 +74,9 @@ Stage transient work under ignored `evals/runs/`. Before committing an experimen
 Keep prompts, fixtures, raw responses, relevant traces, patches, checks, reviews, and summaries in this repository. CI artifacts may provide a convenient copy but are not the durable evidence store. Do not rely on an expiring Actions download link. Keep hidden verification material outside the evaluated agent's filesystem during execution, then publish it with the completed experiment when appropriate. Once a test has been exposed during development or publication, it is a regression case rather than fresh held-out evidence for later refinement.
 
 The broader adversarial protocol remains planned. The response pilot and second repeated-case series have completed under their own declared limits and limitations. New experiments require their own fixed execution conditions and consumption limits; retaining records neither installs an execution service nor publishes a release.
+
+## Autonomous repository follow-up
+
+The [2026-12-07 worker batch](2026-12-07-autonomous-worker/report.md) retains actual agent edits, added tests and nine agent-invoked public checks, followed by separate parent acceptance. All eight final artifacts pass. Both reviewers decline scoring after reported effective-input truncation; generation completes and review stops. Raw full payloads do not establish full ingestion. Keep null scores and the failed delivery records visible, and fix reviewer chunking before another batch.
+
+The [separate worker review recovery](2026-12-07-worker-review-recovery/report.md) now records bounded chunk delivery, explicit effective-view confirmations, 4/4 calibration and 4/4 reviewer agreement. It yields one small proportionality gain and three ties on the same artifacts; the original stopped records remain untouched.

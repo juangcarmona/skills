@@ -1,0 +1,185 @@
+{
+  "kind": "local-development-and-distribution-checks",
+  "date": "2026-12-09",
+  "base_commit": "aaaae9392aa93cb24653ad15d85384c83533e9b8",
+  "collection_version": "0.2.0",
+  "skill": "design-interfaces",
+  "skill_version": "0.1.0",
+  "environment": {
+    "python": "3.14.4",
+    "node": "22.22.1",
+    "python_environment": "Reused the existing repository development venv without modifying dependencies."
+  },
+  "checks": [
+    {
+      "command": "/srv/repos/juangcarmona/skills/.venv/bin/python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "summary": "----------------------------------------------------------------------\nRan 68 tests in 2.018s\n\nOK\n"
+    },
+    {
+      "command": "/srv/repos/juangcarmona/skills/.venv/bin/python evals/evaluate.py self-test",
+      "exit_code": 0,
+      "result": {
+        "kind": "fixture-self-test",
+        "cases": 42,
+        "detected_controls": 32,
+        "controls_requiring_semantic_review": 11,
+        "errors": [],
+        "negative_controls": 58,
+        "writing_controls_detected": 15,
+        "controls_requiring_writing_review": 0,
+        "model_runs": 0,
+        "quality_claim": "none"
+      }
+    },
+    {
+      "command": "/srv/repos/juangcarmona/skills/.venv/bin/python evals/engineering.py self-test",
+      "exit_code": 0,
+      "result": {
+        "cases": 80,
+        "skills": 17,
+        "calibration_labels_validated": 80,
+        "negative_control_detection": "requires independent review",
+        "model_calls": 0,
+        "quality_claim": "none",
+        "source_contract_failures": 2,
+        "curated_solution_contract_tests_passed": 4,
+        "invoice_source_contract_failures": 2,
+        "invoice_curated_fix_contract_tests_passed": 5
+      }
+    },
+    {
+      "command": "npx --yes markdownlint-cli2@0.24.2",
+      "exit_code": 0,
+      "summary": "markdownlint-cli2 v0.24.2 (markdownlint v0.42.2)\nFinding: **/*.md !.git/** !.venv/** !**/node_modules/** !**/__pycache__/** !dist/**\nLinting: 106 files\nSummary: 0 issues in 0 files\n"
+    },
+    {
+      "command": "python scripts/validate.py",
+      "exit_code": 0,
+      "summary": "Official format, versions, licenses, budgets, and local links passed after record generation."
+    },
+    {
+      "command": "python /home/juan/.codex/skills/.system/skill-creator/scripts/quick_validate.py skills/design-interfaces",
+      "exit_code": 0,
+      "summary": "Skill is valid!"
+    },
+    {
+      "command": "git diff --check",
+      "exit_code": 0
+    }
+  ],
+  "initial_issues": [
+    {
+      "command": "/srv/repos/juangcarmona/skills/.venv/bin/python scripts/validate.py",
+      "exit_code": 1,
+      "detail": "The validation note linked this record before the record was generated; the initial link check failed. The completed record is added before final validation."
+    }
+  ],
+  "model_calls": 0,
+  "behavioral_score": null,
+  "native_runtime_qualification": "unmeasured",
+  "rendered_candidate_review": "not performed",
+  "installation": [
+    {
+      "mode": "collection",
+      "agent": "codex",
+      "command": [
+        "npx",
+        "--yes",
+        "skills@1.10.0",
+        "add",
+        "/srv/workspaces/skills-design-interfaces",
+        "--skill",
+        "*",
+        "--agent",
+        "codex",
+        "--copy",
+        "--yes"
+      ],
+      "exit_code": 0,
+      "skills_compared": 18,
+      "resources_compared": 70,
+      "comparison": "exact file paths and bytes",
+      "telemetry": "disabled",
+      "destination": "temporary project; removed after comparison",
+      "native_activation": "not tested"
+    },
+    {
+      "mode": "individual",
+      "agent": "codex",
+      "command": [
+        "npx",
+        "--yes",
+        "skills@1.10.0",
+        "add",
+        "/srv/workspaces/skills-design-interfaces",
+        "--skill",
+        "design-interfaces",
+        "--agent",
+        "codex",
+        "--copy",
+        "--yes"
+      ],
+      "exit_code": 0,
+      "skills_compared": 1,
+      "resources_compared": 6,
+      "comparison": "exact file paths and bytes",
+      "telemetry": "disabled",
+      "destination": "temporary project; removed after comparison",
+      "native_activation": "not tested"
+    },
+    {
+      "mode": "individual",
+      "agent": "claude-code",
+      "command": [
+        "npx",
+        "--yes",
+        "skills@1.10.0",
+        "add",
+        "/srv/workspaces/skills-design-interfaces",
+        "--skill",
+        "design-interfaces",
+        "--agent",
+        "claude-code",
+        "--copy",
+        "--yes"
+      ],
+      "exit_code": 0,
+      "skills_compared": 1,
+      "resources_compared": 6,
+      "comparison": "exact file paths and bytes",
+      "telemetry": "disabled",
+      "destination": "temporary project; removed after comparison",
+      "native_activation": "not tested"
+    }
+  ],
+  "skill_resources_sha256": {
+    "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+    "SKILL.md": "67bf110d31163c2ba04c54b853c6994c81f09c2d32c6206c5f98ee4a6823df95",
+    "references/android.md": "f27bf193e941b537f1481dd011520d6e9e3da1f0dc8380dd07af811655322348",
+    "references/ios.md": "1076edda3531feb97772d6fc50f3037c4b52166f4c655ca42991b0f496278e7c",
+    "references/verification.md": "19f04543a2ea562bce1a3391f671472c1c3b070771f89b2fdf489271681893bf",
+    "references/web.md": "7951d647069403a9cdaeeff989d8150b497f6e6720c173dc6e5c4a2f77884005"
+  },
+  "archive": {
+    "command": "python scripts/package.py",
+    "exit_code": 0,
+    "path": "dist/skills-v0.2.0.tar.gz",
+    "sha256": "fa183e6d4e2ccc048d4ec8d2a673c2d1a392b29a88379bd88bda20a99956d24f",
+    "resources_compared": 70,
+    "comparison": "all archive member paths and bytes equal distributable source resources",
+    "published": false
+  },
+  "prior_cases": {
+    "base_count": 72,
+    "unchanged": true,
+    "new_cases": 8,
+    "total_count": 80
+  },
+  "evaluation_inputs_sha256": {
+    "evals/engineering.py": "294d87f6e2711a5db7dc5fe31578e5ad77d95d49467ec29a8d5cc8d255d6057b",
+    "evals/engineering/cases.json": "b0e72a36518a4389473b1179498a6ecf119a0abb839c7837ae99d62bd6973fe0",
+    "evals/evaluate.py": "131a33fad43d9e5312349c2b88c5af826426751f5f7e61dae535080fb2f5462f",
+    "evals/cases.json": "9388f4a1a589bde5233de8eba8564cbf8476fb71c9d13457546f4d8d5cb76e05"
+  }
+}

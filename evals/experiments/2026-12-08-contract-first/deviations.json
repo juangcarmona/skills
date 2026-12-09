@@ -1,0 +1,15 @@
+[
+  {
+    "kind": "format-failure",
+    "context": "luna-current",
+    "detail": "Response has a valid six-object JSON array followed by one unmatched closing brace. Strict JSON fails; retain raw response and failure. Extract the unmodified first array solely for code checking and content review; no retry or repair. Both reviewers see the format flag and extraction note. This batch-level defect is not six independent failures."
+  },
+  {
+    "kind": "scope",
+    "detail": "Six cases share one context per model/condition. This is a fixed-order response/artifact pilot with no unskilled baseline; it does not measure autonomous editing, actual agent-run tests, automatic reference retrieval or activation."
+  },
+  {
+    "kind": "oracle-coverage-gap",
+    "detail": "After generation and reviewer dispatch, parent identified that array enumerable own properties are required by the case but omitted from the frozen clone oracle. A separate post-dispatch probe fails Luna in all three conditions, Terra/Ponytail, and the author-curated reference; Terra/current and Terra/candidate pass. Frozen endpoint files and results remain unchanged. Reviewers receive no additional feedback. Report this finding separately and do not claim all contracts passed from frozen checks."
+  }
+]

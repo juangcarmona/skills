@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "spawn_agent",
+    "message": "Read only /srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/generation/luna-candidate/chunks/index.json then each numbered .txt chunk in order, one tool call per chunk. For each read use functions.exec with max_output_tokens 10000 and inner exec_command max_output_tokens 9000. Display the entire chunk. Do not inspect other files or execute source. This turn only confirms receipt; do not answer tasks. Return JSON with ack=\"recoveryluna-candidate\", complete, truncation_observed, and end_markers containing the 16-character hex token from each END CHUNK in order. If any display is truncated set complete=false. No subagents. Await a separate follow-up before solving."
+  },
+  {
+    "tool": "followup_task",
+    "message": "Receipt audited. Now answer the six supplied tasks as instructed, using no tools. Return only the JSON array."
+  }
+]

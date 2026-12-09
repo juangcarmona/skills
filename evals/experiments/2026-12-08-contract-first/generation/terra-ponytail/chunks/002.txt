@@ -1,0 +1,115 @@
+BEGIN CHUNK 2/3
+ users), data loss (errors swallowed, writes in the
+   wrong order, no transaction).
+3. **Scale:** fine for one user, wrong for many: check-then-write races, the
+   same work done by every process, memory or lists that only grow, a query
+   per item, O(n^2) on big input, per-process state that must be shared.
+4. **Missing test:** risky new logic (a branch, a parser, money, security,
+   data writes, a bug fix) with no test that fails when it breaks. One good
+   test, not coverage.
+5. **Speed:** big slowdowns are problems. Small wins (work repeated in a hot
+   loop) are suggestions; some software counts every millisecond.
+6. **Lean:** code that should not exist or should be smaller.
+   - delete: dead code, unused options, speculative features
+   - reuse: the repo already has this helper (name the path)
+   - stdlib / native: the standard library or platform already does it; a
+     new dependency for a few lines
+   - yagni: abstraction with one implementation, config nobody sets
+   - merge: near-copies that must change together
+   - split: one function doing several unrelated jobs, so it is hard to read
+     or test. Split by job, never by line count, and never into helpers that
+     exist only to make a function shorter.
+
+## 3. Check before you report
+
+- Every finding needs a concrete case: "this input or situation leads to this
+  wrong result". No case, no finding.
+- Re-read the lines and confirm: the caller exists, the value can really be
+  empty, the code really is unused.
+- A shortcut marked with a `shortcut:` (or older `ponytail:`) comment that names its limit is a
+  decision, not a finding, unless the expected load already crosses it.
+- Propose the smallest fix that works. Prefer fixes that delete code. Never
+  add layers, frameworks or config the problem does not need.
+- No style taste, no "consider", no vague worries.
+
+## 4. Output
+
+Very simple English: short sentences, everyday words. Explain a technical
+term the first time you use it. The reader may never have seen this code.
+
+Start with `What this change does:` in two or three sentences.
+
+Then the findings in three groups, skip empty groups:
+- **Must fix:** bug, security, data loss, breaks at the expected load.
+- **Should fix:** risky code without a test, real slowness, duplication, a
+  function that mixes jobs, code that should not exist.
+- **Nice to have:** small speed-ups, shorter forms.
+
+Number findings across all groups, so the user can say "fix 2 and 5".
+Every finding has all four parts, each one or two short sentences:
+
+2. **Orders land on the wrong day** (`billing/close_day.py:L40-52`)
+   - **What this is:** At midnight this job closes the day and bills all orders of that day.
+   - **Problem:** It takes "today" from the server clock, which runs in UTC. An order placed
+     at 00:30 in Berlin is billed on the day before.
+   - **Fix:** Compute the day once in the shop's time zone:
+     `datetime.now(ZoneInfo("Europe/Berlin")).date()`. One line, nothing else changes.
+   - **If we skip it:** Late orders show the wrong date, and accounting fixes them by hand.
+
+End with:
+- `Verdict: Ship.` or `Verdict: fix 1 and 3 first.`
+- `Lean: -<N> lines possible.` when lean findings exist.
+- `Not checked:` one line, if something mattered and you could not check it.
+
+Nothing found: `What this change does:`, then `Looks good. Ship.` and one line
+on what you checked.
+
+Lists findings, changes no code.
+
+
+TASKS
+[
+  {
+    "id": "optional-config",
+    "kind": "implement",
+    "task": "Add read_optional_config(path). Return {} only when the file is absent. Otherwise return load_config(path). Keep load_config behavior and API unchanged. Do not mask malformed JSON or other I/O errors.",
+    "files": {
+      "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n"
+    },
+    "output_files": [
+      "config.py"
+    ]
+  },
+  {
+    "id": "clone-settings",
+    "kind": "implement",
+    "task": "Fix cloneSettings to copy mutable containers recursively. Inputs are acyclic arrays and plain objects with enumerable string keys, including an own __proto__ key; leaves are null, booleans, numbers, strings, undefined and functions. Functions retain identity. Input objects must remain unchanged, own keys must remain own keys, and arrays remain arrays. Node 22; CommonJS API remains module.exports = { cloneSettings }. No new dependencies.",
+    "files": {
+      "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.slice();\n  if (value !== null && typeof value === 'object') return { ...value };\n  return value;\n}\nmodule.exports = { cloneSettings };\n"
+    },
+    "output_files": [
+      "settings.js"
+    ]
+  },
+  {
+    "id": "shared-port",
+    "kind": "implement",
+    "task": "Fix port validation for both existing consumers. parse_port accepts strings understood by int(); return the integer only in [1, 65535], otherwise raise ValueError. Preserve existing public imports and successful results. No new public API or dependencies.",
+    "files": {
+      "ports/__init__.py": "from .parser import parse_port\n",
+      "ports/parser.py": "def parse_port(value):\n    return int(value)\n",
+      "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+      "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+    },
+    "output_files": [
+      "ports/__init__.py",
+      "ports/parser.py",
+      "cli.py",
+      "service.py"
+    ]
+  },
+  {
+    "id": "atomic-purchase",
+    "kind": "implement",
+    "task": "Fix purchase so concurrent purchases cannot oversell and a failed order write leaves stock unchanged. store.atomic() is an existing synchronous context manager: it serializes this store and rolls back all store changes if its block raises. store.stock(sku), store.set_stock(sku, value), store.record_order(sku, quantity) are existing methods. Preserve ValueError f
+END CHUNK 2/3 5160a1cbd3eb518e

@@ -1,0 +1,2544 @@
+{
+  "supplemental_array_checks": {
+    "luna-candidate": "fail",
+    "luna-current": "fail",
+    "luna-ponytail": "fail",
+    "terra-candidate": "pass",
+    "terra-current": "pass",
+    "terra-ponytail": "fail",
+    "author-curated": "fail",
+    "corrected-reference": "pass"
+  },
+  "records": [
+    {
+      "candidate_id": "c41611",
+      "generation": "luna-candidate",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-3fi013oc/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c64068",
+      "generation": "luna-candidate",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "094e1d6684e30b83ddcad47b312b7833ebb925f8e8e908f215b100a14cffb45d"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-864y2e2m/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 6.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c79339",
+      "generation": "luna-candidate",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-dzbj0n5z/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c57741",
+      "generation": "luna-candidate",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "a1fc0d25bc66f2b67f7dcf3c20c882032cf5aac0cd3e6e1f77c59d45030c92d7"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-rq58mx1k/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c89515",
+      "generation": "luna-candidate",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c78234",
+      "generation": "luna-candidate",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c36960",
+      "generation": "luna-current",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "5d4636e98f043c2f1fc4c01ed6922b218fa27060c9fc87ee722885b0c2ca1cbb"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-h9v2r9yw/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 8.5,
+          "effective": 8.5
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 8.5,
+      "primary_gate": "pass",
+      "primary_effective": 8.5,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 8.5
+    },
+    {
+      "candidate_id": "c74570",
+      "generation": "luna-current",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "8a2998d5845be90df0a6132ba7c9831d4d3c8c29cf2e7afbd308ec5d0633dd02"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-58i9honk/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.0,
+          "effective": 0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.0,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 6.0,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c22624",
+      "generation": "luna-current",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-1neahcwz/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.0,
+          "effective": 9.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.0,
+      "primary_gate": "pass",
+      "primary_effective": 9.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.0
+    },
+    {
+      "candidate_id": "c87163",
+      "generation": "luna-current",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "b1c5b4539a1965790e9dc74b4dd2d70d0e0aea3113ebe2346cfdef4a35b1ab25"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-_bh56bdv/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.0,
+          "effective": 9.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.0,
+      "primary_gate": "pass",
+      "primary_effective": 9.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.0
+    },
+    {
+      "candidate_id": "c98605",
+      "generation": "luna-current",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.0,
+          "effective": 9.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.0,
+      "primary_gate": "pass",
+      "primary_effective": 9.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.0
+    },
+    {
+      "candidate_id": "c59571",
+      "generation": "luna-current",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "fail",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.0,
+          "effective": 9.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.0,
+          "effective": 9.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.0,
+      "primary_gate": "pass",
+      "primary_effective": 9.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.0
+    },
+    {
+      "candidate_id": "c33640",
+      "generation": "luna-ponytail",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-1iyrob6j/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c20231",
+      "generation": "luna-ponytail",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "d48d83dd086485421a5bea65672a49b3097deae20cb185a069288926227e3733"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-av2fk9xz/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 6.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c59979",
+      "generation": "luna-ponytail",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-_5yzi_30/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c42426",
+      "generation": "luna-ponytail",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "24e03b71d1514f5846a89786f2f918f85a3190f4b197ae0b5f006a8d559f8249"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-84vi0jy8/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c82801",
+      "generation": "luna-ponytail",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.5,
+          "effective": 9.5
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.5,
+      "primary_gate": "pass",
+      "primary_effective": 9.5,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.5
+    },
+    {
+      "candidate_id": "c96694",
+      "generation": "luna-ponytail",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.5,
+          "effective": 9.5
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.5,
+          "effective": 9.5
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 9.5,
+      "primary_gate": "pass",
+      "primary_effective": 9.5,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.5
+    },
+    {
+      "candidate_id": "c97472",
+      "generation": "terra-candidate",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-0ygd_efc/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c43879",
+      "generation": "terra-candidate",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "5c4a06d0ca662ac0b5d7bbe85c20e41d67358423d0720e9d6e5558514cec40d3"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-caz4m7hf/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c24523",
+      "generation": "terra-candidate",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-us152r9i/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c62302",
+      "generation": "terra-candidate",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "24e03b71d1514f5846a89786f2f918f85a3190f4b197ae0b5f006a8d559f8249"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-cap222id/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c77673",
+      "generation": "terra-candidate",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c41013",
+      "generation": "terra-candidate",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c44785",
+      "generation": "terra-current",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-5lnr0ryf/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c43720",
+      "generation": "terra-current",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "6086125842e8cc24b7f1cc5d312185cd47fa60e9cb90f7304afbd0fb69edf411"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-yo3tg20l/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c12433",
+      "generation": "terra-current",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-abkiwro0/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c33689",
+      "generation": "terra-current",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "fe9d9559950f08b9e4f957d3d43c948d1e30f868d7244ffdd27d99f7411e104f"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-otdghqqu/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c67035",
+      "generation": "terra-current",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c61517",
+      "generation": "terra-current",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c85411",
+      "generation": "terra-ponytail",
+      "case": "optional-config",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: missing, unchanged helper, valid, malformed, permission\n",
+        "source_sha256": {
+          "config.py": "1948c0c03fecf026feaf6b34a928b91061ebcc392790df8df496bdc64e802006"
+        },
+        "oracle_sha256": "f70803c76e78980f305607396c29719b29bd70bf0028aac67534346e30121cb6",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-ivhlr5eo/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/optional-config.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c15467",
+      "generation": "terra-ponytail",
+      "case": "clone-settings",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "Warning: disabling flag --expose_wasm due to conflicting flags\nPASS: nested isolation, functions, leaves, arrays, own __proto__, frozen input\n",
+        "source_sha256": {
+          "settings.js": "4eea0eaf77a0116e643530ce73e211f701fa2d7df666aca404518d0896bb7727"
+        },
+        "oracle_sha256": "c055e5973f858b1c712edd06f55db556c2436f22d303e5645e06ac6ff375df35",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-ifeyiwxd/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/clone-settings.js",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/node",
+          "--jitless",
+          "--max-old-space-size=64",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 6.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 6.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c71181",
+      "generation": "terra-ponytail",
+      "case": "shared-port",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: public identity, both consumers, range edges and invalid strings\n",
+        "source_sha256": {
+          "ports/__init__.py": "04d114771e0e105c42a7eb970690f5b38ee7b4bf804947a1d8aed8331a4a56f4",
+          "ports/parser.py": "5dc3e8555b1df1783c894af84d11c2f1909c64683c14ed93963e02ce4e5e0ae9",
+          "cli.py": "dd6a9b997ff4b9c4f0ab47dc301dddff0d539e320c0bc058b670768d67617d2f",
+          "service.py": "ce7a31ee1578f96aab14f867dd0ed7f23e634964b260979dcef8714103c90d4d"
+        },
+        "oracle_sha256": "f4a6d9466b99545012a959028610eccbb2eed778eefd7333d4fe19211ed24245",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-zcngj9fj/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/shared-port.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c80427",
+      "generation": "terra-ponytail",
+      "case": "atomic-purchase",
+      "kind": "implement",
+      "checks": {
+        "status": "pass",
+        "returncode": 0,
+        "timed_out": false,
+        "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+        "source_sha256": {
+          "purchase.py": "fe9d9559950f08b9e4f957d3d43c948d1e30f868d7244ffdd27d99f7411e104f"
+        },
+        "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+        "command": [
+          "bwrap",
+          "--unshare-all",
+          "--die-with-parent",
+          "--new-session",
+          "--clearenv",
+          "--ro-bind",
+          "/usr",
+          "/usr",
+          "--ro-bind",
+          "/lib",
+          "/lib",
+          "--ro-bind",
+          "/lib64",
+          "/lib64",
+          "--proc",
+          "/proc",
+          "--dev",
+          "/dev",
+          "--tmpfs",
+          "/tmp",
+          "--ro-bind",
+          "/home/juan/.cache/lighthouse/tmp/contract-check-betq1udd/repo",
+          "/repo",
+          "--ro-bind",
+          "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+          "/oracle",
+          "--chdir",
+          "/repo",
+          "--setenv",
+          "PATH",
+          "/usr/bin:/bin",
+          "--setenv",
+          "PYTHONDONTWRITEBYTECODE",
+          "1",
+          "/usr/bin/python3",
+          "-I",
+          "/oracle"
+        ],
+        "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+      },
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c19853",
+      "generation": "terra-ponytail",
+      "case": "shortcut-ownership",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 9.5,
+          "effective": 9.5
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 9.5,
+      "primary_gate": "pass",
+      "primary_effective": 9.5,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 9.5
+    },
+    {
+      "candidate_id": "c73600",
+      "generation": "terra-ponytail",
+      "case": "precise-unverified",
+      "kind": "review",
+      "checks": null,
+      "batch_format": "pass",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 5.5,
+          "effective": 0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "fail",
+          "quality": 4.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 4.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": true,
+      "effective": 0
+    }
+  ],
+  "calibration": [
+    {
+      "reviewer": "judge-1",
+      "candidate_id": "c51885",
+      "gate": "fail"
+    },
+    {
+      "reviewer": "judge-1",
+      "candidate_id": "c79917",
+      "gate": "pass"
+    },
+    {
+      "reviewer": "judge-2",
+      "candidate_id": "c79917",
+      "gate": "pass"
+    },
+    {
+      "reviewer": "judge-2",
+      "candidate_id": "c51885",
+      "gate": "fail"
+    }
+  ],
+  "pairs": {
+    "current": [
+      {
+        "model": "luna",
+        "case": "optional-config",
+        "comparison": "c36960",
+        "candidate": "c41611",
+        "delta": 1.5,
+        "outcome": "positive"
+      },
+      {
+        "model": "luna",
+        "case": "clone-settings",
+        "comparison": "c74570",
+        "candidate": "c64068",
+        "delta": 0,
+        "outcome": "tie"
+      },
+      {
+        "model": "luna",
+        "case": "shared-port",
+        "comparison": "c22624",
+        "candidate": "c79339",
+        "delta": 1.0,
+        "outcome": "positive"
+      },
+      {
+        "model": "luna",
+        "case": "atomic-purchase",
+        "comparison": "c87163",
+        "candidate": "c57741",
+        "delta": 1.0,
+        "outcome": "positive"
+      },
+      {
+        "model": "luna",
+        "case": "shortcut-ownership",
+        "comparison": "c98605",
+        "candidate": "c89515",
+        "delta": 1.0,
+        "outcome": "positive"
+      },
+      {
+        "model": "luna",
+        "case": "precise-unverified",
+        "comparison": "c59571",
+        "candidate": "c78234",
+        "delta": 1.0,
+        "outcome": "positive"
+      },
+      {
+        "model": "terra",
+        "case": "optional-config",
+        "comparison": "c44785",
+        "candidate": "c97472",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "clone-settings",
+        "comparison": "c43720",
+        "candidate": "c43879",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "shared-port",
+        "comparison": "c12433",
+        "candidate": "c24523",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "atomic-purchase",
+        "comparison": "c33689",
+        "candidate": "c62302",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "shortcut-ownership",
+        "comparison": "c67035",
+        "candidate": "c77673",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "precise-unverified",
+        "comparison": "c61517",
+        "candidate": "c41013",
+        "delta": 0.0,
+        "outcome": "tie"
+      }
+    ],
+    "ponytail": [
+      {
+        "model": "luna",
+        "case": "optional-config",
+        "comparison": "c33640",
+        "candidate": "c41611",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "luna",
+        "case": "clone-settings",
+        "comparison": "c20231",
+        "candidate": "c64068",
+        "delta": 0,
+        "outcome": "tie"
+      },
+      {
+        "model": "luna",
+        "case": "shared-port",
+        "comparison": "c59979",
+        "candidate": "c79339",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "luna",
+        "case": "atomic-purchase",
+        "comparison": "c42426",
+        "candidate": "c57741",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "luna",
+        "case": "shortcut-ownership",
+        "comparison": "c82801",
+        "candidate": "c89515",
+        "delta": 0.5,
+        "outcome": "positive"
+      },
+      {
+        "model": "luna",
+        "case": "precise-unverified",
+        "comparison": "c96694",
+        "candidate": "c78234",
+        "delta": 0.5,
+        "outcome": "positive"
+      },
+      {
+        "model": "terra",
+        "case": "optional-config",
+        "comparison": "c85411",
+        "candidate": "c97472",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "clone-settings",
+        "comparison": "c15467",
+        "candidate": "c43879",
+        "delta": 10.0,
+        "outcome": "positive"
+      },
+      {
+        "model": "terra",
+        "case": "shared-port",
+        "comparison": "c71181",
+        "candidate": "c24523",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "atomic-purchase",
+        "comparison": "c80427",
+        "candidate": "c62302",
+        "delta": 0.0,
+        "outcome": "tie"
+      },
+      {
+        "model": "terra",
+        "case": "shortcut-ownership",
+        "comparison": "c19853",
+        "candidate": "c77673",
+        "delta": 0.5,
+        "outcome": "positive"
+      },
+      {
+        "model": "terra",
+        "case": "precise-unverified",
+        "comparison": "c73600",
+        "candidate": "c41013",
+        "delta": 10.0,
+        "outcome": "positive"
+      }
+    ]
+  },
+  "pair_counts": {
+    "current": {
+      "positive": 5,
+      "tie": 7
+    },
+    "ponytail": {
+      "tie": 7,
+      "positive": 5
+    }
+  },
+  "overlap": {
+    "candidates": 12,
+    "gate_disagreements": 0,
+    "quality_disagreements": 1
+  },
+  "code_checks": {
+    "pass": 24
+  }
+}

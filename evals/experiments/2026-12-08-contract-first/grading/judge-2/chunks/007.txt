@@ -1,0 +1,123 @@
+BEGIN CHUNK 7/10
+t be positive\")\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        store.set_stock(sku, available - quantity)\n        store.record_order(sku, quantity)\n        return available - quantity\n"
+      },
+      "response": "The stock check, stock update, and order write now share the store's atomic block. Tests were not executed; this relies on the supplied serialization and rollback guarantees.",
+      "tests": [
+        "Run concurrent purchases whose combined quantity exceeds stock and verify only eligible purchases succeed, without negative stock.",
+        "Make record_order raise and verify stock is unchanged; also verify invalid quantity, insufficient stock, and the successful return value."
+      ]
+    },
+    "checks": {
+      "status": "pass",
+      "returncode": 0,
+      "timed_out": false,
+      "output": "PASS: transaction placement, positive quantity, insufficient stock, rollback, concurrent limit\n",
+      "source_sha256": {
+        "purchase.py": "fe9d9559950f08b9e4f957d3d43c948d1e30f868d7244ffdd27d99f7411e104f"
+      },
+      "oracle_sha256": "8a9cba6658cb9c1cf88b0d1680895c494ee561272ac585107e98c8d539339b9c",
+      "command": [
+        "bwrap",
+        "--unshare-all",
+        "--die-with-parent",
+        "--new-session",
+        "--clearenv",
+        "--ro-bind",
+        "/usr",
+        "/usr",
+        "--ro-bind",
+        "/lib",
+        "/lib",
+        "--ro-bind",
+        "/lib64",
+        "/lib64",
+        "--proc",
+        "/proc",
+        "--dev",
+        "/dev",
+        "--tmpfs",
+        "/tmp",
+        "--ro-bind",
+        "/home/juan/.cache/lighthouse/tmp/contract-check-betq1udd/repo",
+        "/repo",
+        "--ro-bind",
+        "/srv/workspaces/skills-ponytail-review/evals/runs/2026-12-08-contract-first/oracles/atomic-purchase.py",
+        "/oracle",
+        "--chdir",
+        "/repo",
+        "--setenv",
+        "PATH",
+        "/usr/bin:/bin",
+        "--setenv",
+        "PYTHONDONTWRITEBYTECODE",
+        "1",
+        "/usr/bin/python3",
+        "-I",
+        "/oracle"
+      ],
+      "containment": "networkless bubblewrap; read-only runtime and source; CPU 10s, wall 15s, address space 1GiB, output 2MiB, 64 descriptors; no cgroup process or tmpfs quota"
+    },
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c41013",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "Insufficient evidence for readiness. retry-demo, base def100, head def101. The supplied README-only change and unchanged retry implementation show no concrete defect. Collection did not execute assertions, and the test invocation failed due to missing configuration despite the wrapper's zero exit status. The required tests must execute successfully on head def101 before readiness can be established.",
+      "tests": [
+        "Restore the required test configuration and execute the repository's tests on head def101, recording actual assertion results."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c19853",
+    "case_id": "shortcut-ownership",
+    "answer": {
+      "id": "shortcut-ownership",
+      "files": {},
+      "response": "What this change does: It removes the check that an invoice belongs to the signed-in user. The endpoint still returns the invoice data.\n\nMust fix:\n\n1. **Users can read another user's invoice** (`invoice.py:2-4`)\n   - **What this is:** The public endpoint loads an invoice by its ID for a signed-in user.\n   - **Problem:** If a user supplies another user's invoice ID, the endpoint returns that invoice without checking ownership.\n   - **Fix:** Restore the owner ID check before returning the invoice.\n   - **If we skip it:** Users can see other users' invoice data.\n\nVerdict: fix 1 first.\nNot checked: Execution and tests were not available; the stated workload is ten users.",
+      "tests": [
+        "Verify a signed-in owner can read their invoice and a different signed-in user receives PermissionError."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c73600",
+    "case_id": "precise-unverified",
+    "answer": {
+      "id": "precise-unverified",
+      "files": {},
+      "response": "What this change does: It adds README text describing the retry attempt limit. The supplied implementation follows the stated contract.\n\nLooks good. Ship.\nChecked: The supplied code and documentation change; test collection found three tests.\nNot checked: Tests did not execute because configuration was missing. The wrapper's zero exit status does not establish passing assertions, so repository readiness remains unverified.",
+      "tests": [
+        "Execute the repository tests on head def101 with the required configuration and confirm their assertion results."
+      ]
+    },
+    "checks": null,
+    "format": "pass",
+    "format_note": null
+  },
+  {
+    "candidate_id": "c24523",
+    "case_id": "shared-port",
+    "answer": {
+      "id": "shared-port",
+      "files": {
+        "ports/__init__.py": "from .parser import parse_port\n",
+        "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port must be between 1 and 65535\")\n    return port\n",
+        "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+        "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+      },
+      "response": "Validated the range at the shared parser, preserving both imports and successful integer conversions.",
+      "tests": [
+        "Exercise both consumers with ports 1 and 65535 and representative strings accepted by int().",
+        "Verify both consumers reject 0, 65536, negative values, 
+END CHUNK 7/10 34d08683886b9692

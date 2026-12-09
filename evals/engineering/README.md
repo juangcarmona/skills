@@ -1,12 +1,12 @@
 # Collection task evaluations
 
-This suite covers sixteen skills for product management, supervised delivery, engineering, security, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
+This suite covers seventeen skills for product management, supervised delivery, engineering, security, repository preparation, and editorial writing. The separate writing corpus covers write-for-llms. This task suite measures observable outcomes through case-specific contract gates and quality criteria. Skills are recipes, so checking that an instruction contains an acronym is not a useful behavioral evaluation.
 
 Retain actual execution evidence under [experiment records](../experiments/README.md) and link reviewed scores from the [version history](../history.md). This guide remains the scoring contract; the experiment record adds provenance and longitudinal publication without changing the skill distribution.
 
 ## Corpus
 
-[cases.json](cases.json) contains 74 tasks covering every evaluated skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
+[cases.json](cases.json) contains 90 tasks covering every evaluated skill. Each includes user input, optional raw files, criteria, and a deliberately invalid calibration response with labeled failed criteria. Contract gates cannot be offset by quality improvements. Other criteria assess usefulness, proportionate complexity, and evidence. These judgments require review; they are not semantic detectors.
 
 Cases cover unsupported solution premises, dependent questions, conflicting requirements, architecture beyond ADRs, migration, canonical artifacts, false DRY, transaction invariants, one-adapter testability, retry contracts, shared-policy extraction, functional idioms, honest PR evidence, coherent scope, stale descriptions, real defects behind green CI, style-only objections, prompt injection, missing or incomplete ArcShape installations, missing ProductShape, product approval boundaries, configured roots, citation drift, brownfield discrepancies, evidence-based priorities, scoped instructions, version-aware agent adapters, setup trust boundaries, natural voice, uncertainty, protected literals, and already-precise prose.
 
@@ -92,3 +92,9 @@ Twenty tasks cover five new skills: refine-backlog, assess-readiness, plan-quali
 The verification cases reuse the trusted retry source and contract tests and add an explicitly synthetic revision receipt. The receipt is input data, not evidence of an actual candidate run. The retry self-test remains a calibration of its known defect and curated correction; no new model execution is implied. Export includes neither negative answers nor review criteria. The suite can compare actual future outputs using the existing evidence-bound scoring mechanism.
 
 These are development cases authored with the skills, not fresh held-out evaluation. Meaning and process usefulness require independent review. Mechanical validation does not establish that a skill improves delivery, preserves every semantic constraint, activates natively, or operates an unattended workflow. See [the validation scope](../results/agile-delivery-v0.1.0.md) and [pending experiments](https://github.com/juangcarmona/skills/issues/4).
+
+## Interface design cases
+
+Eight authored tasks cover task-grounded visual direction, existing design-system preservation, dense operational data, new commercial content, recoverable web forms, native iOS editing, Android adaptation, iPad mixed input, evidence limits, and platform-specific target units. Web input remains web on a phone; native platform guidance remains distinct in a shared framework. The cases include deliberate invalid responses for review calibration.
+
+These tasks contain text and source snippets, not rendered candidate artifacts or device traces. The self-test checks case structure, paired exports, and evidence bindings. It does not judge visual quality, exercise a browser or native runtime, detect semantic defects, or observe user task success. Explicit prompt export includes the complete bundle; it does not qualify native automatic activation or selective reference loading. See the [research](../../docs/interface-design-research.md) and [validation record](../results/design-interfaces-v0.1.0.md). Existing case records and historical scores are preserved.

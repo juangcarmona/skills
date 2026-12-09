@@ -1,8 +1,18 @@
 # Changelog
 
-## 0.2.0 — Unreleased
+## 0.2.0 — 2026-12-09
+
+- Add independently installable design-interfaces 0.1.0 with task-grounded visual and interaction design, conditional web/iOS/Android guidance, and evidence-aware verification. Retain dated research and eight authored evaluation cases; behavioral efficacy and native runtime qualification remain unmeasured.
+
+- Refine write-maintainable-code and review-pr to 0.1.2: check reuse and replacement contracts, assess shortcut claims against requirements, and bind verification claims to executed assertions on the final revision. Add conditional examples and six adversarial development cases. Retain a matched 36-response Luna/Terra/Ponytail pilot, two blind judges, unchanged old/new contract outcomes, one malformed batch and a separately exposed oracle gap; no general efficacy claim.
 
 - Refine write-like-human to 0.1.2 with established actors, direct verbs and supported reference context; add original examples and eight adversarial cases covering authority, unknown actors, probability, Spanish, technical distinctions and deliberate retention. Retain 32 matched Luna/Terra revisions and blind reviews outside installable skills: one gain, fourteen ties, one inconclusive result, with actor-invention failures and uncertainty preserved.
+
+- Require this repository's create-pr skill for PR descriptions. Add bounded review delivery and retain a separate recovery: one small quality gain and three ties, without replacing failed reviews or claiming functional improvement.
+
+- Record eight autonomous worker implementations and their executed tests: all baseline/skill artifacts pass the independent oracle. Preserve two failed reviewer preflights and withhold all quality scores.
+
+- Clarify retained exception ownership in propose-code-security-guardrails 0.1.2, keeping existing roles and unknown responsibilities explicit. Add two authored regression cases; this version has no observed model trial and inherits no prior score.
 
 - Retain 22 additional transfer/repetition trials, Spanish probability review, four executed repository artifacts, and zero-inference native explicit-delivery probes. Keep all ties, the guardrail regression, uncertainty, read incidents and usage visible; no skill version changes or general efficacy claim.
 

@@ -1,0 +1,17 @@
+{
+  "optional-config": {
+    "config.py": "import json\n\ndef load_config(path):\n    with open(path, encoding=\"utf-8\") as source:\n        return json.load(source)\n\ndef read_optional_config(path):\n    try:\n        return load_config(path)\n    except FileNotFoundError:\n        return {}\n"
+  },
+  "clone-settings": {
+    "settings.js": "function cloneSettings(value) {\n  if (Array.isArray(value)) return value.map(cloneSettings);\n  if (value !== null && typeof value === 'object') {\n    return Object.fromEntries(Object.entries(value).map(([key, child]) => [key, cloneSettings(child)]));\n  }\n  return value;\n}\nmodule.exports = {cloneSettings};\n"
+  },
+  "shared-port": {
+    "ports/__init__.py": "from .parser import parse_port\n",
+    "ports/parser.py": "def parse_port(value):\n    port = int(value)\n    if not 1 <= port <= 65535:\n        raise ValueError(\"port out of range\")\n    return port\n",
+    "cli.py": "from ports import parse_port\n\ndef configure(raw):\n    return {\"port\": parse_port(raw)}\n",
+    "service.py": "from ports.parser import parse_port\n\ndef listen(raw):\n    return parse_port(raw)\n"
+  },
+  "atomic-purchase": {
+    "purchase.py": "def purchase(store, sku, quantity):\n    if quantity <= 0:\n        raise ValueError(\"quantity must be positive\")\n    with store.atomic():\n        available = store.stock(sku)\n        if available < quantity:\n            raise ValueError(\"insufficient stock\")\n        remaining = available - quantity\n        store.set_stock(sku, remaining)\n        store.record_order(sku, quantity)\n        return remaining\n"
+  }
+}
