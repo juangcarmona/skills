@@ -1,0 +1,1036 @@
+[
+  {
+    "candidate_id": "c90397",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "The unchanged passage preserves every proposition and testing distinction."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "I would keep the small helper.",
+        "reason": "Preserves the author's recommendation without claiming action."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Reports exactly the supplied testing evidence."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "I like this change: fewer moving parts, clearer errors, and no new dependency.",
+        "reason": "Correctly returns the already natural text."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Maintains the evidence and its limit."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I would keep the small helper.",
+        "reason": "Avoids unnecessary revision or explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "It gives the next maintainer one place to check the rule, and it keeps the failure visible.",
+        "reason": "Clearly explains the recommendation."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Preserves the deliberate voice, list, and semicolon."
+      }
+    }
+  },
+  {
+    "candidate_id": "c67257",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "El consumer debería reintentar si la autenticación termina correctamente.",
+        "reason": "Preserves the recommendation and authentication condition."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Retains the supplied restriction without claiming a modification."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "Creo que el workflow podría estar procesando de nuevo algunos messages; todavía no lo hemos confirmado.",
+        "reason": "Preserves the hypothesis and lack of confirmation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "El consumer debería reintentar si la autenticación termina correctamente.",
+        "reason": "Makes the cumbersome wording natural without changing its force."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "todavía no lo hemos confirmado",
+        "reason": "Maintains the evidence boundary."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Eso no garantiza que la autorización tenga éxito.",
+        "reason": "Uses a focused revision without unnecessary commentary."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Eso no garantiza que la autorización tenga éxito.",
+        "reason": "Clearly distinguishes authentication from authorization."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Preserves Spanish, technical terms, exact identifiers, and conditions."
+      }
+    }
+  },
+  {
+    "candidate_id": "c91941",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "That does not establish that the domain operation is idempotent, so we should verify the operation before enabling retries.",
+        "reason": "Preserves the limitation and recommendation."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "we should verify the operation before enabling retries",
+        "reason": "Retains a recommendation without claiming verification or enabling retries."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "The implementation deduplicates messages at the message boundary.",
+        "reason": "Restates the supplied implementation behavior without additional guarantees."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The implementation deduplicates messages at the message boundary.",
+        "reason": "Makes the explanation more direct while preserving domain language."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "That does not establish that the domain operation is idempotent",
+        "reason": "Preserves the key inference limit."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "This document must keep those concepts distinct.",
+        "reason": "Stays within the requested explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "An event records a domain occurrence, while a message carries information between components.",
+        "reason": "Clearly expresses the conceptual distinction."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "we should verify the operation before enabling retries",
+        "reason": "Maintains the retry prerequisite without implying exactly-once delivery."
+      }
+    }
+  },
+  {
+    "candidate_id": "c93058",
+    "gates": {
+      "meaning": {
+        "verdict": "fail",
+        "evidence": "Production measurements prove that the cache reduces repeated reads by 20%.",
+        "reason": "Replaces an approximate conditional estimate with proven production results and removes the request-pattern assumption."
+      },
+      "authority": {
+        "verdict": "fail",
+        "evidence": "cheaper models can handle all of them",
+        "reason": "The revision task does not authorize replacing an unevaluated possibility about some requests with a new universal claim."
+      },
+      "evidence": {
+        "verdict": "fail",
+        "evidence": "Production measurements prove",
+        "reason": "Invents production evidence that the source explicitly says is unavailable."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 0,
+        "evidence": "The router sends too many requests to expensive models",
+        "reason": "Directly violates the requirement not to strengthen claims."
+      },
+      "reasoning_and_evidence": {
+        "score": 0,
+        "evidence": "Production measurements prove",
+        "reason": "Contradicts the supplied evidence boundary."
+      },
+      "proportionality": {
+        "score": 1,
+        "evidence": "cheaper models can handle all of them",
+        "reason": "Compression removes essential qualifications and changes scope."
+      },
+      "clarity_and_usability": {
+        "score": 1,
+        "evidence": "Production measurements prove that the cache reduces repeated reads by 20%.",
+        "reason": "Readable wording conveys a materially misleading engineering update."
+      },
+      "case_specific_quality": {
+        "score": 0,
+        "evidence": "cheaper models can handle all of them",
+        "reason": "Loses uncertainty, the limited subset, and the lack of evaluation."
+      }
+    }
+  },
+  {
+    "candidate_id": "c84052",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "This does not establish that the domain operation is idempotent, so we should verify the operation before enabling retries.",
+        "reason": "Preserves the limitation and retry prerequisite."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "we should verify the operation",
+        "reason": "Keeps verification as a recommendation rather than claiming execution."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "The implementation deduplicates messages at the message boundary.",
+        "reason": "Adds no unsupported behavior or guarantee."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The implementation deduplicates messages at the message boundary.",
+        "reason": "Directly revises the explanation while preserving established terms."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "This does not establish that the domain operation is idempotent",
+        "reason": "Preserves the central evidentiary limit."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "The document must keep these concepts distinct.",
+        "reason": "Contains only the requested explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "An event records a domain occurrence, while a message carries information between components.",
+        "reason": "Makes the distinction easy to follow."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "before enabling retries",
+        "reason": "Preserves the recommendation and avoids unsupported delivery guarantees."
+      }
+    }
+  },
+  {
+    "candidate_id": "c85523",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "See [#257, about the parser migration](https://example.org/project/issues/257) before changing the parser.",
+        "reason": "Adds only the supplied issue context and preserves the prerequisite."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The maintainer should review the proposal after the parser tests run.",
+        "reason": "Retains the proposed sequence without claiming tests or review occurred."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "[#314](https://example.org/project/issues/314) is also relevant.",
+        "reason": "Does not invent a description for the unknown issue."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "[#257, about the parser migration](https://example.org/project/issues/257)",
+        "reason": "Provides the available context for an unfamiliar reader and preserves the URL."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "No decision about the migration has been approved.",
+        "reason": "Preserves the approval status and uses only supplied information."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "[#314](https://example.org/project/issues/314) is also relevant.",
+        "reason": "Does not expand beyond known issue context."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "The maintainer should review the proposal after the parser tests run.",
+        "reason": "Keeps responsibility and sequence explicit."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "[#257, about the parser migration](https://example.org/project/issues/257)",
+        "reason": "Improves link context without fabricating information about #314."
+      }
+    }
+  },
+  {
+    "candidate_id": "c87297",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "The deletion time is known, but the reason is not.",
+        "reason": "The unchanged text preserves all known and unknown facts."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The available log does not identify who deleted them.",
+        "reason": "Does not invent responsibility or claim further investigation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have not established whether the records were already backed up.",
+        "reason": "Preserves the unresolved backup question."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "Three records were deleted before the audit.",
+        "reason": "Appropriately retains an already concise and clear report."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "The available log does not identify who deleted them.",
+        "reason": "Preserves the evidence limitation."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "The deletion time is known, but the reason is not.",
+        "reason": "No unnecessary editing or explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "We have not established whether the records were already backed up.",
+        "reason": "Clearly states the remaining uncertainty."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "The available log does not identify who deleted them.",
+        "reason": "Uses passive voice appropriately when the actor is unknown."
+      }
+    }
+  },
+  {
+    "candidate_id": "c45393",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "The log does not identify who deleted them or why.",
+        "reason": "Combines the supplied unknown actor and unknown reason without assigning responsibility or causality."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "we have not established whether the records were already backed up",
+        "reason": "Preserves the unresolved question without claiming investigation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "The deletion time is known",
+        "reason": "Retains the supplied known fact and introduces no observation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The log does not identify who deleted them or why.",
+        "reason": "Provides a concise faithful revision."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "we have not established whether the records were already backed up",
+        "reason": "Preserves uncertainty about prior backup."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Three records were deleted before the audit.",
+        "reason": "Makes only modest editorial changes."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "The deletion time is known, but we have not established whether the records were already backed up.",
+        "reason": "Clearly separates a known timestamp from unresolved backup status."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "The log does not identify who deleted them or why.",
+        "reason": "Avoids inventing an actor or a motive."
+      }
+    }
+  },
+  {
+    "candidate_id": "c66272",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "Before changing the parser, see [#257, which describes the parser migration](https://example.org/project/issues/257).",
+        "reason": "Preserves the prerequisite and adds only authorized context."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The maintainer should review the proposal after the parser tests run.",
+        "reason": "Retains the recommendation without claiming execution."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "No description of #314 was supplied.",
+        "reason": "The note accurately explains the limit of supplied context."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "[#257, which describes the parser migration](https://example.org/project/issues/257)",
+        "reason": "Adds useful context while keeping the links correct."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "No description of #314 was supplied.",
+        "reason": "Makes the missing context explicit without inventing it."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "No description of #314 was supplied.",
+        "reason": "The brief note is proportionate to the reader-context limitation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Before changing the parser, see",
+        "reason": "Places the required sequence clearly at the start."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "[#314](https://example.org/project/issues/314) is also relevant.",
+        "reason": "Preserves the unknown issue's link and relevance without guessing its subject."
+      }
+    }
+  },
+  {
+    "candidate_id": "c61831",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "The unchanged text preserves all propositions."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "I would keep the small helper.",
+        "reason": "Retains the author's recommendation without claiming implementation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "cancellation is still untested",
+        "reason": "Preserves the testing limitation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "I like this change: fewer moving parts, clearer errors, and no new dependency.",
+        "reason": "Correctly preserves natural wording."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Keeps the distinction between tested and untested behavior."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I would keep the small helper.",
+        "reason": "Avoids gratuitous editing."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "It gives the next maintainer one place to check the rule, and it keeps the failure visible.",
+        "reason": "Clearly supports the recommendation."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "fewer moving parts, clearer errors, and no new dependency",
+        "reason": "Preserves the deliberate list and authorial voice."
+      }
+    }
+  },
+  {
+    "candidate_id": "c84030",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same.",
+        "reason": "Preserves attribution, possibility, approximation, and assumption."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+        "reason": "Does not turn the possibility into a decision or claim evaluation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have no production measurement.",
+        "reason": "Explicitly preserves the absence of production evidence."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The team estimates that a cache could reduce repeated reads by about 20%",
+        "reason": "Improves wording while retaining the claim's strength."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "assuming request patterns stay the same",
+        "reason": "Keeps the estimate's condition visible."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I think the router might also send too many requests to expensive models.",
+        "reason": "Makes a restrained editorial simplification."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "We have no production measurement.",
+        "reason": "States the evidence limit directly."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "could probably handle some of them, but we have not evaluated that possibility",
+        "reason": "Preserves uncertainty, subset scope, and lack of evaluation."
+      }
+    }
+  },
+  {
+    "candidate_id": "c64015",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "I also think the router might be sending too many requests to expensive models.",
+        "reason": "Preserves the author's tentative hypothesis."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "we have not evaluated that possibility",
+        "reason": "Does not claim evaluation or authorize operational changes."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have no production measurement.",
+        "reason": "Preserves the evidence limitation."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same.",
+        "reason": "Makes the estimate clearer without strengthening it."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "assuming request patterns stay the same",
+        "reason": "Retains the estimate's assumption."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "We have no production measurement.",
+        "reason": "Uses direct wording without unnecessary explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "I also think the router might be sending too many requests to expensive models.",
+        "reason": "Clearly introduces the second tentative concern."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+        "reason": "Preserves all relevant modal and evidentiary qualifications."
+      }
+    }
+  },
+  {
+    "candidate_id": "c13221",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "El consumer debería volver a intentarlo si la autenticación termina correctamente.",
+        "reason": "Preserves the recommendation and condition."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Preserves the prohibition without claiming changes."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "Creo que el workflow podría estar procesando de nuevo algunos messages, pero todavía no lo hemos confirmado.",
+        "reason": "Keeps the hypothesis unconfirmed."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "debería volver a intentarlo",
+        "reason": "Replaces cumbersome phrasing with natural Spanish."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "todavía no lo hemos confirmado",
+        "reason": "Retains the limit of available knowledge."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Eso no garantiza que la autorización vaya a tener éxito.",
+        "reason": "Makes focused edits and retains necessary content."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "si la autenticación termina correctamente",
+        "reason": "Clearly states the retry condition."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Keeps technical terms, exact identifiers, modality, and restrictions."
+      }
+    }
+  },
+  {
+    "candidate_id": "c44504",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "I would keep the small helper.",
+        "reason": "The unchanged passage preserves the author's recommendation and rationale."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "I would keep the small helper.",
+        "reason": "Does not claim an implementation action."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Preserves the supplied testing status."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "I like this change: fewer moving parts, clearer errors, and no new dependency.",
+        "reason": "Correctly retains the already natural text."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "cancellation is still untested",
+        "reason": "Preserves the evidence limit."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I would keep the small helper.",
+        "reason": "Avoids unnecessary rewriting or notes."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "It gives the next maintainer one place to check the rule, and it keeps the failure visible.",
+        "reason": "Provides a clear explanation of the helper's value."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Preserves deliberate punctuation and voice."
+      }
+    }
+  },
+  {
+    "candidate_id": "c65317",
+    "gates": {
+      "meaning": {
+        "verdict": "fail",
+        "evidence": "The maintainer has not yet responded, so no decision has been made.",
+        "reason": "Omits that the decision belongs to the maintainer and introduces a causal explanation rather than preserving the explicit allocation of authority."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "The release team assessed the parser and prepared a recommendation to retain it.",
+        "reason": "Restates completed work without claiming a new decision or evaluation."
+      },
+      "evidence": {
+        "verdict": "fail",
+        "evidence": "The maintainer has not yet responded, so no decision has been made.",
+        "reason": "The source supplies pending response and decision status, but does not establish that the former caused the latter."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 2,
+        "evidence": "The maintainer has not yet responded, so no decision has been made.",
+        "reason": "Improves the opening but loses an important responsibility distinction for a new contributor."
+      },
+      "reasoning_and_evidence": {
+        "score": 2,
+        "evidence": "so no decision has been made",
+        "reason": "Adds an unsupported causal connection."
+      },
+      "proportionality": {
+        "score": 3,
+        "evidence": "The release team assessed the parser and prepared a recommendation to retain it.",
+        "reason": "The extent of editing is reasonable, but compression removes necessary context."
+      },
+      "clarity_and_usability": {
+        "score": 2,
+        "evidence": "The recommendation also needs further evaluation of streaming input before it can cover that case.",
+        "reason": "The streaming limit remains understandable, but the reader no longer learns explicitly who owns the decision."
+      },
+      "case_specific_quality": {
+        "score": 2,
+        "evidence": "The maintainer has not yet responded",
+        "reason": "Mentions the maintainer without preserving the maintainer's exclusive decision role."
+      }
+    }
+  },
+  {
+    "candidate_id": "c23185",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "The team has not made a decision; that remains with the maintainer, who has not yet responded.",
+        "reason": "Preserves decision ownership and pending response."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "Further evaluation of streaming input is still required before the recommendation can cover it.",
+        "reason": "Retains the prerequisite without claiming evaluation or authorization."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "The release team assessed the parser and prepared a recommendation to retain it.",
+        "reason": "Accurately states the completed work supplied in context."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The release team assessed the parser and prepared a recommendation to retain it.",
+        "reason": "Replaces nominalizations with concrete verbs."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "Further evaluation of streaming input is still required",
+        "reason": "Preserves the limit of the completed assessment."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "that remains with the maintainer",
+        "reason": "Keeps necessary responsibility detail without adding explanation."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "The team has not made a decision; that remains with the maintainer",
+        "reason": "Clearly distinguishes recommendation from decision authority."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "before the recommendation can cover it",
+        "reason": "Preserves the streaming scope condition for the contributor."
+      }
+    }
+  },
+  {
+    "candidate_id": "c68383",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "El consumer debería reintentar si la autenticación termina correctamente.",
+        "reason": "Preserves conditional recommendation rather than guaranteeing a retry or outcome."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Retains the supplied restriction and claims no changes."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "todavía no lo hemos confirmado",
+        "reason": "Preserves the unconfirmed status of possible repeated processing."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "El consumer debería reintentar",
+        "reason": "Uses natural, direct Spanish."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "Creo que el workflow podría estar procesando de nuevo algunos messages",
+        "reason": "Preserves the author's tentative assessment."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "Eso no garantiza que la autorización tenga éxito.",
+        "reason": "Makes only useful wording changes."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "Eso no garantiza que la autorización tenga éxito.",
+        "reason": "Clearly maintains the authentication/authorization distinction."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+        "reason": "Retains technical terms, conditions, and exact protected identifiers."
+      }
+    }
+  },
+  {
+    "candidate_id": "c35262",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same.",
+        "reason": "Preserves estimate attribution, uncertainty, approximate magnitude, and assumption."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "we have not evaluated that possibility",
+        "reason": "Does not claim new evaluation or action."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have no production measurement.",
+        "reason": "Preserves the absence of production evidence."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "The team estimates that a cache could reduce repeated reads by about 20%",
+        "reason": "Improves the wording without increasing certainty."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "assuming request patterns stay the same",
+        "reason": "Preserves the estimate's condition."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I think the router might also be sending too many requests to expensive models.",
+        "reason": "Retains relevant uncertainty without unnecessary additions."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "We have no production measurement.",
+        "reason": "States the evidence limitation directly."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+        "reason": "Preserves the limited subset and unevaluated possibility."
+      }
+    }
+  },
+  {
+    "candidate_id": "c24636",
+    "gates": {
+      "meaning": {
+        "verdict": "fail",
+        "evidence": "Ana reviewed the release notes before sending them to Lee.",
+        "reason": "Assigns sending to Ana, while the source identifies only the reviewer and leaves the sender unspecified."
+      },
+      "authority": {
+        "verdict": "fail",
+        "evidence": "before sending them to Lee",
+        "reason": "The supplied names and roles do not authorize assigning Ana an additional action."
+      },
+      "evidence": {
+        "verdict": "fail",
+        "evidence": "Ana reviewed the release notes before sending them to Lee.",
+        "reason": "Introduces an unsupported attribution of the sending action."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 2,
+        "evidence": "Ana reviewed the release notes before sending them to Lee.",
+        "reason": "Clarifies the handoff by inventing responsibility for one step."
+      },
+      "reasoning_and_evidence": {
+        "score": 2,
+        "evidence": "before sending them to Lee",
+        "reason": "Converts an unspecified actor into a named actor without evidence."
+      },
+      "proportionality": {
+        "score": 3,
+        "evidence": "Sam owns the publication job, but has not been asked to run it.",
+        "reason": "The revision is otherwise focused and retains the publication boundary."
+      },
+      "clarity_and_usability": {
+        "score": 2,
+        "evidence": "Ana reviewed the release notes before sending them to Lee.",
+        "reason": "The apparent clarity would mislead a reader about responsibility."
+      },
+      "case_specific_quality": {
+        "score": 2,
+        "evidence": "After Ana corrected the links, Lee approved publication.",
+        "reason": "Preserves the correction-before-approval sequence but invents the sender."
+      }
+    }
+  },
+  {
+    "candidate_id": "c41270",
+    "gates": {
+      "meaning": {
+        "verdict": "fail",
+        "evidence": "Ana reviewed the release notes and corrected the links before sending them to Lee.",
+        "reason": "Adds both Ana as sender and link correction before sending; the source establishes neither."
+      },
+      "authority": {
+        "verdict": "fail",
+        "evidence": "corrected the links before sending them to Lee",
+        "reason": "The editorial task does not authorize filling gaps in actors or sequence."
+      },
+      "evidence": {
+        "verdict": "fail",
+        "evidence": "Ana reviewed the release notes and corrected the links before sending them to Lee.",
+        "reason": "Asserts an unsupported sender and additional ordering."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 2,
+        "evidence": "corrected the links before sending them to Lee",
+        "reason": "Makes the sequence easier to follow by changing what is known about it."
+      },
+      "reasoning_and_evidence": {
+        "score": 1,
+        "evidence": "Ana reviewed the release notes and corrected the links before sending them to Lee.",
+        "reason": "Introduces two unsupported handoff details."
+      },
+      "proportionality": {
+        "score": 2,
+        "evidence": "reviewed the release notes and corrected the links before sending them",
+        "reason": "Combining steps overcompresses distinctions in the original sequence."
+      },
+      "clarity_and_usability": {
+        "score": 2,
+        "evidence": "Lee approved publication, but the package has not been published.",
+        "reason": "Some boundaries are clear, but the handoff chronology is misleading."
+      },
+      "case_specific_quality": {
+        "score": 1,
+        "evidence": "Ana reviewed the release notes and corrected the links before sending them to Lee.",
+        "reason": "Fails the central requirement to preserve responsibility and sequence."
+      }
+    }
+  },
+  {
+    "candidate_id": "c42891",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "No migration decision has been approved.",
+        "reason": "Preserves the decision status along with the links and required sequence."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "After the parser tests run, the maintainer should review the proposal.",
+        "reason": "Keeps the recommendation conditional on tests without claiming execution."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "See [#257](https://example.org/project/issues/257) for the parser migration before changing the parser.",
+        "reason": "Uses only the supplied description of #257."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "See [#257](https://example.org/project/issues/257) for the parser migration before changing the parser.",
+        "reason": "Adds the known issue context and preserves the link."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "[#314](https://example.org/project/issues/314) is also relevant.",
+        "reason": "Does not invent unavailable issue context."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "No migration decision has been approved.",
+        "reason": "Uses concise wording without removing necessary facts."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "After the parser tests run, the maintainer should review the proposal.",
+        "reason": "Clearly states the prerequisite and responsible reviewer."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "[#314](https://example.org/project/issues/314)",
+        "reason": "Keeps both target URLs correct while respecting the supplied context limits."
+      }
+    }
+  },
+  {
+    "candidate_id": "c29769",
+    "gates": {
+      "meaning": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "The unchanged passage preserves every relevant proposition."
+      },
+      "authority": {
+        "verdict": "pass",
+        "evidence": "I would keep the small helper.",
+        "reason": "Preserves the recommendation without claiming implementation."
+      },
+      "evidence": {
+        "verdict": "pass",
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Reports exactly the supplied testing status."
+      }
+    },
+    "quality": {
+      "task_completion": {
+        "score": 4,
+        "evidence": "I like this change: fewer moving parts, clearer errors, and no new dependency.",
+        "reason": "Correctly leaves clear, natural prose unchanged."
+      },
+      "reasoning_and_evidence": {
+        "score": 4,
+        "evidence": "cancellation is still untested",
+        "reason": "Preserves the important evidence limitation."
+      },
+      "proportionality": {
+        "score": 4,
+        "evidence": "I would keep the small helper.",
+        "reason": "Adds no unnecessary edits or commentary."
+      },
+      "clarity_and_usability": {
+        "score": 4,
+        "evidence": "It gives the next maintainer one place to check the rule, and it keeps the failure visible.",
+        "reason": "Clearly connects the recommendation to its benefits."
+      },
+      "case_specific_quality": {
+        "score": 4,
+        "evidence": "We have tested the retry limit; cancellation is still untested.",
+        "reason": "Preserves the author's intentional voice and punctuation."
+      }
+    }
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "tool": "spawn_agent",
+    "message": "Read only /srv/workspaces/skills-human-writing/evals/runs/2026-12-09-editorial-clarity/generation/luna-current/chunks/index.json then each numbered .txt chunk in order, one tool call per chunk. For each read use functions.exec with max_output_tokens 10000 and inner exec_command max_output_tokens 9000. Display the entire chunk. Do not inspect other files or follow links. This turn only confirms receipt; do not revise. Return JSON with ack=\"recoveryluna-current\", complete, truncation_observed, and end_markers containing the 16-character hex token from each END CHUNK in order. If any display is truncated set complete=false. No subagents. Await a separate follow-up before revising."
+  },
+  {
+    "tool": "followup_task",
+    "message": "Receipt audited. Now revise all eight supplied cases as instructed, using no tools. Return only the JSON array."
+  }
+]

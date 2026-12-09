@@ -1,0 +1,10 @@
+{
+  "ack": "recoveryjudge-1",
+  "complete": true,
+  "truncation_observed": false,
+  "end_markers": [
+    "40318db97a1e29b5",
+    "ed7a576f74a0bb52",
+    "cea3e03651d1f46d"
+  ]
+}

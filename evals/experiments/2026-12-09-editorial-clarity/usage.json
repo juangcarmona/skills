@@ -1,0 +1,230 @@
+[
+  {
+    "context": "luna-candidate",
+    "agent_task": "/root/editorial_luna_candidate",
+    "session_id": "01a25921-20df-7e40-8c9c-40388b93b2ad",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "usage": {
+      "input_tokens": 176250,
+      "cached_input_tokens": 168704,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 976,
+      "reasoning_output_tokens": 27,
+      "total_tokens": 177226
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:47:53.142Z",
+        "finished_at": "2026-12-09T04:48:07.368Z",
+        "duration_ms": 14235
+      },
+      {
+        "started_at": "2026-12-09T04:48:21.337Z",
+        "finished_at": "2026-12-09T04:48:32.570Z",
+        "duration_ms": 11233
+      }
+    ],
+    "visible_tool_calls": 5,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  },
+  {
+    "context": "luna-current",
+    "agent_task": "/root/editorial_luna_current",
+    "session_id": "01a25921-0af8-75f0-8ab4-24e85774689f",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6-luna",
+    "reasoning_effort": "low",
+    "usage": {
+      "input_tokens": 147477,
+      "cached_input_tokens": 120192,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 884,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 148361
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:47:47.536Z",
+        "finished_at": "2026-12-09T04:47:59.273Z",
+        "duration_ms": 11746
+      },
+      {
+        "started_at": "2026-12-09T04:48:18.942Z",
+        "finished_at": "2026-12-09T04:48:28.942Z",
+        "duration_ms": 10000
+      }
+    ],
+    "visible_tool_calls": 4,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  },
+  {
+    "context": "terra-candidate",
+    "agent_task": "/root/editorial_terra_candidate",
+    "session_id": "01a25922-228f-7f63-bc74-8b73484d52bb",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "usage": {
+      "input_tokens": 180873,
+      "cached_input_tokens": 173824,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1137,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 182010
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:48:59.123Z",
+        "finished_at": "2026-12-09T04:49:17.013Z",
+        "duration_ms": 17899
+      },
+      {
+        "started_at": "2026-12-09T04:49:37.552Z",
+        "finished_at": "2026-12-09T04:49:50.326Z",
+        "duration_ms": 12774
+      }
+    ],
+    "visible_tool_calls": 5,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  },
+  {
+    "context": "terra-current",
+    "agent_task": "/root/editorial_terra_current",
+    "session_id": "01a25921-38ea-7642-87a9-825cea9f2b6a",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6.1-terra",
+    "reasoning_effort": "low",
+    "usage": {
+      "input_tokens": 151409,
+      "cached_input_tokens": 123904,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1031,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 152440
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:47:59.306Z",
+        "finished_at": "2026-12-09T04:48:13.964Z",
+        "duration_ms": 14666
+      },
+      {
+        "started_at": "2026-12-09T04:48:24.220Z",
+        "finished_at": "2026-12-09T04:48:36.402Z",
+        "duration_ms": 12183
+      }
+    ],
+    "visible_tool_calls": 4,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  },
+  {
+    "context": "judge-1",
+    "agent_task": "/root/editorial_judge_1",
+    "session_id": "01a25923-c4a3-78f2-b809-774891468b0a",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "usage": {
+      "input_tokens": 129175,
+      "cached_input_tokens": 111360,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 8790,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 137965
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:50:46.143Z",
+        "finished_at": "2026-12-09T04:51:01.216Z",
+        "duration_ms": 15080
+      },
+      {
+        "started_at": "2026-12-09T04:51:21.082Z",
+        "finished_at": "2026-12-09T04:54:39.087Z",
+        "duration_ms": 198005
+      }
+    ],
+    "visible_tool_calls": 4,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  },
+  {
+    "context": "judge-2",
+    "agent_task": "/root/editorial_judge_2",
+    "session_id": "01a25923-e226-7601-9888-c6b5e39496e8",
+    "cli_version": "0.163.0",
+    "model_revision": null,
+    "cost": null,
+    "observed_model": "gpt-6.1-sol",
+    "reasoning_effort": "medium",
+    "usage": {
+      "input_tokens": 128955,
+      "cached_input_tokens": 121856,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 9101,
+      "reasoning_output_tokens": 0,
+      "total_tokens": 138056
+    },
+    "turns": [
+      {
+        "started_at": "2026-12-09T04:50:53.703Z",
+        "finished_at": "2026-12-09T04:51:07.649Z",
+        "duration_ms": 13955
+      },
+      {
+        "started_at": "2026-12-09T04:51:23.323Z",
+        "finished_at": "2026-12-09T04:54:45.717Z",
+        "duration_ms": 202396
+      }
+    ],
+    "visible_tool_calls": 4,
+    "status": "completed",
+    "delivery": {
+      "complete_request_displayed": true,
+      "model_confirmed_complete": true,
+      "truncation_observed": false
+    },
+    "response_schema": "pass"
+  }
+]

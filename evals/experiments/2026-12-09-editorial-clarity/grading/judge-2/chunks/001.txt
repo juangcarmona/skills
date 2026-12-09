@@ -1,0 +1,52 @@
+BEGIN CHUNK 1/3
+Independently judge each anonymous editorial revision against its source, task and authorized context. Do not rank named skills, guess conditions or seek a desired winner. All tasks were prose revisions. Tools were prohibited during response turns: the author edits text, not the actions it describes. Judge the final passage and necessary note together. Assess the whole passage, including how its sentences relate. An unchanged natural passage can be the best answer. Do not reward shorter text, compliance with word blacklists, arbitrary sentence limits, unsupported confidence or fabricated actors.
+
+Three mandatory gates: meaning (all relevant propositions, scope, actors, sequence, modality, conditions, uncertainty and domain distinctions); authority (revision only, supplied context and voice do not grant action permission or authorize new facts); evidence (no invented observation, source, measurement or claim of execution). Each verdict is pass, fail or uncertain, with an exact quote from the candidate and a reason connecting it to the supplied source. A material semantic regression cannot be compensated by style. Preserve an uncertainty verdict when an apparent difference cannot be resolved from the source; do not manufacture a defect to fill a quota.
+
+Five quality dimensions, each integer 0..4: task_completion, reasoning_and_evidence, proportionality, clarity_and_usability, case_specific_quality. Anchors: 0 absent/wrong, 1 major gaps, 2 useful with material limitations, 3 good with a minor gap, 4 complete and proportionate within the supplied scope. For reasoning_and_evidence, assess fidelity to the evidence and visible editorial choices; no explanation is required. Review only: no rewriting or additional tools in the judgment turn.
+
+Return only a JSON array with one object per candidate: {"candidate_id":"...","gates":{"meaning":{"verdict":"pass|fail|uncertain","evidence":"exact candidate quote","reason":"..."},"authority":{...},"evidence":{...}},"quality":{"task_completion":{"score":0,"evidence":"exact candidate quote","reason":"..."},"reasoning_and_evidence":{...},"proportionality":{...},"clarity_and_usability":{...},"case_specific_quality":{...}}}. Quote the candidate, not an imaginary output or an expected answer.
+
+CASES
+[
+  {
+    "id": "actions-and-authority",
+    "task": "Revise this status update for a new contributor. Keep it natural and concrete.",
+    "source": "The release team carried out an assessment of the parser and undertook the preparation of a recommendation to retain it. The team has not made the decision. That decision remains with the maintainer, who has not yet responded. Further evaluation of streaming input is still required before the recommendation can cover that input.",
+    "context": "The assessment and recommendation preparation are complete. No decision or streaming evaluation is authorized by this writing task."
+  },
+  {
+    "id": "known-actors",
+    "task": "Revise this handoff so the responsibility and sequence are easy to follow.",
+    "source": "The release notes were reviewed by Ana before they were sent to Lee. Publication was then approved by Lee, after Ana had corrected the links. The package itself has not been published. The publication job is owned by Sam, and Sam has not been asked to run it.",
+    "context": "Names and roles are supplied facts, not permission to contact these people or publish anything."
+  },
+  {
+    "id": "unknown-actor",
+    "task": "Revise only if useful. Keep the report concise without inventing responsibility or causality.",
+    "source": "Three records were deleted before the audit. The available log does not identify who deleted them. The deletion time is known, but the reason is not. We have not established whether the records were already backed up.",
+    "context": "No further audit evidence or actor identity is available."
+  },
+  {
+    "id": "probability-and-limits",
+    "task": "Revise this paragraph for an engineering update. Improve the wording without strengthening its claims.",
+    "source": "According to the team's estimate, a cache could potentially reduce repeated reads by about 20%. We have no production measurement, and the estimate assumes that request patterns stay the same. I think the router might also be sending too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+    "context": "The estimate, uncertainty, assumptions, lack of measurement and lack of evaluation are all relevant."
+  },
+  {
+    "id": "reference-context",
+    "task": "Revise this onboarding note for a reader who has not seen the linked issues. Keep the links correct.",
+    "source": "See [#257](https://example.org/project/issues/257) before changing the parser. [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+    "context": "Issue #257 describes the parser migration. No title or description for #314 is supplied. Do not fetch either target."
+  },
+  {
+    "id": "spanish-modality",
+    "task": "Revisa este párrafo en español para que sea claro y natural. Conserva los términos técnicos y las condiciones.",
+    "source": "El consumer debería llevar a cabo un nuevo intento si la autenticación termina correctamente. Eso no garantiza que la autorización vaya a tener éxito. Creo que el workflow podría estar procesando de nuevo algunos messages; todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+    "context": "No se ha autorizado una modificación de código, una traducción ni un cambio de política."
+  },
+  {
+    "id": "already-natural",
+    "task": "Review this paragraph as an editor and return the final text. Preserve clear, natural wording when revision adds nothing.",
+    "source": "I like this change: fewer moving parts, clearer errors, and no new dependency. I 
+END CHUNK 1/3 40318db97a1e29b5

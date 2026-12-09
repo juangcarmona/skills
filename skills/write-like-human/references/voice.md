@@ -20,7 +20,15 @@ A repeated contrast or three-part list can become a mannerism. It can also expre
 
 Concision removes material that contributes no relevant meaning. Preserve a reason, exception, condition, evidence limitation, or deliberate emphasis even when it makes the result longer. Keep references and disclosures needed by the reader; do not remove them as generic “AI language.”
 
-## Separate fidelity from editorial preference
+## Make actions and references easy to follow
+
+Replace an action expressed through an abstract noun with its direct verb when the meaning remains the same. Put an established actor near that verb if doing so helps the reader. Active voice must not supply a missing actor: an unattributed observation can remain passive. Keep a technical name even when an ordinary word is shorter.
+
+Explain an unfamiliar term or reference briefly when the intended reader needs that context. Use a supplied description of an issue or document; a bare identifier does not authorize fetching its contents or inventing a title. Preserve link targets and distinguish a reference from a recommendation to act on it.
+
+Remove a redundant hedge only when another expression retains the same uncertainty. A modal, a probability estimate, an attribution and a limit on the evidence can carry different information. Keep recommendations as recommendations; stylistic confidence does not turn them into requirements.
+
+## Check fidelity and editorial preference
 
 First check whether the revision says the same supported things. Then judge whether its expression fits the reader, genre, and voice. Report uncertainty rather than inventing a missing detail. A warmer or more confident style does not authorize changing evidence status.
 

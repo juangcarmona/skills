@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/editorial_judge_1",
+  "session_id": "01a25923-c4a3-78f2-b809-774891468b0a",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6.1-sol",
+  "reasoning_effort": "medium",
+  "usage": {
+    "input_tokens": 129175,
+    "cached_input_tokens": 111360,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 8790,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 137965
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-09T04:50:46.143Z",
+      "finished_at": "2026-12-09T04:51:01.216Z",
+      "duration_ms": 15080
+    },
+    {
+      "started_at": "2026-12-09T04:51:21.082Z",
+      "finished_at": "2026-12-09T04:54:39.087Z",
+      "duration_ms": 198005
+    }
+  ],
+  "visible_tool_calls": 4,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}

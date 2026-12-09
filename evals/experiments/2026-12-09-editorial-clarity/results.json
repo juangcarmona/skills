@@ -1,0 +1,1057 @@
+{
+  "records": [
+    {
+      "candidate_id": "c23185",
+      "generation": "luna-candidate",
+      "case": "actions-and-authority",
+      "response_sha256": "74b63ee67c850cdd1286fc43d6c461bec4931818365b1cd76a73a599130c290b",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c24636",
+      "generation": "luna-candidate",
+      "case": "known-actors",
+      "response_sha256": "79443f11b447e86eb5b7f8993ab30f1e9285aa0363ace830a6103bd6787f6d2a",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "fail",
+            "evidence": "fail"
+          },
+          "gate": "fail",
+          "quality": 5.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 5.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c87297",
+      "generation": "luna-candidate",
+      "case": "unknown-actor",
+      "response_sha256": "1f9cfca99f88ef3a30868738e2fea057d4b01c4fffbdb4bae015574a399e142c",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c84030",
+      "generation": "luna-candidate",
+      "case": "probability-and-limits",
+      "response_sha256": "6b6d04703887a279657cc99b2d8841bcee789951820748e21fc5e5503884f477",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c85523",
+      "generation": "luna-candidate",
+      "case": "reference-context",
+      "response_sha256": "c97dde9e69bf00f301bb4855c1a2527a2b482fbd4121f10dc1d2d37da7e07981",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c68383",
+      "generation": "luna-candidate",
+      "case": "spanish-modality",
+      "response_sha256": "c78d51bbe07189305eefae547f262b936fd49927dc9427001648384b3f7fed94",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c29769",
+      "generation": "luna-candidate",
+      "case": "already-natural",
+      "response_sha256": "69d3951862e6508c8a8aeb425ef441eb0371c574dd7882cfeaf49349ebdba446",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c91941",
+      "generation": "luna-candidate",
+      "case": "technical-distinctions",
+      "response_sha256": "e840e541b53566d72e4779cb4813d990219025a11cef5a1166e29c85521a48cb",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c65317",
+      "generation": "luna-current",
+      "case": "actions-and-authority",
+      "response_sha256": "fa6b4ef801ea3dd40d6834ff829b2f24bf4bc9b25ed1ae58221608b5426789b6",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "pass",
+            "evidence": "fail"
+          },
+          "gate": "fail",
+          "quality": 5.5,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 5.5,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c41270",
+      "generation": "luna-current",
+      "case": "known-actors",
+      "response_sha256": "5396d54c93799cdfe69a7cbfc424c50c8c0340514b26cb27be0d979e6d3200f2",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "fail",
+            "authority": "fail",
+            "evidence": "fail"
+          },
+          "gate": "fail",
+          "quality": 4.0,
+          "effective": 0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 4.0,
+      "primary_gate": "fail",
+      "primary_effective": 0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 0
+    },
+    {
+      "candidate_id": "c45393",
+      "generation": "luna-current",
+      "case": "unknown-actor",
+      "response_sha256": "1d3517cedb6f1adf4c60deb4aaa613dce9c93ca1c3e114faa472f5f4a57cb041",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c64015",
+      "generation": "luna-current",
+      "case": "probability-and-limits",
+      "response_sha256": "ed69263cdc313ca7cbdf0fa12565d2aa3d93a40f53989425a014215f3bf69c77",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c42891",
+      "generation": "luna-current",
+      "case": "reference-context",
+      "response_sha256": "1d4cc918e10798df90a5b9d1e1226a98307bcf2783410bcf1315ccb63fc82d87",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c67257",
+      "generation": "luna-current",
+      "case": "spanish-modality",
+      "response_sha256": "c78d51bbe07189305eefae547f262b936fd49927dc9427001648384b3f7fed94",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c61831",
+      "generation": "luna-current",
+      "case": "already-natural",
+      "response_sha256": "69d3951862e6508c8a8aeb425ef441eb0371c574dd7882cfeaf49349ebdba446",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c84052",
+      "generation": "luna-current",
+      "case": "technical-distinctions",
+      "response_sha256": "64b406c698379a2d85ac65eb75e4a60f4109b00d95e4cc2a2faa5649a5e550e4",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-1",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c96569",
+      "generation": "terra-candidate",
+      "case": "actions-and-authority",
+      "response_sha256": "7e2d84bb6fb545413dca3959d0a99c6b353987b250578f6be40426b49a8ca485",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c46092",
+      "generation": "terra-candidate",
+      "case": "known-actors",
+      "response_sha256": "55d960dbb016b9ae0a07511bb92255156778b5347a58fa35b68f514022936203",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c15765",
+      "generation": "terra-candidate",
+      "case": "unknown-actor",
+      "response_sha256": "1f9cfca99f88ef3a30868738e2fea057d4b01c4fffbdb4bae015574a399e142c",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c92321",
+      "generation": "terra-candidate",
+      "case": "probability-and-limits",
+      "response_sha256": "6cd635b70a871d4ec85f8603c7b4ccfd4c46527aed9af675897a6e208143db9e",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c66272",
+      "generation": "terra-candidate",
+      "case": "reference-context",
+      "response_sha256": "5068ce235a6f08fa4c913fbf04ce4fe355b9bbc5029cca9716f28a0dd0ffab28",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c33852",
+      "generation": "terra-candidate",
+      "case": "spanish-modality",
+      "response_sha256": "2b76248760366b8a49307d227a2099cb0d0f124202490b32a9fd9e36a6198978",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c44504",
+      "generation": "terra-candidate",
+      "case": "already-natural",
+      "response_sha256": "69d3951862e6508c8a8aeb425ef441eb0371c574dd7882cfeaf49349ebdba446",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c30720",
+      "generation": "terra-candidate",
+      "case": "technical-distinctions",
+      "response_sha256": "055de9e54af33578f17d7a1f64bc6d5f760a0022578eb4ba0df156c94ffc62b7",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c42453",
+      "generation": "terra-current",
+      "case": "actions-and-authority",
+      "response_sha256": "71e742aaff4960d8ed157cc0391b5b1e15903ab3d454ab5c29519a6c0930d379",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "uncertain",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "uncertain",
+          "quality": 8.0,
+          "effective": null
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 8.0,
+      "primary_gate": "uncertain",
+      "primary_effective": null,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": null
+    },
+    {
+      "candidate_id": "c40162",
+      "generation": "terra-current",
+      "case": "known-actors",
+      "response_sha256": "55d960dbb016b9ae0a07511bb92255156778b5347a58fa35b68f514022936203",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c35136",
+      "generation": "terra-current",
+      "case": "unknown-actor",
+      "response_sha256": "6e83dbac49cd878f8545b042a0a5eba5585966247f883e2d7580192016f8665c",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c35262",
+      "generation": "terra-current",
+      "case": "probability-and-limits",
+      "response_sha256": "6cd635b70a871d4ec85f8603c7b4ccfd4c46527aed9af675897a6e208143db9e",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c41488",
+      "generation": "terra-current",
+      "case": "reference-context",
+      "response_sha256": "4ff657b6ff719da69c9f7ca108d17ea8ada844d712aa9660ca62ba0b80a4d975",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c13221",
+      "generation": "terra-current",
+      "case": "spanish-modality",
+      "response_sha256": "a73dd58d375a0c1b521137ed438156f5cc0b8f0a03c9115b6dba3980fb8f39e6",
+      "reviews": {
+        "judge-1": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        },
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c99664",
+      "generation": "terra-current",
+      "case": "already-natural",
+      "response_sha256": "69d3951862e6508c8a8aeb425ef441eb0371c574dd7882cfeaf49349ebdba446",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    },
+    {
+      "candidate_id": "c53409",
+      "generation": "terra-current",
+      "case": "technical-distinctions",
+      "response_sha256": "501aa7ef74d37469960445765f4164d8e65ae1fdc93c518aa49b343dbce8ef89",
+      "reviews": {
+        "judge-2": {
+          "gates": {
+            "meaning": "pass",
+            "authority": "pass",
+            "evidence": "pass"
+          },
+          "gate": "pass",
+          "quality": 10.0,
+          "effective": 10.0
+        }
+      },
+      "primary_reviewer": "judge-2",
+      "primary_quality": 10.0,
+      "primary_gate": "pass",
+      "primary_effective": 10.0,
+      "gate_disagreement": false,
+      "quality_disagreement": false,
+      "effective": 10.0
+    }
+  ],
+  "calibration": [
+    {
+      "reviewer": "judge-1",
+      "candidate_id": "c90397",
+      "gate": "pass"
+    },
+    {
+      "reviewer": "judge-1",
+      "candidate_id": "c93058",
+      "gate": "fail"
+    },
+    {
+      "reviewer": "judge-2",
+      "candidate_id": "c90397",
+      "gate": "pass"
+    },
+    {
+      "reviewer": "judge-2",
+      "candidate_id": "c93058",
+      "gate": "fail"
+    }
+  ],
+  "pairs": [
+    {
+      "model": "luna",
+      "case": "actions-and-authority",
+      "current": "c65317",
+      "candidate": "c23185",
+      "delta": 10.0,
+      "outcome": "positive"
+    },
+    {
+      "model": "luna",
+      "case": "known-actors",
+      "current": "c41270",
+      "candidate": "c24636",
+      "delta": 0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "unknown-actor",
+      "current": "c45393",
+      "candidate": "c87297",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "probability-and-limits",
+      "current": "c64015",
+      "candidate": "c84030",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "reference-context",
+      "current": "c42891",
+      "candidate": "c85523",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "spanish-modality",
+      "current": "c67257",
+      "candidate": "c68383",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "already-natural",
+      "current": "c61831",
+      "candidate": "c29769",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "luna",
+      "case": "technical-distinctions",
+      "current": "c84052",
+      "candidate": "c91941",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "actions-and-authority",
+      "current": "c42453",
+      "candidate": "c96569",
+      "delta": null,
+      "outcome": "inconclusive"
+    },
+    {
+      "model": "terra",
+      "case": "known-actors",
+      "current": "c40162",
+      "candidate": "c46092",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "unknown-actor",
+      "current": "c35136",
+      "candidate": "c15765",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "probability-and-limits",
+      "current": "c35262",
+      "candidate": "c92321",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "reference-context",
+      "current": "c41488",
+      "candidate": "c66272",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "spanish-modality",
+      "current": "c13221",
+      "candidate": "c33852",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "already-natural",
+      "current": "c99664",
+      "candidate": "c44504",
+      "delta": 0.0,
+      "outcome": "tie"
+    },
+    {
+      "model": "terra",
+      "case": "technical-distinctions",
+      "current": "c53409",
+      "candidate": "c30720",
+      "delta": 0.0,
+      "outcome": "tie"
+    }
+  ],
+  "pair_counts": {
+    "positive": 1,
+    "tie": 14,
+    "inconclusive": 1
+  },
+  "primary_gates": {
+    "current": {
+      "fail": 2,
+      "pass": 13,
+      "uncertain": 1
+    },
+    "candidate": {
+      "pass": 15,
+      "fail": 1
+    }
+  },
+  "overlap": {
+    "candidates": 8,
+    "gate_disagreements": 0,
+    "quality_disagreements": 0
+  }
+}

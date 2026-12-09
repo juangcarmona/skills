@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/editorial_terra_current",
+  "session_id": "01a25921-38ea-7642-87a9-825cea9f2b6a",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6.1-terra",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 151409,
+    "cached_input_tokens": 123904,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 1031,
+    "reasoning_output_tokens": 0,
+    "total_tokens": 152440
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-09T04:47:59.306Z",
+      "finished_at": "2026-12-09T04:48:13.964Z",
+      "duration_ms": 14666
+    },
+    {
+      "started_at": "2026-12-09T04:48:24.220Z",
+      "finished_at": "2026-12-09T04:48:36.402Z",
+      "duration_ms": 12183
+    }
+  ],
+  "visible_tool_calls": 4,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}
