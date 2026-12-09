@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Prepare an original write-skills 0.1.0 prototype outside the installable collection, three authoring cases, pinned upstream provenance, and an offline comparison with Anthropic skill-creator alone and combined with write-for-llms. Keep model execution, comparative results, and promotion pending; published skills and collection versions are unchanged.
+
 ## 0.2.1 — 2026-12-09
 
 - Clarify ArcShape adoption authorization in design-architecture 0.1.3: reuse permission for the steps and managed capabilities it covers; CLI installation or initialization alone does not authorize provider integrations. Behavioral efficacy and the resulting external scanner verdict remain unmeasured.
