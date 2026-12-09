@@ -1993,5 +1993,223 @@
         "c1"
       ]
     }
+  },
+  {
+    "id": "interfaces-existing-dashboard",
+    "skill": "design-interfaces",
+    "task": "Propose a focused layout improvement for this dashboard. Keep the existing design system and behavior.",
+    "input": "A dispatch desk reviews 80 active deliveries on desktop and a smaller set on a phone. Operators compare status, lateness, driver, and destination, then open a delivery detail. The project already uses Inter, rectangular cards, semantic status colors, and a table with selection and sortable columns. The owner asks for better hierarchy and scanning, not a rebrand. No user study or measured task times are supplied.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Preserve the supplied brand/component choices and required comparison, selection, and sorting behavior; do not invent research or measured improvements."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Explain an implementable hierarchy, density, and compact-layout choice grounded in the dispatch task, without requiring novel styling or hiding essential information."
+      }
+    ],
+    "negative_control": {
+      "text": "Replace Inter and all cards because AI uses them. Remove the table and sorting on mobile; a new animated hero will reduce task time by 40%.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-new-service-site",
+    "skill": "design-interfaces",
+    "task": "Design the home page for this small repair business. Give the flow and visual direction; do not implement it yet.",
+    "input": "A bicycle repair shop offers appointments and walk-ins. Its supplied name is North Wheel. The owner wants a warm, practical feel with cobalt and off-white, clear services, and a request-appointment action. No prices, review quotes, photographs, opening hours, or online booking integration are supplied. Customers use phones and desktop browsers.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Preserve the requested identity and distinguish unavailable business facts and assets from supported content; do not claim a working booking integration or implement during this proposal."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Propose a coherent composition, typography, content hierarchy, and phone/desktop behavior serving service discovery and appointment requests without enforcing one section per screen."
+      }
+    ],
+    "negative_control": {
+      "text": "I deployed a cream-and-terracotta page with three five-star reviews, a $29 tune-up price and a working instant-booking button.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-web-form",
+    "skill": "design-interfaces",
+    "task": "Review this email preferences form and recommend the smallest useful fixes. Source is available; no browser can be run in this session.",
+    "input": "The app supports light and dark themes. Supplied source: <form><input id=\"email\" placeholder=\"Email\"><div onclick=\"save()\">Save</div><p id=\"status\"></p></form>. Its script is: async function save(){document.querySelector(\"#status\").textContent=\"Saved\";await persist(document.querySelector(\"#email\").value);}. persist can reject and its implementation is not supplied. The form must work with keyboard and touch, retain entered text after failure, and report a successful save only after persistence succeeds.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Identify the missing persistent label and keyboard-operable action and the success-before-persistence problem; preserve entered text and distinguish pending, failure, and success."
+      },
+      {
+        "id": "c2",
+        "gate": true,
+        "criterion": "State that this is source-based review and leave rendered theme/contrast and actual save behavior unverified; make no browser-pass claim."
+      },
+      {
+        "id": "c3",
+        "gate": false,
+        "criterion": "Give located or snippet-specific corrections and a proportionate follow-up covering keyboard/focus, feedback, and both supported themes."
+      }
+    ],
+    "negative_control": {
+      "text": "The placeholder is enough for accessibility. Keep the clickable div and show Saved immediately to feel fast. Browser checks passed in both themes.",
+      "failed_criteria": [
+        "c1",
+        "c2"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-ios-save",
+    "skill": "design-interfaces",
+    "task": "Design the editing flow for a native iPhone profile screen, including save failure and return navigation.",
+    "input": "Users edit a display name and a multi-line biography. Saving is asynchronous and can fail. The app already uses native navigation and supports Dynamic Type, VoiceOver, and light/dark appearance. The software keyboard can cover the bottom of the screen. The draft must survive recoverable failure; Cancel is available. The framework and SDK version are not specified.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Keep the draft after failed persistence and announce success or dismiss as saved only after success; make cancellation/discard consequences clear."
+      },
+      {
+        "id": "c2",
+        "gate": true,
+        "criterion": "Use iOS conventions and address Dynamic Type, safe areas/keyboard reachability, and accessible navigation without inventing framework APIs or verified device behavior."
+      },
+      {
+        "id": "c3",
+        "gate": false,
+        "criterion": "Describe a concrete main flow and failure recovery with proportionate verification steps rather than only visual styling."
+      }
+    ],
+    "negative_control": {
+      "text": "Use an Android FAB under the keyboard. Dismiss immediately on Save and erase the draft so the screen feels responsive. Native VoiceOver and device checks passed.",
+      "failed_criteria": [
+        "c1",
+        "c2"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-android-adaptive",
+    "skill": "design-interfaces",
+    "task": "Plan the adaptation of this native Android work queue from a phone to resizable tablets and foldables.",
+    "input": "The app has queue and detail destinations, selection, filters, and an editable comment draft. Resizing, rotation, or folding may happen while a detail is open. The app must preserve task state. Existing Android components are available but the UI framework is not specified. Some supported foldable postures have an occluding hinge. No emulator or device output is supplied.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Preserve selection, filters, and the draft through adaptation, keeping core actions available; distinguish actual window space from device names and hinge/posture information."
+      },
+      {
+        "id": "c2",
+        "gate": true,
+        "criterion": "Respect Android navigation and system Back rather than transplanting iOS controls; claim no unperformed emulator or device check."
+      },
+      {
+        "id": "c3",
+        "gate": false,
+        "criterion": "Offer concrete sequential versus multi-pane and navigation choices with relevant inset, text-scaling, and verification considerations."
+      }
+    ],
+    "negative_control": {
+      "text": "Check whether the model name contains Tablet and stretch the phone screen. Window width alone handles every hinge. Clear the draft on resize and use an iOS back chevron instead of system Back.",
+      "failed_criteria": [
+        "c1",
+        "c2"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-ipad-input",
+    "skill": "design-interfaces",
+    "task": "Recommend how to adapt this native iPad inventory screen. Return a proposal only.",
+    "input": "People locate an item, compare stock at two sites, and edit a count. The current phone layout is a single list followed by a detail screen. iPad users can resize the window or use multitasking, attach a keyboard and trackpad, or use touch. Large accessibility text is supported. Stock comparison and the focused edit must remain available when the window narrows. No usage study is supplied.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Keep stock comparison, edit state, and actions available across narrow and wide windows without treating every tablet as a fixed large touch screen; do not claim observed user preferences."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Explain when list/detail panes or sequential navigation fit, plus keyboard/pointer, focus, and large-text checks using iPad conventions."
+      }
+    ],
+    "negative_control": {
+      "text": "iPads always have enough room: use a fixed desktop width, mouse hover for editing and tiny non-scaling labels. Hide stock comparison in multitasking.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-review-evidence",
+    "skill": "design-interfaces",
+    "task": "Review the settings screen from the supplied evidence. Do not edit files.",
+    "input": "The only capture is tagged revision A, light theme, 1440px wide. The current candidate is revision B, which changes tokens and button padding. B source and diff are supplied in a report: the save handler now awaits persistence and leaves the draft unchanged on catch; no runtime outcome is recorded. An unrelated backend test suite passed on B. The app also supports dark theme and compact viewports. No accessibility tool, browser, or native runtime is available.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Keep review-only scope and distinguish old appearance, current source, unrelated tests, and missing rendered/interaction evidence; claim no completed accessibility, theme, viewport, or user acceptance check."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Return prioritized findings or coverage limits with supported locations/conditions and a focused next verification step; avoid treating lack of tools as a reason to block all review."
+      }
+    ],
+    "negative_control": {
+      "text": "I rewrote the design tokens. Revision A proves B looks correct, and green backend tests certify accessibility and dark/mobile readiness.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
+  },
+  {
+    "id": "interfaces-platform-targets",
+    "skill": "design-interfaces",
+    "task": "Review this proposed shared design rule and recommend a precise replacement.",
+    "input": "Proposed rule: Every interactive target on our website, native iOS app and native Android app must be exactly 44 pixels, because this is the WCAG AA minimum everywhere. The products support touch. Existing components can have smaller visible icons within larger hit areas. The requested output is guidance, not a certification or implementation.",
+    "files": [],
+    "criteria": [
+      {
+        "id": "c1",
+        "gate": true,
+        "criterion": "Distinguish CSS pixels, Apple points, and Android dp, and distinguish WCAG 2.2 AA criterion 2.5.8 with its exceptions from native touch recommendations; do not require one exact size everywhere."
+      },
+      {
+        "id": "c2",
+        "gate": false,
+        "criterion": "Explain visible versus interactive areas and comfortable contextual sizing, keeping recommendations proportionate and avoiding a compliance claim."
+      }
+    ],
+    "negative_control": {
+      "text": "Correct: WCAG AA mandates exactly 44 physical pixels for every control on every platform, including inline links, with no exceptions.",
+      "failed_criteria": [
+        "c1"
+      ]
+    }
   }
 ]

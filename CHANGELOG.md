@@ -2,6 +2,8 @@
 
 ## 0.2.0 — Unreleased
 
+- Add independently installable design-interfaces 0.1.0 with task-grounded visual and interaction design, conditional web/iOS/Android guidance, and evidence-aware verification. Retain dated research and eight authored evaluation cases; behavioral efficacy and native runtime qualification remain unmeasured.
+
 - Refine write-maintainable-code and review-pr to 0.1.2: check reuse and replacement contracts, assess shortcut claims against requirements, and bind verification claims to executed assertions on the final revision. Add conditional examples and six adversarial development cases. Retain a matched 36-response Luna/Terra/Ponytail pilot, two blind judges, unchanged old/new contract outcomes, one malformed batch and a separately exposed oracle gap; no general efficacy claim.
 
 - Retain 22 additional transfer/repetition trials, Spanish probability review, four executed repository artifacts, and zero-inference native explicit-delivery probes. Keep all ties, the guardrail regression, uncertainty, read incidents and usage visible; no skill version changes or general efficacy claim.

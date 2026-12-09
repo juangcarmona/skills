@@ -170,3 +170,11 @@ The [2026-12-08 pilot](experiments/2026-12-08-contract-first/report.md) compares
 All five old/new quality gains reflect one malformed Luna/current JSON batch, with an additional unused import in one answer; they are not five independent improvements in engineering decisions. All six Terra old/new comparisons tie. No functional version uplift is established. Two Terra differences against Ponytail concern enumerable array properties and a contradictory shipment recommendation; our older skill also handles them. Three other differences are 0.5-point proportionality judgments. Do not turn these pilot scores into a general ranking.
 
 The frozen oracle passes 24/24 code artifacts but omits array own-property coverage. A separately retained post-dispatch probe rejects 4/6 clone outputs, including both Luna versions and the author-curated reference; both judges independently identify the same four defects. Original checks remain unchanged. Preserve this oracle gap, the malformed batch, all raw responses/ratings, 1,756,945 observed tokens and unavailable price/revision metadata. These are parent-executed response artifacts, not autonomous repository completion, activation or reference-retrieval evidence.
+
+## Interface design addition
+
+| Skill | Version | Behavioral score | Evidence |
+| --- | --- | --- | --- |
+| design-interfaces | 0.1.0 | Unmeasured | Eight authored development cases and [distribution/tooling checks](results/design-interfaces-v0.1.0.md); no model trial, rendered output, native runtime qualification, or user study. |
+
+The original platform references are design guidance, not qualification of iOS/Android behavior. Paired export and negative-control structure do not demonstrate that a model follows the recipe. No earlier skill score is inherited; all previous cases and experiment records remain unchanged.
