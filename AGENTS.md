@@ -13,3 +13,7 @@ Write each logical prose paragraph on one source line. Do not hard-wrap prose at
 ## Checks
 
 Use the development setup and checks in README. Run the official format validator, regression tests, and corpus self-test before releasing. Keep the bundled skill license synchronized with the root license. See CONTRIBUTING.md and docs/releases.md for contribution and release conventions.
+
+## Pull requests
+
+Before writing or updating a PR, read `skills/create-pr/SKILL.md` and its relevant references. Keep the description focused on the problem, resulting behavior, validation and material limitations. Link detailed evaluation reports instead of repeating them in the PR body.

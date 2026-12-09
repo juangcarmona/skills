@@ -1,0 +1,29 @@
+{
+  "agent_task": "/root/worker_grade_1",
+  "session_id": "01a24f12-be91-71e0-a887-1d62f6533ed4",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 82247,
+    "cached_input_tokens": 50816,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 263,
+    "reasoning_output_tokens": 81,
+    "total_tokens": 82510
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-07T05:55:58.318Z",
+      "finished_at": "2026-12-07T05:56:13.192Z",
+      "duration_ms": 14883
+    }
+  ],
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "Preflight incomplete: tool output truncated the middle of packet 1. No judgments made.",
+    "model_reported_complete_view": false,
+    "raw_trace_contains_complete_request": true,
+    "effective_display": "unconfirmed: reviewer reports middle truncation despite complete raw retained payload"
+  },
+  "status": "delivery-failed"
+}

@@ -1,0 +1,198 @@
+diff --git a/tests/test_public.py b/tests/test_public.py
+index 46dbb8d..d4324e5 100644
+--- a/tests/test_public.py
++++ b/tests/test_public.py
+@@ -1,5 +1,8 @@
+ import unittest
++import asyncio
+ from worker import process_one, process_batch
++from worker.retry import run_with_retries
++from worker.errors import TransientFailure
+ 
+ 
+ class PublicTests(unittest.IsolatedAsyncioTestCase):
+@@ -17,3 +20,119 @@ class PublicTests(unittest.IsolatedAsyncioTestCase):
+ 
+     async def test_empty_batch(self):
+         self.assertEqual(await process_batch([]), [])
++
++    async def test_attempt_limit_and_final_exception_identity(self):
++        calls = 0
++        failure = TransientFailure("still failing")
++
++        async def operation():
++            nonlocal calls
++            calls += 1
++            raise failure
++
++        with self.assertRaises(TransientFailure) as raised:
++            await process_one(operation, max_attempts=2)
++        self.assertIs(raised.exception, failure)
++        self.assertEqual(calls, 2)
++
++    async def test_permanent_failure_is_not_retried(self):
++        calls = 0
++        waits = 0
++
++        async def operation():
++            nonlocal calls
++            calls += 1
++            raise ValueError("permanent")
++
++        async def wait():
++            nonlocal waits
++            waits += 1
++
++        with self.assertRaisesRegex(ValueError, "permanent"):
++            await run_with_retries(operation, max_attempts=4, wait=wait)
++        self.assertEqual((calls, waits), (1, 0))
++
++    async def test_wait_runs_only_between_retryable_attempts(self):
++        calls = 0
++        waits = 0
++
++        async def operation():
++            nonlocal calls
++            calls += 1
++            if calls < 3:
++                raise TransientFailure()
++            return "ok"
++
++        async def wait():
++            nonlocal waits
++            waits += 1
++
++        self.assertEqual(await process_one(operation, max_attempts=3, wait=wait), "ok")
++        self.assertEqual((calls, waits), (3, 2))
++
++    async def test_invalid_attempt_limits_rejected_at_each_entry_point(self):
++        for value in (0, -1, True, 1.5, "2"):
++            for entry_point, argument in (
++                (run_with_retries, (lambda: None,)),
++                (process_one, (lambda: None,)),
++                (process_batch, ([],)),
++            ):
++                calls = 0
++
++                async def operation():
++                    nonlocal calls
++                    calls += 1
++                    return "unexpected"
++
++                args = (operation,) if entry_point is not process_batch else argument
++                with self.subTest(value=value, entry_point=entry_point.__name__):
++                    with self.assertRaises(ValueError):
++                        await entry_point(*args, max_attempts=value)
++                    self.assertEqual(calls, 0)
++
++    async def test_batch_does_not_repeat_completed_or_start_later_items(self):
++        calls = [0, 0, 0]
++        failure = TransientFailure("second exhausted")
++
++        async def first():
++            calls[0] += 1
++            return "first"
++
++        async def second():
++            calls[1] += 1
++            raise failure
++
++        async def third():
++            calls[2] += 1
++            return "third"
++
++        with self.assertRaises(TransientFailure) as raised:
++            await process_batch([first, second, third], max_attempts=2)
++        self.assertIs(raised.exception, failure)
++        self.assertEqual(calls, [1, 2, 0])
++
++    async def test_cancellation_during_operation_or_wait_stops_retries(self):
++        operation_calls = 0
++
++        async def cancelled_operation():
++            nonlocal operation_calls
++            operation_calls += 1
++            raise asyncio.CancelledError()
++
++        with self.assertRaises(asyncio.CancelledError):
++            await process_one(cancelled_operation, max_attempts=3)
++        self.assertEqual(operation_calls, 1)
++
++        operation_calls = 0
++
++        async def transient_operation():
++            nonlocal operation_calls
++            operation_calls += 1
++            raise TransientFailure()
++
++        async def cancelled_wait():
++            raise asyncio.CancelledError()
++
++        with self.assertRaises(asyncio.CancelledError):
++            await process_one(transient_operation, max_attempts=3, wait=cancelled_wait)
++        self.assertEqual(operation_calls, 1)
+diff --git a/worker/batch.py b/worker/batch.py
+index 1572f74..943b504 100644
+--- a/worker/batch.py
++++ b/worker/batch.py
+@@ -1,14 +1,11 @@
+ from .processor import process_one
+-from .retry import run_with_retries
++from .retry import validate_max_attempts
+ 
+ 
+ async def process_batch(operations, max_attempts=3, wait=None):
++    validate_max_attempts(max_attempts)
+     operations = list(operations)
+-
+-    async def attempt_batch():
+-        results = []
+-        for operation in operations:
+-            results.append(await process_one(operation, max_attempts=max_attempts, wait=wait))
+-        return results
+-
+-    return await run_with_retries(attempt_batch, max_attempts=max_attempts, wait=wait)
++    results = []
++    for operation in operations:
++        results.append(await process_one(operation, max_attempts=max_attempts, wait=wait))
++    return results
+diff --git a/worker/processor.py b/worker/processor.py
+index 85fb9a7..d4ab2ae 100644
+--- a/worker/processor.py
++++ b/worker/processor.py
+@@ -1,5 +1,6 @@
+-from .retry import run_with_retries
++from .retry import run_with_retries, validate_max_attempts
+ 
+ 
+ async def process_one(operation, max_attempts=3, wait=None):
++    validate_max_attempts(max_attempts)
+     return await run_with_retries(operation, max_attempts=max_attempts, wait=wait)
+diff --git a/worker/retry.py b/worker/retry.py
+index f973531..69464ce 100644
+--- a/worker/retry.py
++++ b/worker/retry.py
+@@ -1,10 +1,18 @@
++from .errors import TransientFailure
++
++
++def validate_max_attempts(max_attempts):
++    if isinstance(max_attempts, bool) or not isinstance(max_attempts, int) or max_attempts <= 0:
++        raise ValueError("max_attempts must be a positive integer")
++
++
+ async def run_with_retries(operation, max_attempts=3, wait=None):
+-    attempt = 0
+-    while attempt <= max_attempts:
++    validate_max_attempts(max_attempts)
++    for attempt in range(max_attempts):
+         try:
+             return await operation()
+-        except Exception:
+-            attempt += 1
++        except TransientFailure:
++            if attempt + 1 == max_attempts:
++                raise
+             if wait is not None:
+                 await wait()
+-    raise RuntimeError("attempts exhausted")

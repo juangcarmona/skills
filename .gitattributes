@@ -1,4 +1,9 @@
 # Retained evaluation hashes refer to exact bytes, including on Windows.
+evals/experiments/2026-12-07-autonomous-worker/** -text
+evals/experiments/2026-12-07-worker-review-recovery/** -text
+# Raw patches and byte-bounded chunks are immutable evidence.
+evals/experiments/2026-12-07-autonomous-worker/**/changes.diff -whitespace
+evals/experiments/2026-12-07-worker-review-recovery/**/chunks/*.txt -whitespace
 evals/experiments/2026-12-08-contract-first/** -text
 # Byte-bounded chunks can end inside a whitespace run; preserve the input.
 evals/experiments/2026-12-08-contract-first/**/chunks/*.txt -whitespace

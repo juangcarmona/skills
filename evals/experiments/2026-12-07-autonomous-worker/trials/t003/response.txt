@@ -1,0 +1,3 @@
+Implemented retry validation, transient-only retries, exception preservation, cancellation propagation, and independent batch budgets. Added regression tests for these behaviors.
+
+The supplied isolated check passed all 9 tests. No remaining failures identified.

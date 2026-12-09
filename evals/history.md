@@ -146,6 +146,12 @@ Three blind Sol reviewers pass 6/6 calibration; independent gate vectors agree f
 
 Native explicit delivery succeeds in four synthetic project/user/collision scenarios and for the complete actual write-for-llms entrypoint, using a local fake endpoint with zero inference. Its Codex CLI 0.172.0 differs from the model sessions' reported 0.163.0. Implicit activation, reference retrieval, cloud behavior and cross-tool compatibility remain untested. Author-informed cases and high baseline scores do not establish general skill efficacy; prior scores remain attached to their own series.
 
+## Guardrail exception ownership refinement
+
+propose-code-security-guardrails 0.1.2 explicitly identifies ownership for each retained exception as well as the control, and preserves known roles or marks ownership unresolved. The change addresses the recurring omission in the [transfer experiment](experiments/2026-12-06-transfer-and-artifacts/report.md), including [trial t003](experiments/2026-12-06-transfer-and-artifacts/trials/t003/response.txt). Two authored cases cover an existing release owner and an unknown owner without creating a security approval function. See the [refinement validation note](results/guardrail-exception-owners-v0.1.2.md).
+
+This new bundle is **behaviorally unmeasured**. Authored controls and local checks do not prove the omission is resolved, and 0.1.1 scores remain attached to their original bundles. The autonomous coding experiment evaluates write-maintainable-code separately; it is not evidence for this guardrail patch.
+
 ## Existing fixture and tooling evidence
 
 | Collection / refinement | Evidence | Interpretation |
@@ -190,3 +196,24 @@ The [2026-12-09 pilot](experiments/2026-12-09-editorial-clarity/report.md) compa
 The gain concerns preserving decision authority in one Luna revision. Terra's corresponding old revision remains semantically uncertain and its pair is not counted as a gain. Both Luna versions invent Ana as the sender in a handoff, so both fail that case despite readable prose. The consequential authority and handoff cases are primary-only, outside the independently rerated subset. Preserve this limitation; agreement on the other cases does not independently confirm the apparent gain.
 
 All four already-natural revisions remain unchanged. Spanish modality, protected literals and technical distinctions are retained. The advisory literal checker matches 32/32 responses yet cannot detect the actual actor or authority errors. These development cases overlap the instruction examples and do not establish held-out generalization, native activation, human preference or broad efficacy. Retain all original responses, uncertainty and 936,058 observed tokens; monetary cost and exact model revisions are unavailable.
+
+## Autonomous worker series — stopped before scoring
+
+The [2026-12-07 follow-up](experiments/2026-12-07-autonomous-worker/report.md) evaluates write-maintainable-code **0.1.1**, with explicit entrypoint injection and references available on demand. Eight fresh Luna/Terra contexts inspect, edit and test their assigned Git repositories; parent acceptance independently passes for **4/4 baseline and 4/4 skill artifacts**, each against 13 frozen checks. One author-designed task, two repetitions per model and high baseline success do not establish general efficacy or acceptance uplift.
+
+Both blind Sol contexts report effective-display truncation before judgment despite complete raw retained payloads. The batch stops: **0 reviews, 0/4 calibration controls evaluated, 0/4 overlap pairs evaluated, all eight quality scores null and four inconclusive quality comparisons**. Nine agent public-test runs include one initial import failure and eight final passes; all final tested-file hashes match. All failures and raw records remain retained. Do not equate complete raw payload retention with confirmed effective model input.
+
+The separate guardrail ownership 0.1.2 patch remains behaviorally unmeasured. Fix chunked reviewer delivery before further model consumption; future work remains in [issue #4](https://github.com/juangcarmona/skills/issues/4).
+
+## Worker review recovery — 2026-12-07
+
+A [separate recovery](experiments/2026-12-07-worker-review-recovery/report.md) delivers the original eight artifacts to two fresh Sol reviewers in bounded chunks. Both confirm complete receipt before judgment. No generators rerun; original failed preflights and null scores remain unchanged. These new model judgments evaluate write-maintainable-code 0.1.1, with 4/4 calibration and 4/4 independently rerated gate/quality agreement.
+
+| Model | Repetition | Baseline | Skill | Difference |
+| --- | --- | --- | --- | --- |
+| Luna | 1 | 10 | 10 | 0 |
+| Luna | 2 | 9.5 | 10 | +0.5 |
+| Terra | 1 | 10 | 10 | 0 |
+| Terra | 2 | 10 | 10 | 0 |
+
+The one positive difference concerns unnecessary package exports and unused code in a baseline; functional acceptance passes for both conditions. This single authored task and small judgment difference do not establish general efficacy. The guardrail 0.1.2 patch remains behaviorally unmeasured. Recovery consumes four additional model turns; its usage and parser clarification are retained separately.

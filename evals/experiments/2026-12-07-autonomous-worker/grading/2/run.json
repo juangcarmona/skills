@@ -1,0 +1,29 @@
+{
+  "agent_task": "/root/worker_grade_2",
+  "session_id": "01a24f12-dad4-70e0-b571-2ecc579f8779",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 145009,
+    "cached_input_tokens": 131328,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 321,
+    "reasoning_output_tokens": 112,
+    "total_tokens": 145330
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-07T05:56:05.561Z",
+      "finished_at": "2026-12-07T05:56:50.311Z",
+      "duration_ms": 44759
+    }
+  ],
+  "delivery": {
+    "complete_request_displayed": true,
+    "preflight_ack": "Preflight incomplete: tool output truncated 7,825 tokens. No judgments made.",
+    "model_reported_complete_view": false,
+    "raw_trace_contains_complete_request": true,
+    "effective_display": "unconfirmed: reviewer reports middle truncation despite complete raw retained payload"
+  },
+  "status": "delivery-failed"
+}

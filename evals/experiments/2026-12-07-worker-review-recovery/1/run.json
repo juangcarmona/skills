@@ -1,0 +1,34 @@
+{
+  "agent_task": "/root/worker_recovery_1",
+  "session_id": "01a24f76-e7cb-78d3-8593-880276a16373",
+  "cli_version": "0.163.0",
+  "observed_model": "gpt-6.1-sol",
+  "usage": {
+    "input_tokens": 530733,
+    "cached_input_tokens": 505472,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 5358,
+    "reasoning_output_tokens": 182,
+    "total_tokens": 536091
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-07T07:45:22.577Z",
+      "finished_at": "2026-12-07T07:47:22.648Z",
+      "duration_ms": 120088
+    },
+    {
+      "started_at": "2026-12-07T07:53:23.376Z",
+      "finished_at": "2026-12-07T07:54:46.255Z",
+      "duration_ms": 82880
+    }
+  ],
+  "visible_tool_calls": 15,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "review_schema": "pass"
+}

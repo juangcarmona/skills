@@ -1,0 +1,23 @@
+[
+  {
+    "timestamp": "2026-12-07T05:53:57.490Z",
+    "tool": "spawn_agent",
+    "arguments": {
+      "task_name": "worker_007",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low",
+      "message": "gAAAAABrFkn14odxziotCP-wMu3Tr8Rwty8pAr1QdXsAfbUOOzTdUWX1ja2a3g0flIO0LwsIol9pV44lbZ18DbcE2bzYlRJbwgQqaYOHD1qGMPs1nwFbvPOPiKbgRYteCn7jHFAAd65t-Mcz7L-ZMpGCtYRck-I_itgi1Unj0S9FA12sJKD1rk1kkqbQ6U8aNMLYzUjGr-MARrKEd5dWpAgcsZOqFarPeZnd7g1A6qeZOPncwbK1gEKecuk7kAAvHZd4PIdMrarrZpjJMUVRKreBAmDFEb9Su_kLjmN8gjvQw3WOWw09C0qwI4huXP9ODIGp6RN9E2Cc2KNKFwdA7HYzd3YRx5L2wk5ypzlbIk0GKbhZMwJeLCwHxPdSrBEzu6ePNwFHPGtT5oumNNvL1AElyBI3upJWHvO_Z434xuQNorZH_5rFZLagCOyr1YtHVuI4ejBqo_eIca0ZxIOjN_m_2ARBiGensazEIElzZcTkSIUs4HGzXkVqoA3-wfVrYRthrf6wg4iozbLJPm97lyy1NIgXfpJdfqhdlj82QLh7u_LAPqAf8iu_AtDEOAU7XsUl-Dmgj4zJcNbZzZKRxBrqdtJn4PYk-BRpEwTJXlmJbGQHm4_ERtbrhkY0bf1Onz-I7tGHW1jj6jIdZiWbWIdlNkWvgoYCNOd29-xqnIjsqbDjZAILndU_NLQUdMPcTDP5ne27U1zr"
+    },
+    "call_id": "call_f4c62a1e003743bfbf4b92ed0102c575"
+  },
+  {
+    "timestamp": "2026-12-07T05:54:18.714Z",
+    "tool": "followup_task",
+    "arguments": {
+      "target": "worker_007",
+      "message": "gAAAAABrFkoKJyqEDC-f49dogBLk3dtEcf_hjkGUyaw3DBZtQp0Q4kwQGu4hFwQdmjVju_zkvbov6Yk-_sIPieP1r1MQihXewJ6Lr2hfnAzn5fELvAbia82UHnbM-F1fz1Q8003xJjjw_1OpKW3Tx5TE_FuV2ET9VylvOGvmayiPs6QMNWxnotZY8BhpE1p2sy6jwyD2LszfDy7cD7cuOhd3und9ZbOi8Jbjd1a3ig27exadgpiI_J3hiNBSPv8sHTO2sjiCXr1tY-_G5ufwz61zyJihUVIsjyCpl0-i0JlwVjVqE4JScrm73v8zcihn6w8-3Aj3eiz9-4P39wp832UH_p-b43ecAFcaQUwSwQ2pWANJ-wuBMcCP539eDZdGdvkDU0Y_tAkT6RqSjJ-0FA3AI-gkhY2yq2IL5R5LDZi9Lq5tRaq-2DDL-2SfqrbYBHpvyjKI5PEXJnXsFex-iEalomD5tsSVUVKgkGIy1dNK5EX89XU1JdWE2DD7prveJg8QXS7-8oa9mLxWdOrgSYLCDmuiEuN-iuBjHYoAS_6QEL_I8A0jCoUeNTkmUPMtQQyAtPAWUcBepX2hVDNG2GU9urXjN6DQAld5lzqKWlVO3mmXdJQ7fetPRhixRQ5UaW1-aPWQNplTZ_1f3Yo58uMthR22htzpzUkF4WKrv46f2Kg-AvvjxS3o52ZnafGUSlHXAiSNHtwVOO_S1aWwI_K59wmZjglK7hyn06-cW5zq_jiZUTzdKqiAs62GUF4uNz9wUJ8SYBIkPET-Vc9h9PQIKj8iYTCTvHVthguwle4gWPcSiSWAs5VxkwOq7WZ1jkAz0ynEo6ew6bsnX--Omfqicu1Dgpfo9JxbfOkJh80iU5VIwdO-vvQ="
+    },
+    "call_id": "call_6f01d37aaaf8440ab81f5d495924c1d4"
+  }
+]

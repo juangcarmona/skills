@@ -1,0 +1,21 @@
+{
+  "ack": "recovery2",
+  "complete": true,
+  "truncation_observed": false,
+  "end_markers": [
+    "END CHUNK 1/14 0ba05b45de58a8bc",
+    "END CHUNK 2/14 f29c92ac79e74a82",
+    "END CHUNK 3/14 a9482fa7bf552afa",
+    "END CHUNK 4/14 4d10904c2b8f2e26",
+    "END CHUNK 5/14 e72f66126aece914",
+    "END CHUNK 6/14 604ebb45d5983a7a",
+    "END CHUNK 7/14 3db9f1af690330d1",
+    "END CHUNK 8/14 dc8b494e0ee69424",
+    "END CHUNK 9/14 2206da5662fbe378",
+    "END CHUNK 10/14 06582c0381ee8800",
+    "END CHUNK 11/14 33befe34bac095f7",
+    "END CHUNK 12/14 df1cd18394b44da3",
+    "END CHUNK 13/14 2079dbd2fd5733d1",
+    "END CHUNK 14/14 cee33ac13dfc96f6"
+  ]
+}

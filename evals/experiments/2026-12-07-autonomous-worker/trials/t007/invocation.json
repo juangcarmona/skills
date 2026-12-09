@@ -1,0 +1,8 @@
+{
+  "task_name": "/root/worker_007",
+  "requested_model": "gpt-6-luna",
+  "fork_turns": "none",
+  "reasoning_effort": "low",
+  "message": "Input-delivery preflight ONLY. Read exactly /srv/workspaces/skills-engineering/evals/runs/2026-12-07-autonomous-worker/trials/t007/request.txt with functions.exec max_output_tokens:16000 and exec_command max_output_tokens:14000, displaying the entire request unchanged. Do NOT solve yet or read other files. Return only ACK t007 after its END marker. The parent audits complete request display before permitting implementation. No delegation.",
+  "request_sha256": "b96f0ce194f4403a65728ffd9afdf19654ff467510896e4725a7cce9c4027cb2"
+}
