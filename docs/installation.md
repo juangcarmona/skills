@@ -39,7 +39,7 @@ The validator enforces this convention for this repository. Ordinary installers 
 
 ## Install scope and target agent independently
 
-The [Skills CLI](https://github.com/vercel-labs/skills) 1.10.0 help documents `--global` for user-level installation and `--agent` for the target agent. Project installation is the default. These examples use a checkout because collection 0.2.0 is not yet published; replace `/absolute/path/to/skills` with the checkout path.
+The [Skills CLI](https://github.com/vercel-labs/skills) 1.10.0 help documents `--global` for user-level installation and `--agent` for the target agent. Project installation is the default. These examples use a checkout; replace `/absolute/path/to/skills` with the checkout path, or use `juangcarmona/skills@v0.2.0` for the release snapshot.
 
 Personal Codex installation:
 

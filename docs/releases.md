@@ -1,6 +1,6 @@
 # Releases
 
-The prepared collection version is `0.2.0`; `0.1.0` is the latest published release as checked on 2026-12-05. The 0.1.1 writing refinement is merged and included in this collection, with no standalone published 0.1.1 release. Preparing a version does not publish or merge it. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. The installation-metadata refinement moves design-architecture and write-for-llms to 0.1.2 and the eight other skills present at that refinement to 0.1.1. The later security pair and five supervised delivery skills start at 0.1.0. The later issue #4 refinement advances plan-quality and the security pair to 0.1.1, with exact old/new bundle comparisons recorded in the [evaluation history](../evals/history.md). That metadata refinement preserved recipe bodies while changing distributed frontmatter and bundle hashes. Prior experiment scores stay attached to their older versions and are not inherited.
+Collection `0.2.0` is the release snapshot dated 2026-12-09. It contains eighteen independently installable skills, including design-interfaces 0.1.0, write-like-human 0.1.2, and the write-maintainable-code/review-pr 0.1.2 refinements. The 0.1.1 writing refinement is included, with no standalone published 0.1.1 release. Repository tags identify a whole collection snapshot; each skill's metadata identifies its independent version. See the [release verification](../evals/results/release-v0.2.0.md), [changelog](../CHANGELOG.md), and [evaluation history](../evals/history.md) for exact scope and evidence. Prior experiment scores stay attached to their older versions and bundles; they are not inherited by a release.
 
 Before a release, update VERSION, changed skills' metadata, CHANGELOG, the README install pin at publication, and the evaluation result note. Until publication, clearly distinguish the prepared version from the stable installation command. Run:
 
@@ -18,7 +18,7 @@ The packager writes `dist/skills-v0.2.0.tar.gz` and `dist/SHA256SUMS`. The archi
 
 Check discovery and installation in a temporary project using the pinned Skills CLI. Install every skill in the collection with `--skill '*' --agent codex --copy --yes` and compare every installed folder with the source, including license and references. Also check that an individual skill installs with its own complete resources. Telemetry-disabled tests do not establish marketplace indexing or audit status.
 
-Merge the checked commit through the repository's controls. Verify the GitHub full name `juangcarmona/skills`, numeric repository ID `1480468681`, remote URL, and release target immediately before remote writes. Create immutable tag `v0.2.0` on the verified commit, then publish a GitHub Release with the changelog and the two generated assets. Do not silently move a published tag.
+Merge the checked commit through the repository's controls. Verify the GitHub full name `juangcarmona/skills`, numeric repository ID `1480468681`, remote URL, and release target immediately before remote writes. Create the new immutable release tag on the verified commit, then publish a GitHub Release with the changelog and the two generated assets. Do not silently move a published tag.
 
 After publication, verify the release target and asset checksums, then test:
 

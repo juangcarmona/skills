@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.2.0 — Unreleased
+## 0.2.0 — 2026-12-09
 
 - Add independently installable design-interfaces 0.1.0 with task-grounded visual and interaction design, conditional web/iOS/Android guidance, and evidence-aware verification. Retain dated research and eight authored evaluation cases; behavioral efficacy and native runtime qualification remain unmeasured.
 
