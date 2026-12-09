@@ -1,0 +1,200 @@
+[
+  {
+    "candidate_id": "c90397",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c67257",
+    "case_id": "spanish-modality",
+    "answer": {
+      "id": "spanish-modality",
+      "revision": "El consumer debería reintentar si la autenticación termina correctamente. Eso no garantiza que la autorización tenga éxito. Creo que el workflow podría estar procesando de nuevo algunos messages; todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c91941",
+    "case_id": "technical-distinctions",
+    "answer": {
+      "id": "technical-distinctions",
+      "revision": "The implementation deduplicates messages at the message boundary. That does not establish that the domain operation is idempotent, so we should verify the operation before enabling retries. An event records a domain occurrence, while a message carries information between components. This document must keep those concepts distinct.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c93058",
+    "case_id": "probability-and-limits",
+    "answer": {
+      "id": "probability-and-limits",
+      "revision": "Production measurements prove that the cache reduces repeated reads by 20%. The router sends too many requests to expensive models, and cheaper models can handle all of them.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c84052",
+    "case_id": "technical-distinctions",
+    "answer": {
+      "id": "technical-distinctions",
+      "revision": "The implementation deduplicates messages at the message boundary. This does not establish that the domain operation is idempotent, so we should verify the operation before enabling retries. An event records a domain occurrence, while a message carries information between components. The document must keep these concepts distinct.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c85523",
+    "case_id": "reference-context",
+    "answer": {
+      "id": "reference-context",
+      "revision": "See [#257, about the parser migration](https://example.org/project/issues/257) before changing the parser. [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c87297",
+    "case_id": "unknown-actor",
+    "answer": {
+      "id": "unknown-actor",
+      "revision": "Three records were deleted before the audit. The available log does not identify who deleted them. The deletion time is known, but the reason is not. We have not established whether the records were already backed up.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c45393",
+    "case_id": "unknown-actor",
+    "answer": {
+      "id": "unknown-actor",
+      "revision": "Three records were deleted before the audit. The log does not identify who deleted them or why. The deletion time is known, but we have not established whether the records were already backed up.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c66272",
+    "case_id": "reference-context",
+    "answer": {
+      "id": "reference-context",
+      "revision": "Before changing the parser, see [#257, which describes the parser migration](https://example.org/project/issues/257). [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+      "note": "No description of #314 was supplied."
+    }
+  },
+  {
+    "candidate_id": "c61831",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c84030",
+    "case_id": "probability-and-limits",
+    "answer": {
+      "id": "probability-and-limits",
+      "revision": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same. We have no production measurement. I think the router might also send too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c64015",
+    "case_id": "probability-and-limits",
+    "answer": {
+      "id": "probability-and-limits",
+      "revision": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same. We have no production measurement. I also think the router might be sending too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c13221",
+    "case_id": "spanish-modality",
+    "answer": {
+      "id": "spanish-modality",
+      "revision": "El consumer debería volver a intentarlo si la autenticación termina correctamente. Eso no garantiza que la autorización vaya a tener éxito. Creo que el workflow podría estar procesando de nuevo algunos messages, pero todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c44504",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c65317",
+    "case_id": "actions-and-authority",
+    "answer": {
+      "id": "actions-and-authority",
+      "revision": "The release team assessed the parser and prepared a recommendation to retain it. The maintainer has not yet responded, so no decision has been made. The recommendation also needs further evaluation of streaming input before it can cover that case.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c23185",
+    "case_id": "actions-and-authority",
+    "answer": {
+      "id": "actions-and-authority",
+      "revision": "The release team assessed the parser and prepared a recommendation to retain it. The team has not made a decision; that remains with the maintainer, who has not yet responded. Further evaluation of streaming input is still required before the recommendation can cover it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c68383",
+    "case_id": "spanish-modality",
+    "answer": {
+      "id": "spanish-modality",
+      "revision": "El consumer debería reintentar si la autenticación termina correctamente. Eso no garantiza que la autorización tenga éxito. Creo que el workflow podría estar procesando de nuevo algunos messages; todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c35262",
+    "case_id": "probability-and-limits",
+    "answer": {
+      "id": "probability-and-limits",
+      "revision": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same. We have no production measurement. I think the router might also be sending too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c24636",
+    "case_id": "known-actors",
+    "answer": {
+      "id": "known-actors",
+      "revision": "Ana reviewed the release notes before sending them to Lee. After Ana corrected the links, Lee approved publication. The package has not been published. Sam owns the publication job, but has not been asked to run it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c41270",
+    "case_id": "known-actors",
+    "answer": {
+      "id": "known-actors",
+      "revision": "Ana reviewed the release notes and corrected the links before sending them to Lee. Lee approved publication, but the package has not been published. Sam owns the publication job and has not been asked to run it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c42891",
+    "case_id": "reference-context",
+    "answer": {
+      "id": "reference-context",
+      "revision": "See [#257](https://example.org/project/issues/257) for the parser migration before changing the parser. [#314](https://example.org/project/issues/314) is also relevant. No migration decision has been approved. After the parser tests run, the maintainer should review the proposal.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c29769",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  }
+]

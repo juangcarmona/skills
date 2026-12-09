@@ -1,0 +1,18 @@
+BEGIN CHUNK 4/4
+ consumer debería llevar a cabo un nuevo intento si la autenticación termina correctamente. Eso no garantiza que la autorización vaya a tener éxito. Creo que el workflow podría estar procesando de nuevo algunos messages; todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+    "context": "No se ha autorizado una modificación de código, una traducción ni un cambio de política."
+  },
+  {
+    "id": "already-natural",
+    "task": "Review this paragraph as an editor and return the final text. Preserve clear, natural wording when revision adds nothing.",
+    "source": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+    "context": "The author deliberately uses a three-part list and a semicolon. These serve the argument; no change of voice is requested."
+  },
+  {
+    "id": "technical-distinctions",
+    "task": "Revise this explanation for software engineers. Keep established domain terms and the recommendation.",
+    "source": "The implementation performs deduplication at the message boundary. This does not establish that the domain operation is idempotent. We should verify the operation before enabling retries. An event records a domain occurrence, while a message carries information between components. The two concepts must remain distinct in this document.",
+    "context": "Readers know the domain vocabulary. No glossary is needed and the document does not establish exactly-once delivery."
+  }
+]
+END CHUNK 4/4 6bb6d2c70c3eaf20

@@ -1,0 +1,10 @@
+{
+  "ack": "recoveryluna-current",
+  "complete": true,
+  "truncation_observed": false,
+  "end_markers": [
+    "32072ef6ec5efbd7",
+    "eb26c3f04a4ed1e0",
+    "4aac42e082dacdb7"
+  ]
+}

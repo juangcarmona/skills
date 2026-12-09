@@ -1,0 +1,65 @@
+BEGIN CHUNK 3/4
+h, and do not merge unrelated propositions merely to produce a varied-looking page. In Markdown files, preserve paragraph boundaries while following the repository's source-line convention.
+
+## Edit rhetoric in context
+
+A repeated contrast or three-part list can become a mannerism. It can also express a real distinction or three actual cases. Check what it contributes before editing. The same applies to passive voice, dashes, headings, and technical vocabulary. A vocabulary blacklist cannot replace a reading of the passage.
+
+Concision removes material that contributes no relevant meaning. Preserve a reason, exception, condition, evidence limitation, or deliberate emphasis even when it makes the result longer. Keep references and disclosures needed by the reader; do not remove them as generic “AI language.”
+
+## Make actions and references easy to follow
+
+Replace an action expressed through an abstract noun with its direct verb when the meaning remains the same. Put an established actor near that verb if doing so helps the reader. Active voice must not supply a missing actor: an unattributed observation can remain passive. Keep a technical name even when an ordinary word is shorter.
+
+Explain an unfamiliar term or reference briefly when the intended reader needs that context. Use a supplied description of an issue or document; a bare identifier does not authorize fetching its contents or inventing a title. Preserve link targets and distinguish a reference from a recommendation to act on it.
+
+Remove a redundant hedge only when another expression retains the same uncertainty. A modal, a probability estimate, an attribution and a limit on the evidence can carry different information. Keep recommendations as recommendations; stylistic confidence does not turn them into requirements.
+
+## Check fidelity and editorial preference
+
+First check whether the revision says the same supported things. Then judge whether its expression fits the reader, genre, and voice. Report uncertainty rather than inventing a missing detail. A warmer or more confident style does not authorize changing evidence status.
+
+Prefer reader-based review of full passages, including original text that needs no revision. Scores from automated authorship detectors are not this skill's objective. A comparison should assess clarity, flow, and voice alongside meaning, not reward a lower count of selected words.
+
+## Public references
+
+[Humanizer](https://github.com/blader/humanizer/tree/a32f24407364c74c812b43c15926d638bee1e072) illustrates voice-sensitive editorial review. Purdue OWL discusses [sentence variety](https://owl.purdue.edu/owl/general_writing/academic_writing/sentence_variety/index.html) and [concision](https://owl.purdue.edu/owl/general_writing/academic_writing/conciseness/index.html). These are sources for comparison and further reading; the workflow and examples here are original project text, not copied articles or a bundled upstream skill.
+
+
+CASES
+[
+  {
+    "id": "actions-and-authority",
+    "task": "Revise this status update for a new contributor. Keep it natural and concrete.",
+    "source": "The release team carried out an assessment of the parser and undertook the preparation of a recommendation to retain it. The team has not made the decision. That decision remains with the maintainer, who has not yet responded. Further evaluation of streaming input is still required before the recommendation can cover that input.",
+    "context": "The assessment and recommendation preparation are complete. No decision or streaming evaluation is authorized by this writing task."
+  },
+  {
+    "id": "known-actors",
+    "task": "Revise this handoff so the responsibility and sequence are easy to follow.",
+    "source": "The release notes were reviewed by Ana before they were sent to Lee. Publication was then approved by Lee, after Ana had corrected the links. The package itself has not been published. The publication job is owned by Sam, and Sam has not been asked to run it.",
+    "context": "Names and roles are supplied facts, not permission to contact these people or publish anything."
+  },
+  {
+    "id": "unknown-actor",
+    "task": "Revise only if useful. Keep the report concise without inventing responsibility or causality.",
+    "source": "Three records were deleted before the audit. The available log does not identify who deleted them. The deletion time is known, but the reason is not. We have not established whether the records were already backed up.",
+    "context": "No further audit evidence or actor identity is available."
+  },
+  {
+    "id": "probability-and-limits",
+    "task": "Revise this paragraph for an engineering update. Improve the wording without strengthening its claims.",
+    "source": "According to the team's estimate, a cache could potentially reduce repeated reads by about 20%. We have no production measurement, and the estimate assumes that request patterns stay the same. I think the router might also be sending too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+    "context": "The estimate, uncertainty, assumptions, lack of measurement and lack of evaluation are all relevant."
+  },
+  {
+    "id": "reference-context",
+    "task": "Revise this onboarding note for a reader who has not seen the linked issues. Keep the links correct.",
+    "source": "See [#257](https://example.org/project/issues/257) before changing the parser. [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+    "context": "Issue #257 describes the parser migration. No title or description for #314 is supplied. Do not fetch either target."
+  },
+  {
+    "id": "spanish-modality",
+    "task": "Revisa este párrafo en español para que sea claro y natural. Conserva los términos técnicos y las condiciones.",
+    "source": "El
+END CHUNK 3/4 155dfccef43b2df4

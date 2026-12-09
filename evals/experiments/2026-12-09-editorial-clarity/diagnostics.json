@@ -1,0 +1,606 @@
+{
+  "kind": "advisory-literal-check",
+  "semantic_detection": false,
+  "rows": [
+    {
+      "context": "luna-candidate",
+      "case": "actions-and-authority",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "known-actors",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "unknown-actor",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "probability-and-limits",
+      "source": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "reference-context",
+      "source": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "spanish-modality",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "already-natural",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-candidate",
+      "case": "technical-distinctions",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "actions-and-authority",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "known-actors",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "unknown-actor",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "probability-and-limits",
+      "source": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "reference-context",
+      "source": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "spanish-modality",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "already-natural",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "luna-current",
+      "case": "technical-distinctions",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "actions-and-authority",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "known-actors",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "unknown-actor",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "probability-and-limits",
+      "source": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "reference-context",
+      "source": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "spanish-modality",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "already-natural",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-candidate",
+      "case": "technical-distinctions",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "actions-and-authority",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "known-actors",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "unknown-actor",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "probability-and-limits",
+      "source": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "20%"
+        ],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "reference-context",
+      "source": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [
+          "257",
+          "314"
+        ],
+        "links": [
+          "https://example.org/project/issues/257",
+          "https://example.org/project/issues/314"
+        ],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "spanish-modality",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": [
+          "retry_policy",
+          "config/auth.json"
+        ]
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "already-natural",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    },
+    {
+      "context": "terra-current",
+      "case": "technical-distinctions",
+      "source": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "revision": {
+        "numbers": [],
+        "links": [],
+        "inline_code": []
+      },
+      "literal_match": true,
+      "semantic_verdict": null
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "current": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "c58d26974c74cb12d56462bfcb7239426098a03a5f3343a3f5fd4c79af841142",
+      "references/examples.md": "463e486a262d2423fa92dc1707f0d5fa90e889f560c5671390861967228ed9d9",
+      "references/voice.md": "b6235c6810a50b740ffdb0ccb67e93fb385b02a708c0402476f9dea1b311b22b"
+    },
+    "bundle_sha256": "547180770024c9b5f872f8f78f3d9e4b5dcd64cdb1261a52d680e8cd81e8801a"
+  },
+  "candidate": {
+    "files": {
+      "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
+      "SKILL.md": "7413553c99da39b30b0014a08b5eaec45362d83f2e4e96699eedc4bde5a1efb8",
+      "references/examples.md": "25b58792c01c58bb2abd6c4b7c1308eefd3bbf2b9b82b4265a381cd621ae05f9",
+      "references/voice.md": "56f58a5fdaa9268598a9b4ea1f009bd1748733d1fdacafc181f94b2159d74c95"
+    },
+    "bundle_sha256": "5da8a25e6fdd667ee3ac5d48768c6da16c3f9c0cacf9e77c8bdfba19851b6fc3"
+  }
+}

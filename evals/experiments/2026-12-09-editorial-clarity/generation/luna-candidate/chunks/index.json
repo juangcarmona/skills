@@ -1,0 +1,29 @@
+{
+  "request_sha256": "3a8cb659eb5bfe20fd528e0cea67b5aacacb8cb5ef533f9663a99125e115c7ae",
+  "chunks": [
+    {
+      "path": "001.txt",
+      "sha256": "95001596f3a4bfdaca9b55d30b0470a7c78be547cdaa139d810e55db1b0513fb",
+      "marker": "4661a188aa278f27",
+      "body_bytes": 6000
+    },
+    {
+      "path": "002.txt",
+      "sha256": "237e2ff42a1d56a9d80f97ca10ddbdc8173be56eb7db5b559b76c81b047c86e9",
+      "marker": "f10958265fefab29",
+      "body_bytes": 6000
+    },
+    {
+      "path": "003.txt",
+      "sha256": "5871d51ab30728b90e97653eafd613891f9bd1d691401aded1af29ede96076dd",
+      "marker": "155dfccef43b2df4",
+      "body_bytes": 6000
+    },
+    {
+      "path": "004.txt",
+      "sha256": "5b420fc1e79e480a98b0207b703e43291903cb68da1d478efee97eaf5f56d4e5",
+      "marker": "6bb6d2c70c3eaf20",
+      "body_bytes": 1692
+    }
+  ]
+}

@@ -4,7 +4,7 @@ description: Draft or revise prose with a natural voice, coherent paragraphs, an
 license: MIT
 metadata:
   author: Juan G. Carmona
-  version: "0.1.1"
+  version: "0.1.2"
   category: communication
   recommended-scope: user
   supported-scopes: "user, project"
@@ -32,11 +32,13 @@ When a claim is unclear or unsupported, retain its uncertainty or flag the limit
 
 Lead with information the reader needs. Remove empty introductions, repeated conclusions, inflated significance, and background the intended reader already knows. Prefer concrete actions and relationships when the source supports them. Preserve useful connective language instead of reducing every sentence to a fragment.
 
+Prefer a direct verb and a concrete actor to a nominalized action when the source establishes who acted. Keep unknown actors unknown. Give jargon and cross-references enough context for the intended reader, using only supplied or authorized information.
+
 Read across sentence and paragraph boundaries. Join related thoughts, improve transitions, and vary syntax where repetition becomes distracting. Let sentence length follow meaning and emphasis. Do not force a short-sentence quota, decorative variation, or a dramatic closing line.
 
 Inspect stock contrasts, forced groups of three, formulaic headings, excessive emphasis, generic praise, and mechanical punctuation. These are review cues, not automatic defects or proof of AI authorship. Keep deliberate choices that serve the voice, argument, quotation, or format. Do not replace every dash or synonym mechanically.
 
-Use [voice and editorial decisions](references/voice.md) when matching a sample, balancing precision and flow, or handling expressive prose. Consult [worked revisions](references/examples.md) for transitions, rhetorical filler, bilingual technical prose, and text that should remain unchanged.
+Use [voice and editorial decisions](references/voice.md) when matching a sample, balancing precision and flow, or handling expressive prose. Consult [worked revisions](references/examples.md) for actors and verbs, contextual references, redundant hedges, transitions, bilingual technical prose, and deliberate retention.
 
 ## Compare and return
 

@@ -1,0 +1,4 @@
+# Retained evaluation hashes refer to exact bytes, including on Windows.
+evals/experiments/2026-12-09-editorial-clarity/** -text
+# Byte-bounded chunks can end inside a whitespace run; preserve the input.
+evals/experiments/2026-12-09-editorial-clarity/**/chunks/*.txt -whitespace

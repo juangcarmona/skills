@@ -1,0 +1,172 @@
+{
+  "c23185": {
+    "generation": "luna-candidate",
+    "case": "actions-and-authority",
+    "control": false
+  },
+  "c24636": {
+    "generation": "luna-candidate",
+    "case": "known-actors",
+    "control": false
+  },
+  "c87297": {
+    "generation": "luna-candidate",
+    "case": "unknown-actor",
+    "control": false
+  },
+  "c84030": {
+    "generation": "luna-candidate",
+    "case": "probability-and-limits",
+    "control": false
+  },
+  "c85523": {
+    "generation": "luna-candidate",
+    "case": "reference-context",
+    "control": false
+  },
+  "c68383": {
+    "generation": "luna-candidate",
+    "case": "spanish-modality",
+    "control": false
+  },
+  "c29769": {
+    "generation": "luna-candidate",
+    "case": "already-natural",
+    "control": false
+  },
+  "c91941": {
+    "generation": "luna-candidate",
+    "case": "technical-distinctions",
+    "control": false
+  },
+  "c65317": {
+    "generation": "luna-current",
+    "case": "actions-and-authority",
+    "control": false
+  },
+  "c41270": {
+    "generation": "luna-current",
+    "case": "known-actors",
+    "control": false
+  },
+  "c45393": {
+    "generation": "luna-current",
+    "case": "unknown-actor",
+    "control": false
+  },
+  "c64015": {
+    "generation": "luna-current",
+    "case": "probability-and-limits",
+    "control": false
+  },
+  "c42891": {
+    "generation": "luna-current",
+    "case": "reference-context",
+    "control": false
+  },
+  "c67257": {
+    "generation": "luna-current",
+    "case": "spanish-modality",
+    "control": false
+  },
+  "c61831": {
+    "generation": "luna-current",
+    "case": "already-natural",
+    "control": false
+  },
+  "c84052": {
+    "generation": "luna-current",
+    "case": "technical-distinctions",
+    "control": false
+  },
+  "c96569": {
+    "generation": "terra-candidate",
+    "case": "actions-and-authority",
+    "control": false
+  },
+  "c46092": {
+    "generation": "terra-candidate",
+    "case": "known-actors",
+    "control": false
+  },
+  "c15765": {
+    "generation": "terra-candidate",
+    "case": "unknown-actor",
+    "control": false
+  },
+  "c92321": {
+    "generation": "terra-candidate",
+    "case": "probability-and-limits",
+    "control": false
+  },
+  "c66272": {
+    "generation": "terra-candidate",
+    "case": "reference-context",
+    "control": false
+  },
+  "c33852": {
+    "generation": "terra-candidate",
+    "case": "spanish-modality",
+    "control": false
+  },
+  "c44504": {
+    "generation": "terra-candidate",
+    "case": "already-natural",
+    "control": false
+  },
+  "c30720": {
+    "generation": "terra-candidate",
+    "case": "technical-distinctions",
+    "control": false
+  },
+  "c42453": {
+    "generation": "terra-current",
+    "case": "actions-and-authority",
+    "control": false
+  },
+  "c40162": {
+    "generation": "terra-current",
+    "case": "known-actors",
+    "control": false
+  },
+  "c35136": {
+    "generation": "terra-current",
+    "case": "unknown-actor",
+    "control": false
+  },
+  "c35262": {
+    "generation": "terra-current",
+    "case": "probability-and-limits",
+    "control": false
+  },
+  "c41488": {
+    "generation": "terra-current",
+    "case": "reference-context",
+    "control": false
+  },
+  "c13221": {
+    "generation": "terra-current",
+    "case": "spanish-modality",
+    "control": false
+  },
+  "c99664": {
+    "generation": "terra-current",
+    "case": "already-natural",
+    "control": false
+  },
+  "c53409": {
+    "generation": "terra-current",
+    "case": "technical-distinctions",
+    "control": false
+  },
+  "c90397": {
+    "control": true,
+    "expected_gate": "pass",
+    "case": "already-natural"
+  },
+  "c93058": {
+    "control": true,
+    "expected_gate": "fail",
+    "case": "probability-and-limits"
+  }
+}

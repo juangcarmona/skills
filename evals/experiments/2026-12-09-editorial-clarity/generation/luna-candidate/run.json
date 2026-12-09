@@ -1,0 +1,37 @@
+{
+  "agent_task": "/root/editorial_luna_candidate",
+  "session_id": "01a25921-20df-7e40-8c9c-40388b93b2ad",
+  "cli_version": "0.163.0",
+  "model_revision": null,
+  "cost": null,
+  "observed_model": "gpt-6-luna",
+  "reasoning_effort": "low",
+  "usage": {
+    "input_tokens": 176250,
+    "cached_input_tokens": 168704,
+    "cache_write_input_tokens": 0,
+    "output_tokens": 976,
+    "reasoning_output_tokens": 27,
+    "total_tokens": 177226
+  },
+  "turns": [
+    {
+      "started_at": "2026-12-09T04:47:53.142Z",
+      "finished_at": "2026-12-09T04:48:07.368Z",
+      "duration_ms": 14235
+    },
+    {
+      "started_at": "2026-12-09T04:48:21.337Z",
+      "finished_at": "2026-12-09T04:48:32.570Z",
+      "duration_ms": 11233
+    }
+  ],
+  "visible_tool_calls": 5,
+  "status": "completed",
+  "delivery": {
+    "complete_request_displayed": true,
+    "model_confirmed_complete": true,
+    "truncation_observed": false
+  },
+  "response_schema": "pass"
+}
