@@ -14,21 +14,7 @@
     "prototype"
   ],
   "cases": 3,
-  "planned_generation_calls": 9,
-  "planned_blind_review_contexts": 3,
   "automatic_retries": 0,
-  "model": null,
-  "runtime": null,
-  "monetary_ceiling": null,
-  "execution_approval": "pending model and consumption limits",
-  "proposed_limits": {
-    "input_tokens_per_call": 32000,
-    "generation_output_tokens_per_call": 4096,
-    "review_output_tokens_per_call": 2048,
-    "input_tokens_total": 384000,
-    "output_tokens_total": 43008,
-    "seconds_per_call": 300
-  },
   "local_files": {
     "LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
     "evals/engineering.py": "294d87f6e2711a5db7dc5fe31578e5ad77d95d49467ec29a8d5cc8d255d6057b",
@@ -36,7 +22,7 @@
     "evals/experiments/2026-12-09-skill-authoring/cases.json": "20fdc0ff1626544df8f88a516f87d8d645e40e312cd57312dd9fce30eddca02e",
     "evals/experiments/2026-12-09-skill-authoring/fixtures/refine/SKILL.md.txt": "6ecf2f5cff19530e94996c2f77e74d0ad07be84ad7bb416f66626ab5db61633d",
     "evals/experiments/2026-12-09-skill-authoring/fixtures/review/SKILL.md.txt": "2771fd94ddbf559941b08e0f24b5112c983b29525b791c93ed9998ac7520d6e4",
-    "evals/experiments/2026-12-09-skill-authoring/plan.md": "acbe455d04779e3b1e425cdc83cbb2e6e5e2c0b4d5f14c7a6f1d0017a0496083",
+    "evals/experiments/2026-12-09-skill-authoring/plan.md": "1d424bb7de1a808f3e59c16c301aab777b0fc3e313a6d364a2da716288331cdf",
     "evals/experiments/2026-12-09-skill-authoring/prepare.py": "ee5b29c0aedb70d062c7e49692738e6adce577cf48a63dd6b8e783a6a315d58b",
     "evals/experiments/2026-12-09-skill-authoring/upstream.json": "b04ee4194b4ad91635dcdcb67b95d4f58e6d288b57b6462dab9af339dddeb7f8",
     "skills/write-for-llms/LICENSE": "6bedb99ab636fdbaded9060f7939ab079c67df82d82a9261c1185e89c80b56a7",
@@ -45,6 +31,150 @@
     "skills/write-for-llms/references/examples.md": "238838936cb2f0ce3fa2a8008fd4ef3f265495f4e09a63b45f55c673c752d11b",
     "skills/write-for-llms/references/normative-language.md": "f74cc4a4ac8df3a8f902203b9206ef5df2480a3c22e68f46c50edb9e58b069d5",
     "skills/write-for-llms/references/preservation.md": "034d5e7292bad8dda2980eaa5978687bae241e1ff96a491096ff57bfed9239d7",
-    "skills/write-for-llms/scripts/check_text.py": "bdf1d8a47806db6555103225ac1553b014b6668c2b380b4e1fc6cdbc1750be9f"
+    "skills/write-for-llms/scripts/check_text.py": "bdf1d8a47806db6555103225ac1553b014b6668c2b380b4e1fc6cdbc1750be9f",
+    "evals/experiments/2026-12-09-skill-authoring/downstream-cases.json": "2641583b484b1369806e16d6d3ac60a86e7a961690bcdfd37028e06a0c2110ed"
+  },
+  "protocol_revision": {
+    "date": "2026-12-09",
+    "amends_commit": "28521cf30fd5b85426507be0d65ada175a64ece2",
+    "reason": "Add repeated authoring, downstream behavior, independent blind review and bounded phases; no inference executed."
+  },
+  "proposed_execution": {
+    "status": "planning only; no inference authorized by this change",
+    "author_consumer_profiles": [
+      {
+        "model": "gpt-6-luna",
+        "reasoning_effort": "low"
+      },
+      {
+        "model": "gpt-6.1-terra",
+        "reasoning_effort": "low"
+      }
+    ],
+    "review_profiles": [
+      {
+        "model": "gpt-6.1-sol",
+        "reasoning_effort": "medium"
+      },
+      {
+        "model": "gpt-6-astra",
+        "reasoning_effort": "medium"
+      }
+    ],
+    "runtime": {
+      "preferred": "Codex CLI",
+      "observed_version": "0.172.0",
+      "qualified": false
+    },
+    "repetitions_per_model": 2,
+    "paired_blocks": 12,
+    "unique_authoring_packets": 9,
+    "consumer_probes": 4,
+    "randomization_seed": 20261209,
+    "concurrency": 1,
+    "phases": [
+      {
+        "id": 1,
+        "model": "gpt-6-luna",
+        "repetitions": [
+          1
+        ],
+        "author_trials": 9,
+        "consumer_trials": 12,
+        "review_contexts": 6,
+        "calibration_contexts": 2
+      },
+      {
+        "id": 2,
+        "model": "gpt-6-luna",
+        "repetitions": [
+          2
+        ],
+        "author_trials": 9,
+        "consumer_trials": 12,
+        "review_contexts": 6,
+        "calibration_contexts": 0
+      },
+      {
+        "id": 3,
+        "model": "gpt-6.1-terra",
+        "repetitions": [
+          1,
+          2
+        ],
+        "author_trials": 18,
+        "consumer_trials": 24,
+        "review_contexts": 12,
+        "calibration_contexts": 0
+      }
+    ],
+    "aggregate_per_trial_limits": {
+      "author": {
+        "input_tokens": 128000,
+        "output_tokens": 8192,
+        "inference_requests": 6,
+        "seconds": 300
+      },
+      "consumer": {
+        "input_tokens": 32000,
+        "output_tokens": 2048,
+        "inference_requests": 4,
+        "seconds": 300
+      },
+      "review_or_calibration": {
+        "input_tokens": 64000,
+        "output_tokens": 4096,
+        "inference_requests": 1,
+        "seconds": 300
+      }
+    },
+    "full_study_maxima": {
+      "contexts": 110,
+      "inference_requests": 434,
+      "input_tokens": 7808000,
+      "output_tokens": 499712
+    },
+    "phase_one_maxima": {
+      "contexts": 29,
+      "inference_requests": 110,
+      "input_tokens": 2048000,
+      "output_tokens": 131072
+    },
+    "pricing_reference": {
+      "checked_date": "2026-12-09",
+      "currency": "USD",
+      "basis": "Uncached Standard API text rates per million tokens, before premiums and taxes; not Codex subscription billing.",
+      "rates": {
+        "gpt-6-luna": {
+          "input": 0.1,
+          "output": 0.5
+        },
+        "gpt-6.1-terra": {
+          "input": 1,
+          "output": 5
+        },
+        "gpt-6.1-sol": {
+          "input": 2,
+          "output": 10
+        },
+        "gpt-6-astra": {
+          "input": 10,
+          "output": 50
+        }
+      },
+      "phase_one_reference_maximum": 4.257792,
+      "full_study_reference_maximum": 17.639424,
+      "proposed_phase_one_ceiling": 6,
+      "proposed_full_study_ceiling": 25
+    },
+    "actual_billing_mode": null,
+    "authorized_consumption": null,
+    "preflight_pending": [
+      "Model access and exact runtime/profile configuration",
+      "Effective delivery without truncation",
+      "Tool isolation, inspector stub tests and opaque review schedule",
+      "Human-confirmed calibration labels",
+      "Pre-call enforcement of aggregate caps and actual billing or subscription allowance"
+    ]
   }
 }

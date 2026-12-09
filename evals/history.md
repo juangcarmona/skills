@@ -4,7 +4,7 @@ This is the public index of evidence behind skill revisions. Behavioral scores b
 
 ## Skill-authoring prototype — unmeasured
 
-The [prepared experiment](experiments/2026-12-09-skill-authoring/plan.md) retains an original write-skills 0.1.0 candidate outside the published collection. Three cases compare the pinned Anthropic creator, its composition with write-for-llms 0.1.2, and the standalone prototype. The exporter prepares nine paired packets using the existing review harness; its regression checks validate tooling and provenance, not model behavior. No generator, reviewer, comparative score, activation result, or efficacy claim exists yet. Collection 0.2.1 and all eighteen installed skill bundles remain unchanged.
+The [prepared experiment](experiments/2026-12-09-skill-authoring/plan.md) retains an original write-skills 0.1.0 candidate outside the published collection. Three cases compare the pinned Anthropic creator, its composition with write-for-llms 0.1.2, and the standalone prototype. The exporter prepares nine paired packets using the existing review harness; its regression checks validate tooling and provenance, not model behavior. The amended protocol plans repeated Luna/Terra authoring, four downstream probes and two judge profiles in three bounded phases: 29 contexts initially, 110 at full scope. Runtime qualification and execution remain pending. No generator, reviewer, comparative score, activation result, or efficacy claim exists yet. Collection 0.2.1 and all eighteen installed skill bundles remain unchanged.
 
 ## Authorization scope clarification — collection 0.2.1
 
