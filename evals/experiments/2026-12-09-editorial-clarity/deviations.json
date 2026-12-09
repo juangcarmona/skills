@@ -1,0 +1,11 @@
+{
+  "protocol_deviations": [],
+  "limitations": [
+    "One fixed-order batch per model/condition; cases share context and are not independent samples.",
+    "Author-designed development cases with related instructional examples, no unskilled or upstream efficacy baseline.",
+    "Overlap cases cover probability, references, Spanish and deliberate retention; the apparent authority gain and handoff failures are primary-only, not independently rerated.",
+    "All parent dispatch message fields are opaque ciphertext; planned plaintext is separate from captured envelope metadata.",
+    "Literal checks are advisory and cannot detect fabricated actors, sequence or authority.",
+    "Exact model revisions, monetary costs, native loading, progressive retrieval and human preference judgments are unavailable or unmeasured."
+  ]
+}

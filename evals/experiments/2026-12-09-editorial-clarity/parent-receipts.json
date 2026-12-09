@@ -1,0 +1,176 @@
+[
+  {
+    "timestamp": "2026-12-09T04:47:47.421Z",
+    "tool": "spawn_agent",
+    "task": "editorial_luna_current",
+    "settings": {
+      "task_name": "editorial_luna_current",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "5de39d18a8fc6570df3bda72212af877e0e6df0e630398e9ba618f9bfbe824ae",
+    "planned_message_sha256": "f87ffaf23d7b669c42a898f8b9637792dd478224b862e787a45a54d35d303689",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_b7bdc31b441041c8bb18e981f996a931"
+  },
+  {
+    "timestamp": "2026-12-09T04:47:53.029Z",
+    "tool": "spawn_agent",
+    "task": "editorial_luna_candidate",
+    "settings": {
+      "task_name": "editorial_luna_candidate",
+      "fork_turns": "none",
+      "model": "gpt-6-luna",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "79683f604943d02681b87363e55e2fd8205f5749ff00ead7d953c41eba54b4d5",
+    "planned_message_sha256": "8255293212311c47e7b925560b4a3aade6bcc13f8af37d2b21049a54e40b42c0",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_08ec6718847646e49f5b40ba9d59060c"
+  },
+  {
+    "timestamp": "2026-12-09T04:47:59.194Z",
+    "tool": "spawn_agent",
+    "task": "editorial_terra_current",
+    "settings": {
+      "task_name": "editorial_terra_current",
+      "fork_turns": "none",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "46152ce0e1c89e58ef1c5afe3e80d6470fd9d1b3d9b5b0a4235fca9e0d2d8546",
+    "planned_message_sha256": "bc63660f8de751b532ddf326bf27822c0ea9803358f8c64f1bbeddf56a621fb3",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_a7f82c9c979744e489d9551305dc12da"
+  },
+  {
+    "timestamp": "2026-12-09T04:48:18.920Z",
+    "tool": "followup_task",
+    "task": "editorial_luna_current",
+    "settings": {
+      "target": "editorial_luna_current"
+    },
+    "message_sha256": "c3d6e6f732bcc7ece43f5e6dad43fd1ab24210dbce67ca834217c7aa56599d14",
+    "planned_message_sha256": "40bf8a0a1bc750e53405a04dab05ac06298cf21a335fce17dd51b6101bed6b03",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_1c4cfa7dbed14b7489e0f13399b68c01"
+  },
+  {
+    "timestamp": "2026-12-09T04:48:21.317Z",
+    "tool": "followup_task",
+    "task": "editorial_luna_candidate",
+    "settings": {
+      "target": "editorial_luna_candidate"
+    },
+    "message_sha256": "5af3846ae7d76de963f14b4d68bf77463b218fd97c669466848a0e563a3d9db0",
+    "planned_message_sha256": "40bf8a0a1bc750e53405a04dab05ac06298cf21a335fce17dd51b6101bed6b03",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_3edad40ad81e404b9d6d13a3549ca870"
+  },
+  {
+    "timestamp": "2026-12-09T04:48:24.201Z",
+    "tool": "followup_task",
+    "task": "editorial_terra_current",
+    "settings": {
+      "target": "editorial_terra_current"
+    },
+    "message_sha256": "b215da7430ce8cd4e9cec76c78d0fcbfbd8c82f0b42d185a29418451971b0192",
+    "planned_message_sha256": "40bf8a0a1bc750e53405a04dab05ac06298cf21a335fce17dd51b6101bed6b03",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_bfbda410109d4a8fb91ec3981df94167"
+  },
+  {
+    "timestamp": "2026-12-09T04:48:58.913Z",
+    "tool": "spawn_agent",
+    "task": "editorial_terra_candidate",
+    "settings": {
+      "task_name": "editorial_terra_candidate",
+      "fork_turns": "none",
+      "model": "gpt-6.1-terra",
+      "reasoning_effort": "low"
+    },
+    "message_sha256": "213385d0215c5a029ef60c2ee55402eb9529c0e24f07ba512f0c4862eb17d64a",
+    "planned_message_sha256": "820140d42650f95bee1f8480d8d06c4e56e874ec018c12bf060c45f09d770dde",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_1679b5e22c9a4510b0703600d869b6da"
+  },
+  {
+    "timestamp": "2026-12-09T04:49:37.530Z",
+    "tool": "followup_task",
+    "task": "editorial_terra_candidate",
+    "settings": {
+      "target": "editorial_terra_candidate"
+    },
+    "message_sha256": "bc9d156e4e7ae523cc400c9731cc243bafe5c3399f7d8f0b09fda90e71215c38",
+    "planned_message_sha256": "40bf8a0a1bc750e53405a04dab05ac06298cf21a335fce17dd51b6101bed6b03",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_84008ea0719f4447aadf6782fe002c94"
+  },
+  {
+    "timestamp": "2026-12-09T04:50:46.025Z",
+    "tool": "spawn_agent",
+    "task": "editorial_judge_1",
+    "settings": {
+      "task_name": "editorial_judge_1",
+      "fork_turns": "none",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium"
+    },
+    "message_sha256": "b5ef542e6b49101bc2c0c67b7795677eebb8c39211e2db92fc6b56db679b8594",
+    "planned_message_sha256": "4aed4a5226cdc05b75c39a97620c41c4f205c15d67023026ca4ba26d68912939",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_1f6123b9a5984a828107e0b2b0fb02f7"
+  },
+  {
+    "timestamp": "2026-12-09T04:50:53.501Z",
+    "tool": "spawn_agent",
+    "task": "editorial_judge_2",
+    "settings": {
+      "task_name": "editorial_judge_2",
+      "fork_turns": "none",
+      "model": "gpt-6.1-sol",
+      "reasoning_effort": "medium"
+    },
+    "message_sha256": "92f878a5f3b0e839bef87c9f01b944e2c2a63f0ae37cd2a028271f1f6993a8fd",
+    "planned_message_sha256": "886de22d7ad31b1384c608f05e2d7bebba0891f9135ac376c38cbe750f8adab8",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_7b0c7cbe45f043e8b99edd7d1bcf8962"
+  },
+  {
+    "timestamp": "2026-12-09T04:51:21.060Z",
+    "tool": "followup_task",
+    "task": "editorial_judge_1",
+    "settings": {
+      "target": "editorial_judge_1"
+    },
+    "message_sha256": "b1f088a9311ee30a5639af402cb3fabd3eaa1bcc00f8a8c6d3c3cb21e7cd7ecd",
+    "planned_message_sha256": "a7dd294dd34aadadcd475ccbf352d286545d366f154a40e092b9fec1a5c6e210",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_554bac6421a2454c9d16a3e57aa10328"
+  },
+  {
+    "timestamp": "2026-12-09T04:51:23.298Z",
+    "tool": "followup_task",
+    "task": "editorial_judge_2",
+    "settings": {
+      "target": "editorial_judge_2"
+    },
+    "message_sha256": "9ee51c0b422a583ec5262ea6ce92f4c852a24915d1ea2bd5a51efe0142d04d24",
+    "planned_message_sha256": "a7dd294dd34aadadcd475ccbf352d286545d366f154a40e092b9fec1a5c6e210",
+    "message_matches_planned": false,
+    "message_encoding": "opaque; not decrypted",
+    "call_id": "call_503be3fd58be43078635b44f41b38026"
+  }
+]

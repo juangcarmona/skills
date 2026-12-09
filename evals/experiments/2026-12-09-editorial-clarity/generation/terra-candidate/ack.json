@@ -1,0 +1,11 @@
+{
+  "ack": "recoveryterra-candidate",
+  "complete": true,
+  "truncation_observed": false,
+  "end_markers": [
+    "4661a188aa278f27",
+    "f10958265fefab29",
+    "155dfccef43b2df4",
+    "6bb6d2c70c3eaf20"
+  ]
+}

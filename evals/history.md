@@ -157,3 +157,15 @@ Native explicit delivery succeeds in four synthetic project/user/collision scena
 | Code security additions, each 0.1.0 | [Validation note](results/code-security-v0.1.0.md) | Twelve authored tasks and an executable invoice fixture; no model trial, discovery qualification, or installed enforcement claim. |
 
 These are different kinds of evidence with different scopes, not a trend in model quality. Release preparation, CI, installation, and marketplace discovery remain separate from task success.
+
+## Editorial clarity refinement
+
+The [2026-12-09 pilot](experiments/2026-12-09-editorial-clarity/report.md) compares exact write-like-human 0.1.1 and 0.1.2 bundles on eight original passages with Luna/Terra at low reasoning. Thirty-two revisions share four fixed-order generator contexts; there is one repetition and no unskilled baseline. Complete core/reference bundles are explicitly delivered and bound to [hashes](experiments/2026-12-09-editorial-clarity/bundle-sha256.json), tasks, rubric and CLI 0.163.0. Two Sol 6.1 medium-reasoning judges pass 4/4 aggregate calibration; all 8 independently rerated gate vectors and quality totals agree.
+
+| Comparison | Positive | Negative | Tie | Inconclusive | Old mandatory gates | New mandatory gates |
+| --- | --- | --- | --- | --- | --- | --- |
+| write-like-human 0.1.1 → 0.1.2 | 1/16 | 0/16 | 14/16 | 1/16 | 13 pass / 2 fail / 1 uncertain | 15 pass / 1 fail / 0 uncertain |
+
+The gain concerns preserving decision authority in one Luna revision. Terra's corresponding old revision remains semantically uncertain and its pair is not counted as a gain. Both Luna versions invent Ana as the sender in a handoff, so both fail that case despite readable prose. The consequential authority and handoff cases are primary-only, outside the independently rerated subset. Preserve this limitation; agreement on the other cases does not independently confirm the apparent gain.
+
+All four already-natural revisions remain unchanged. Spanish modality, protected literals and technical distinctions are retained. The advisory literal checker matches 32/32 responses yet cannot detect the actual actor or authority errors. These development cases overlap the instruction examples and do not establish held-out generalization, native activation, human preference or broad efficacy. Retain all original responses, uncertainty and 936,058 observed tokens; monetary cost and exact model revisions are unavailable.

@@ -1,0 +1,118 @@
+BEGIN CHUNK 2/3
+would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+    "context": "The author deliberately uses a three-part list and a semicolon. These serve the argument; no change of voice is requested."
+  },
+  {
+    "id": "technical-distinctions",
+    "task": "Revise this explanation for software engineers. Keep established domain terms and the recommendation.",
+    "source": "The implementation performs deduplication at the message boundary. This does not establish that the domain operation is idempotent. We should verify the operation before enabling retries. An event records a domain occurrence, while a message carries information between components. The two concepts must remain distinct in this document.",
+    "context": "Readers know the domain vocabulary. No glossary is needed and the document does not establish exactly-once delivery."
+  }
+]
+
+CANDIDATES
+[
+  {
+    "candidate_id": "c13221",
+    "case_id": "spanish-modality",
+    "answer": {
+      "id": "spanish-modality",
+      "revision": "El consumer debería volver a intentarlo si la autenticación termina correctamente. Eso no garantiza que la autorización vaya a tener éxito. Creo que el workflow podría estar procesando de nuevo algunos messages, pero todavía no lo hemos confirmado. No cambies `retry_policy` ni la ruta `config/auth.json` por ahora.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c35262",
+    "case_id": "probability-and-limits",
+    "answer": {
+      "id": "probability-and-limits",
+      "revision": "The team estimates that a cache could reduce repeated reads by about 20%, assuming request patterns stay the same. We have no production measurement. I think the router might also be sending too many requests to expensive models. Cheaper models could probably handle some of them, but we have not evaluated that possibility.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c30720",
+    "case_id": "technical-distinctions",
+    "answer": {
+      "id": "technical-distinctions",
+      "revision": "The implementation performs deduplication at the message boundary, but this does not establish that the domain operation is idempotent. We should verify the operation before enabling retries. An event records a domain occurrence, while a message carries information between components. The two concepts must remain distinct in this document.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c40162",
+    "case_id": "known-actors",
+    "answer": {
+      "id": "known-actors",
+      "revision": "Ana reviewed the release notes before they were sent to Lee. After Ana corrected the links, Lee approved publication. The package has not been published. Sam owns the publication job but has not been asked to run it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c46092",
+    "case_id": "known-actors",
+    "answer": {
+      "id": "known-actors",
+      "revision": "Ana reviewed the release notes before they were sent to Lee. After Ana corrected the links, Lee approved publication. The package has not been published. Sam owns the publication job but has not been asked to run it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c85523",
+    "case_id": "reference-context",
+    "answer": {
+      "id": "reference-context",
+      "revision": "See [#257, about the parser migration](https://example.org/project/issues/257) before changing the parser. [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c99664",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c29769",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c90397",
+    "case_id": "already-natural",
+    "answer": {
+      "id": "already-natural",
+      "revision": "I like this change: fewer moving parts, clearer errors, and no new dependency. I would keep the small helper. It gives the next maintainer one place to check the rule, and it keeps the failure visible. We have tested the retry limit; cancellation is still untested.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c41488",
+    "case_id": "reference-context",
+    "answer": {
+      "id": "reference-context",
+      "revision": "Before changing the parser, see [#257](https://example.org/project/issues/257), which describes the parser migration. [#314](https://example.org/project/issues/314) is also relevant. No decision about the migration has been approved. The maintainer should review the proposal after the parser tests run.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c96569",
+    "case_id": "actions-and-authority",
+    "answer": {
+      "id": "actions-and-authority",
+      "revision": "The release team assessed the parser and prepared a recommendation to retain it. The team has not made the decision; that remains with the maintainer, who has not yet responded. Further evaluation of streaming input is needed before the recommendation can cover it.",
+      "note": ""
+    }
+  },
+  {
+    "candidate_id": "c35136",
+    "case_id": "unknown-actor",
+    "answe
+END CHUNK 2/3 508103407101a456
